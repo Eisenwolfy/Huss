@@ -1,0 +1,302 @@
+{
+  "id": "TH",
+  "destinations": [
+    "TH"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "Thailand visa exemption and visa on arrival rules (revised scheme in force from 15 September 2026)",
+  "summary": "From 15 September 2026, Thailand ended its 60-day visa exemption. Ordinary passport holders of 60 countries and territories, including the whole EU, the UK, the US, Canada, Australia, Japan and India, can now stay up to 30 days without a visa. Separate bilateral agreements allow 90 days (South Korea, Brazil, Argentina, Chile, Peru), 30 days (China, Hong Kong, Macao, Russia, Kazakhstan, Laos, Vietnam, Mongolia, Timor-Leste) or 14 days (Cambodia; Myanmar by air only). Seychelles and Mauritius get 15 days. Only Azerbaijan, Belarus and Serbia can buy a visa on arrival (2,000 THB). Everyone else must get a Tourist Visa (TR) in advance through the official Thai e-Visa portal. All foreign visitors must also file the free Thailand Digital Arrival Card (TDAC) within 3 days before arrival.",
+  "visa": {
+    "name": "Tourist Visa (TR), single entry, applied for online through the Thai e-Visa system",
+    "feeAmount": 40,
+    "feeCurrency": "USD",
+    "feeUsd": 40,
+    "processingDays": 15,
+    "processingNote": "Royal Thai Consulate-General Chicago: processing takes about 15 business days; apply at least 30 days before departure and no more than 90 days in advance. Times and fees are set by the Thai mission responsible for the applicant's place of residence (e.g. 40 USD in the US, 40 CHF in Switzerland, MYR 160 in Malaysia; multiple entry costs more).",
+    "maxStayDays": 60,
+    "stayRule": "Up to 60 days from the date of entry; enter within the visa's 3-month validity (single entry). One extension of up to 30 days can be requested from the Immigration Bureau in Thailand.",
+    "applyUrl": "https://www.thaievisa.go.th/",
+    "applyAt": "Online only, on the official Thai e-Visa portal (thaievisa.go.th), handled by the Royal Thai Embassy or Consulate that covers the applicant's country of residence; the fee is paid online.",
+    "documents": [
+      "Passport biodata page",
+      "Recent photo (taken within the last 6 months)",
+      "Proof of current residence in the country of application (e.g. driver's licence, bank statement, residence permit or visa)",
+      "Round-trip flight booking showing name, dates and flight numbers",
+      "Proof of accommodation in Thailand (hotel booking or invitation letter)",
+      "Bank statements for the last 3 months, e.g. a balance of at least USD 700 per person or USD 2,000 per family (US missions' requirement; other missions set equivalents)",
+      "For non-citizens of the country of application: residence permit or valid visa, plus an employment letter, business registration or student enrolment proof",
+      "For minors: birth certificate and parental consent documents"
+    ],
+    "passportValidity": "Passport must be valid for at least 6 months from the travel date. Upload files as JPEG or PDF, max 3 MB each.",
+    "feeKnown": true
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "30-day visa exemption (tourism)",
+      "nationalities": [
+        "AU",
+        "BH",
+        "BT",
+        "BN",
+        "CA",
+        "UA",
+        "GE",
+        "IS",
+        "ID",
+        "IL",
+        "QA",
+        "SG",
+        "SA",
+        "ZA",
+        "US",
+        "CH",
+        "JP",
+        "JO",
+        "KW",
+        "KG",
+        "LI",
+        "MY",
+        "NZ",
+        "NO",
+        "OM",
+        "PH",
+        "AE",
+        "GB",
+        "TW",
+        "TR",
+        "FJ",
+        "MV",
+        "IN",
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per entry for tourism; an extension of up to 30 days can be requested from Thai Immigration (fee about 1,900 THB, at the officer's discretion).",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports, tourism purpose. Entries over land borders under this exemption are generally limited to two per calendar year (does not apply to Malaysia, Brunei, Indonesia and Singapore). The free Thailand Digital Arrival Card (TDAC) must be submitted within 3 days before arrival. Effective 15 September 2026.",
+      "sourceIds": [
+        "mfa-infographic-2026",
+        "tat-sept-2026",
+        "prd-revision-2026"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Bilateral visa exemption agreement (90 days)",
+      "nationalities": [
+        "AR",
+        "BR",
+        "CL",
+        "PE",
+        "KR"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days under bilateral agreements on visa exemption for ordinary passport holders.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports. TDAC must be submitted within 3 days before arrival.",
+      "sourceIds": [
+        "mfa-infographic-2026"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Bilateral visa exemption agreement (30 days)",
+      "nationalities": [
+        "CN",
+        "HK",
+        "MO",
+        "KZ",
+        "LA",
+        "MN",
+        "RU",
+        "TL",
+        "VN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days under bilateral agreements on visa exemption for ordinary passport holders.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports (HK = Hong Kong SAR passport, MO = Macao SAR passport). TDAC must be submitted within 3 days before arrival.",
+      "sourceIds": [
+        "mfa-infographic-2026"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Bilateral visa exemption agreement (14 days)",
+      "nationalities": [
+        "KH"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days under the bilateral agreement.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports. TDAC must be submitted within 3 days before arrival.",
+      "sourceIds": [
+        "mfa-infographic-2026"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Bilateral visa exemption agreement (14 days, air only)",
+      "nationalities": [
+        "MM"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days under the bilateral agreement.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Only when entering through international airports; arriving over land requires a visa. TDAC must be submitted within 3 days before arrival.",
+      "sourceIds": [
+        "mfa-infographic-2026"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "entryBy": [
+        "air"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "15-day visa exemption (tourism)",
+      "nationalities": [
+        "SC",
+        "MU"
+      ],
+      "maxStayDays": 15,
+      "stayRule": "Up to 15 days per entry for tourism.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports, tourism. Entries over land borders are generally limited to two per calendar year. TDAC must be submitted within 3 days before arrival. Effective 15 September 2026.",
+      "sourceIds": [
+        "mfa-infographic-2026",
+        "tat-sept-2026"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visa on Arrival (VoA)",
+      "nationalities": [
+        "AZ",
+        "BY",
+        "RS"
+      ],
+      "maxStayDays": 15,
+      "stayRule": "Up to 15 days, tourism only.",
+      "feeUsd": 62,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Fee 2,000 THB, paid at designated immigration checkpoints only; criteria set by the Immigration Bureau (typically onward ticket and proof of funds). TDAC must be submitted within 3 days before arrival. Effective 15 September 2026.",
+      "sourceIds": [
+        "mfa-infographic-2026",
+        "tat-sept-2026"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "mfa-infographic-2026",
+      "title": "Summary: The revision of Thailand's visa exemption and VoA schemes, 2026 (for ordinary passport holders)",
+      "publisher": "Ministry of Foreign Affairs of Thailand, Department of Consular Affairs",
+      "url": "https://image.mfa.go.th/mfa/0/TkZZJfspCP/Visa_Exemption_Scheme/PR-eng.pdf",
+      "excerpt": "Bilateral Agreement on Visa Exemption for Ordinary Passport Holders: 14 days (Cambodia, Myanmar (International Airports only)); 30 days (China, Hong Kong, Kazakhstan, Laos, Macao, Mongolia, Russia, Timor-Leste, Vietnam); 90 days (Argentina, Brazil, Chile, Peru, Korea (ROK)). 30-day visa exemption (60 Countries/Territories) ... VoA (3 Countries): Azerbaijan, Belarus, Serbia ... Fee 2,000 THB. 15-day visa exemption: Seychelles, Mauritius. Effective from 15 September 2026. Status as of 31 August 2026.",
+      "official": true
+    },
+    {
+      "id": "tat-sept-2026",
+      "title": "Thailand introduces new 30-day and 15-day visa exemption rules from 15 September",
+      "publisher": "Tourism Authority of Thailand (TAT News)",
+      "url": "https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa-exemption-rules-from-15-september/",
+      "excerpt": "30-day visa exemption for 60 countries and territories (Australia, Austria, Bahrain, ... United Kingdom, United States of America); land-border entries no more than twice per calendar year except Malaysia, Brunei, Indonesia, Singapore; 15-day exemption for Seychelles and Mauritius; VoA for Azerbaijan, Belarus and Serbia; Royal Gazette 31 August 2026.",
+      "official": true
+    },
+    {
+      "id": "prd-revision-2026",
+      "title": "Revision of Thailand's Visa Exemption and Visa on Arrival Schemes",
+      "publisher": "Government Public Relations Department of Thailand",
+      "url": "https://thailand.prd.go.th/en/content/category/detail/id/48/iid/538547",
+      "excerpt": "Revoking the 60-day visa exemption scheme; revising the 30-day visa exemption scheme for tourism purposes; introducing the new 15-day visa exemption scheme; revising the VoA scheme. These measures will take effect from 15 September 2026.",
+      "official": true
+    },
+    {
+      "id": "chicago-tr",
+      "title": "Tourist Visa Requirements",
+      "publisher": "Royal Thai Consulate-General, Chicago",
+      "url": "https://cgchicago.thaiembassy.org/en/page/tourist-visa-requirements",
+      "excerpt": "Single entry $40, valid 3 months; stay up to 60 days, extendable once by 30 days; passport valid at least 6 months; apply only online at thaievisa.go.th; processing about 15 business days; apply at least 30 days and no more than 90 days before departure.",
+      "official": true
+    },
+    {
+      "id": "kl-tr-fees",
+      "title": "Visa Types, Fees & Requirements",
+      "publisher": "Royal Thai Embassy, Kuala Lumpur",
+      "url": "https://kualalumpur.thaiembassy.org/en/publicservice/visa-types-fees-requirements",
+      "excerpt": "Tourist Visa (TR): MYR 160 single entry, MYR 800 multiple entry; apply through the e-Visa portal thaievisa.go.th; credit card payment only.",
+      "official": true
+    },
+    {
+      "id": "thaigov-voa-old",
+      "title": "Countries that are eligible for visa on arrival and may stay in Thailand for no more than 15 days",
+      "publisher": "Royal Thai Government (thailand.go.th)",
+      "url": "https://thailand.go.th/event-detail/001_01_223",
+      "excerpt": "VoA holders may stay in the Kingdom of Thailand for no more than 15 days (2023 page; country list superseded).",
+      "official": true
+    }
+  ],
+  "caveats": [
+    "The 60-day visa exemption (93 countries, introduced July 2024) ended on 15 September 2026. Anyone who entered under it before that date keeps the stay stamped in their passport. Nationalities that had 60 days but are not on the new lists, for example Mexico, Colombia, Morocco, Sri Lanka, Uzbekistan, Ukraine-neighbouring states and Andorra/Monaco/San Marino, now need a Tourist Visa via the e-Visa portal.",
+    "The 15-day VoA stay is confirmed by the long-standing official rule (thailand.go.th, 2023) and by secondary reports on the 2026 revision. The 2026 MFA infographic states the 2,000 THB fee but not the stay length. The USD value of 2,000 THB is approximate (about USD 62).",
+    "Visa-free entry is not a visa waiver for work. Business travellers were advised by advisory firms to obtain a Non-Immigrant B visa pending clarification after 15 September 2026.",
+    "Tourist Visa fees and processing times are set per Thai mission and differ by country of residence. The USD 40 / ~15 business days figure is from the Chicago Consulate-General; other missions charge local equivalents (e.g. 40 CHF, MYR 160).",
+    "Thailand's planned Electronic Travel Authorization (ETA) for visa-exempt travellers was postponed in 2024/2025. No source found shows it in force as of November 2026. The mandatory free Thailand Digital Arrival Card (TDAC, submitted within 3 days before arrival) applies to all foreigners and is not a travel authorisation.",
+    "A proposed 300 THB tourist entry fee had not been implemented as of mid-2026, per secondary reports; not confirmed from an official source.",
+    "Some secondary sources earlier quoted 54 or 57 countries for the 30-day list (cabinet draft, May 2026). The final Royal Gazette list published 31 August 2026 and shown on the MFA infographic has 60 countries/territories, and that list is used here."
+  ],
+  "confidence": "high"
+}

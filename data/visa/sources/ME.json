@@ -1,0 +1,91 @@
+{
+  "id": "ME",
+  "name": "Montenegro visa regime (Decree on Visa Regime)",
+  "destinations": [
+    "ME"
+  ],
+  "pages": [
+    {
+      "id": "me-decree-visa-regime",
+      "url": "https://www.gov.me/dokumenta/7a121553-7780-477b-9117-d57985bfe57b",
+      "title": "Uredba o viznom režimu (Decree on Visa Regime), consolidated text up to Official Gazette 108/26",
+      "publisher": "Government of Montenegro / Ministry of Foreign Affairs (gov.me)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-article7-note",
+      "url": "https://www.gov.me/dokumenta/7376ce3e-f269-4346-8432-3c77eee60dc4",
+      "title": "Article 7 of the Decree on Visa Regime",
+      "publisher": "Ministry of Foreign Affairs of Montenegro",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-alignment-2026",
+      "url": "https://www.gov.me/en/article/montenegro-fully-aligns-its-visa-policy-with-the-european-union-citizens-of-numerous-countries-can-now-apply-for-a-montenegrin-visa",
+      "title": "Montenegro fully aligns its visa policy with the European Union – citizens of numerous countries can now apply for a Montenegrin visa",
+      "publisher": "Ministry of Foreign Affairs of Montenegro (gov.me)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-visas-page",
+      "url": "https://www.gov.me/en/article/visas",
+      "title": "Visas (Do I need a visa for Montenegro? / Short-stay visa C)",
+      "publisher": "Ministry of Foreign Affairs of Montenegro (gov.me)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-visa-c-d-requirements",
+      "url": "https://www.gov.me/en/article/types-of-visas",
+      "title": "Visa C and D requirements (document, Jan 2026)",
+      "publisher": "Ministry of Foreign Affairs of Montenegro",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-embassy-india",
+      "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/india",
+      "title": "India – Embassies and consulates of Montenegro and visa regimes for foreign citizens",
+      "publisher": "Ministry of Foreign Affairs of Montenegro (gov.me)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-evisa-warning",
+      "url": "https://www.gov.me/en/article/warning-regarding-fraudulent-websites-offering-montenegrin-electronic-visas",
+      "title": "Warning Regarding Fraudulent Websites Offering Montenegrin Electronic Visas",
+      "publisher": "Ministry of Foreign Affairs of Montenegro (gov.me)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-temporary-exemptions",
+      "url": "https://www.gov.me/clanak/odluke-o-privremenom-oslobadanju-od-pribavljanja-viza",
+      "title": "Odluke o privremenom oslobađanju od pribavljanja viza (Kazakhstan; UAE residents)",
+      "publisher": "Government of Montenegro (gov.me)",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "ME",
+      "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/{name}",
+      "publisher": "Ministry of Foreign Affairs of Montenegro",
+      "template": {
+        "names": {
+          "RU": "russian-federation",
+          "TR": "turkey",
+          "GB": "united-kingdom-of-great-britain-and-northern-ireland",
+          "US": "united-states-of-america",
+          "KR": "korea-republic-of-south-korea"
+        },
+        "gives": "site"
+      },
+      "note": "Every country has a gov.me page with the accredited Montenegrin mission's contacts and a 'Visa regime' section saying where its people apply (often a VFS Global centre); the missions have no websites of their own."
+    }
+  ]
+}

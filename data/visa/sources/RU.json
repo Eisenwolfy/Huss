@@ -1,0 +1,49 @@
+{
+  "id": "RU",
+  "name": "Russia entry rules for foreign visitors (visa-free regimes, unified e-visa, consular tourist visa)",
+  "destinations": [
+    "RU"
+  ],
+  "pages": [
+    {
+      "id": "kdmid-conditions",
+      "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+      "title": "Условия въезда иностранных граждан в Российскую Федерацию (as of November 2026)",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of the Russian Federation (kdmid.ru)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-portal-countries",
+      "url": "https://electronic-visa.kdmid.ru/country.html",
+      "title": "Unified e-visa: list of eligible countries",
+      "publisher": "Ministry of Foreign Affairs of the Russian Federation (electronic-visa.kdmid.ru)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-portal-rules",
+      "url": "https://evisa.kdmid.ru/",
+      "title": "Unified electronic visa portal",
+      "publisher": "Ministry of Foreign Affairs of the Russian Federation (evisa.kdmid.ru)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-portal-home",
+      "url": "https://electronic-visa.kdmid.ru/index_en.html",
+      "title": "Unified electronic visa: information page",
+      "publisher": "Ministry of Foreign Affairs of the Russian Federation (electronic-visa.kdmid.ru)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "kdmid-visas",
+      "url": "https://www.kdmid.ru/cons/visas/",
+      "title": "Визы: general visa rules for foreign citizens",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of the Russian Federation (kdmid.ru)",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "id": "UA",
+  "destinations": [
+    "UA"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "Ukraine entry rules for foreign visitors",
+  "summary": "Citizens of the EU, the US, Canada, the UK (until 30 January 2027), Japan, South Korea, Australia, New Zealand, Turkey, the Gulf states and about 30 other countries can visit Ukraine without a visa. Most may stay 90 days in any 180-day period. A few have shorter or differently counted stays: Brazil, Israel, Kyrgyzstan, Paraguay, Brunei, Bosnia and Herzegovina, and Hong Kong. Citizens of 41 countries, mostly in Asia, Latin America, the Caribbean and the Pacific, plus South Africa and Seychelles, can apply online for a 30-day e-Visa costing USD 20 (single entry) or USD 30 (double entry). Everyone else, including Russian citizens, must get a short-term C-type visa from a Ukrainian embassy, consulate or visa centre before travelling.",
+  "visa": {
+    "name": "Short-term visa (type C)",
+    "feeAmount": 65,
+    "feeCurrency": "USD",
+    "feeUsd": 65,
+    "processingDays": 14,
+    "processingNote": "Embassies and consulates decide within up to 10 working days on regular service. This can be extended to up to 30 working days when extra checks are needed. Expedited service takes up to 5 working days at double the fee. Applications are accepted no earlier than 3 months before the planned entry.",
+    "maxStayDays": 90,
+    "stayRule": "Up to 90 days in any 180-day period. Single, double or multiple entry. Usually valid for 6 months, and never longer than 5 years.",
+    "applyUrl": "https://visa.mfa.gov.ua",
+    "applyAt": "Ukrainian embassy or consulate, or a Ukrainian visa application centre (VFS Global) in the applicant's country of residence. The form is registered online at visa.mfa.gov.ua first. Applicants living outside their country of citizenship need a residence permit or long-term visa for that country.",
+    "documents": [
+      "Passport meeting the validity rule",
+      "Printed and signed application form registered at visa.mfa.gov.ua",
+      "One photo, 35x45 mm",
+      "Medical or travel insurance valid in Ukraine for the whole stay, with at least EUR 30,000 cover",
+      "Proof of sufficient funds, e.g. 2 months of bank statements, accommodation booking, sponsor letter or return ticket",
+      "Proof of the trip's purpose: for tourism, hotel bookings, itinerary or tour details; for private visits, a notarised invitation from a Ukrainian citizen or legal resident",
+      "Receipt for the visa fee"
+    ],
+    "passportValidity": "Valid for at least 3 months after the planned departure from Ukraine, with at least 2 blank pages, and issued within the last 10 years.",
+    "feeKnown": true
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (90 days in 180)",
+      "nationalities": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "AL",
+        "AD",
+        "AG",
+        "AR",
+        "AM",
+        "AU",
+        "AZ",
+        "BH",
+        "CA",
+        "CL",
+        "CO",
+        "DM",
+        "EC",
+        "GE",
+        "GD",
+        "IS",
+        "JP",
+        "KZ",
+        "KW",
+        "LI",
+        "MH",
+        "MU",
+        "MD",
+        "MC",
+        "ME",
+        "NZ",
+        "NO",
+        "OM",
+        "PA",
+        "PE",
+        "QA",
+        "KN",
+        "VC",
+        "SM",
+        "SA",
+        "RS",
+        "KR",
+        "CH",
+        "TJ",
+        "TR",
+        "AE",
+        "US",
+        "UY",
+        "UZ",
+        "VA"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days in any 180-day period",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport of the listed country. Turkish citizens may also enter with a biometric ID card, and Georgian citizens with a biometric ID card when arriving directly from Georgia. Grenada's exemption covers tourism and unpaid activities only. Mauritius was added on 19 April 2025 under a bilateral agreement.",
+      "sourceIds": [
+        "mfa-entry-regime",
+        "rada-mauritius-in-force",
+        "rada-mauritius-agreement",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption, temporary (United Kingdom)",
+      "nationalities": [
+        "GB"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days in any 180-day period",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Temporary exemption under Presidential Decree 28/2020, extended by Decree 921/2025 of 10 December 2025 until 30 January 2027.",
+      "sourceIds": [
+        "president-decree-921-2025",
+        "mfa-entry-regime"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption with supporting documents (Mongolia)",
+      "nationalities": [
+        "MN"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days in any 180-day period",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Only for business, tourist and private trips, and only if documents supporting the trip's purpose (e.g. a tourist voucher or invitation) are shown at the border.",
+      "sourceIds": [
+        "mfa-entry-regime",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption, biometric passports only (North Macedonia)",
+      "nationalities": [
+        "MK"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days in any 180-day period",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Biometric travel documents only.",
+      "sourceIds": [
+        "mfa-entry-regime"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Belarus)",
+      "nationalities": [
+        "BY"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days in any 180-day period",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Visa-free on paper, but the Belarus-Ukraine border is closed and Belarusian citizens, especially men of military age, are often refused entry on national-security grounds.",
+      "sourceIds": [
+        "mfa-entry-regime",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (90 days per entry)",
+      "nationalities": [
+        "BR",
+        "IL",
+        "KG"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days from the date of entry. The MFA table states no 180-day reference period.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "",
+      "sourceIds": [
+        "mfa-entry-regime"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Paraguay)",
+      "nationalities": [
+        "PY"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days within 6 months from the date of entry",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "",
+      "sourceIds": [
+        "mfa-entry-regime"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Brunei)",
+      "nationalities": [
+        "BN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "",
+      "sourceIds": [
+        "mfa-entry-regime"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Bosnia and Herzegovina)",
+      "nationalities": [
+        "BA"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "30 days in any 60-day period",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "",
+      "sourceIds": [
+        "mfa-entry-regime"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Hong Kong SAR)",
+      "nationalities": [
+        "HK"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Hong Kong SAR passport holders only.",
+      "sourceIds": [
+        "mfa-entry-regime"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "e-Visa",
+      "nationalities": [
+        "BS",
+        "BB",
+        "BZ",
+        "BT",
+        "BO",
+        "KH",
+        "CN",
+        "CR",
+        "DO",
+        "TL",
+        "SV",
+        "FJ",
+        "GT",
+        "HT",
+        "HN",
+        "IN",
+        "ID",
+        "JM",
+        "KI",
+        "LA",
+        "MY",
+        "MV",
+        "MX",
+        "FM",
+        "MM",
+        "NR",
+        "NP",
+        "NI",
+        "PW",
+        "PH",
+        "LC",
+        "WS",
+        "SC",
+        "SG",
+        "SB",
+        "ZA",
+        "SR",
+        "TH",
+        "TT",
+        "TV",
+        "VU"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single or double entry, 30 days of stay",
+      "feeUsd": 20,
+      "processingDays": 3,
+      "applyUrl": "https://evisa.mfa.gov.ua",
+      "conditions": "Single entry costs USD 20 and double entry USD 30. Urgent processing (1 working day) doubles the fee. Standard processing is 3 working days. Allowed purposes: tourism, private visits, business, medical treatment, culture/science/education/sports, and journalism. Applicants upload a photo, passport, health insurance with EUR 30,000 cover, proof of funds and proof of purpose. Issuing resumed on 19 February 2025.",
+      "sourceIds": [
+        "mfa-entry-regime",
+        "mfa-evisa",
+        "mfa-evisa-resumed",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "mfa-entry-regime",
+      "title": "Entry regime to Ukraine for foreign citizens (table by nationality, 'as of June 08, 2023')",
+      "publisher": "Ministry of Foreign Affairs of Ukraine",
+      "url": "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/entry-regime-ukraine-foreign-citizens",
+      "excerpt": "Table of entry conditions for private and tourist trips, e.g. 'Albania – visa-free for up to 90 days for 180 days'; 'Bahamas – visa, including e-Visa'; 'Hong Kong (SAR), PRC – visa-free for up to 14 days'; 'Russia – visa*'. Read from the Wayback Machine copy of 16 Nov 2026, because the live site returns HTTP 403 to automated clients.",
+      "official": true
+    },
+    {
+      "id": "mfa-evisa",
+      "title": "e-Visa",
+      "publisher": "Ministry of Foreign Affairs of Ukraine",
+      "url": "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/e-visa",
+      "excerpt": "single entry e-Visa - 20 USA dollars; double entry e-Visa – 30 USA dollars. In the case of urgent procedure, the fee doubles. All e-Visa applications are processed within urgent (1 working day) or non-urgent (3 working days) procedure.",
+      "official": true
+    },
+    {
+      "id": "mfa-evisa-resumed",
+      "title": "MFA resumes issuing electronic visas (e-Visa) for foreigners",
+      "publisher": "Ministry of Foreign Affairs of Ukraine",
+      "url": "https://mfa.gov.ua/en/events/mfa-resumes-issuing-electronic-visas-e-visa-foreigners",
+      "excerpt": "Starting from February 19, 2025, the Department General for Consular Service ... resumes the issuance of electronic visas (e-Visa) for the entry of foreigners from 45 countries into Ukraine ... processing time for e-Visas is 3 working days, and in urgent cases - 1 day.",
+      "official": true
+    },
+    {
+      "id": "mfa-visa-info",
+      "title": "Visa information",
+      "publisher": "Ministry of Foreign Affairs of Ukraine",
+      "url": "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/visa-information",
+      "excerpt": "short-term (C type) visas ... up to 90 days within every 180 days ... Embassies/Consulates abroad charge $65.00 (basic visa fee) ... up to 10 working days ... passport ... valid for at least 3 months after the intended date of departure from Ukraine; have at least 2 pages free ... issued for no more than 10 years.",
+      "official": true
+    },
+    {
+      "id": "mfa-airport-visas",
+      "title": "Visas issued at Boryspil and Odesa international airports",
+      "publisher": "Ministry of Foreign Affairs of Ukraine",
+      "url": "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/visas-issued-boryspil-and-odesa-international-airports",
+      "excerpt": "Visas on arrival (C type, 15 days) are issued only for diplomatic/official trips at the invitation of state authorities, emergency assistance, urgent medical treatment or a close relative's burial, and to aircrew. The fee is 2550 UAH.",
+      "official": true
+    },
+    {
+      "id": "president-decree-921-2025",
+      "title": "Decree of the President of Ukraine No. 921/2025 amending Decree No. 28/2020",
+      "publisher": "Office of the President of Ukraine",
+      "url": "https://www.president.gov.ua/documents/9212025-57465",
+      "excerpt": "продовжити безвізовий режим в’їзду в Україну та транзитного проїзду ... для громадян Сполученого Королівства ... якщо строк їх перебування в Україні не перевищує 90 днів протягом 180 днів, до 30 січня 2027 року (10 грудня 2025 року). [Extends visa-free entry and transit for UK citizens, for stays of up to 90 days in 180, until 30 January 2027. Dated 10 December 2025.]",
+      "official": true
+    },
+    {
+      "id": "rada-mauritius-in-force",
+      "title": "Notice on the entry into force of the Ukraine–Mauritius visa waiver agreement",
+      "publisher": "Verkhovna Rada of Ukraine (official legislation portal)",
+      "url": "https://zakon.rada.gov.ua/rada/show/v8039321-25",
+      "excerpt": "Угода між Кабінетом Міністрів України та Урядом Республіки Маврикій про взаємне скасування візових вимог – підписано 08.08.2024 – набрання чинності 19.04.2025. [Ukraine–Mauritius visa waiver agreement: signed 08.08.2024, in force 19.04.2025.]",
+      "official": true
+    },
+    {
+      "id": "rada-mauritius-agreement",
+      "title": "Agreement between Ukraine and Mauritius on mutual abolition of visa requirements",
+      "publisher": "Verkhovna Rada of Ukraine (official legislation portal)",
+      "url": "https://zakon.rada.gov.ua/laws/show/480_001-24",
+      "excerpt": "Article 1: citizens ... enter, stay, leave and transit without visas provided their stay does not exceed ninety (90) days within one hundred and eighty (180) days.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Ukraine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Ukraine",
+      "excerpt": "Visa-free list matching the MFA table, plus Mauritius (19 April 2025). Notes the UK exemption runs only until 30 January 2027. e-Visa list (ASEAN except Brunei and Vietnam, plus 34 others including Taiwan and Macau). Ukraine announced its own ETA in August 2024. Last edited 11 November 2026.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Wartime: Ukraine has been under martial law since 24 February 2022. Civilian airspace is closed, so the airports, including Boryspil and Odesa where visas on arrival used to be issued, are shut. Entry is by land or river crossing from Poland, Slovakia, Hungary, Romania or Moldova only. The borders with Russia and Belarus are closed. Most governments advise against all travel to Ukraine.",
+    "Wartime: foreigners may not enter or transit Crimea, Sevastopol or other Russian-occupied areas without a special State Migration Service permit, which ordinary visitors do not get. People who entered occupied areas illegally (e.g. via Russia) are refused entry to Ukraine. Border guards may refuse entry at their discretion even to visa holders.",
+    "Russia: visa-free entry ended on 1 July 2022 and a visa is required. Ukraine has no consular posts in Russia. Russian citizens must apply through Ukrainian missions or VFS centres in a third country where they hold residence, for example Georgia or Kazakhstan.",
+    "The UK exemption is temporary and expires on 30 January 2027 unless extended again (Decree 921/2025). Check for a new decree around January 2027.",
+    "The MFA nationality table is dated 'as of June 08, 2023' and was not updated when Mauritius became visa-free on 19 April 2025. It still lists Mauritius as 'visa, including e-Visa'. The Mauritius visa exemption is confirmed by the agreement and the Rada notice of entry into force. Other changes since June 2023 may also be missing from the table.",
+    "Official sites (mfa.gov.ua, evisa.mfa.gov.ua, dpsu.gov.ua, president.gov.ua) block automated access. MFA pages were read from Wayback Machine copies dated 16 November 2026 and the presidential decree from a copy dated 6 June 2026. The e-Visa portal's own eligibility list could not be retrieved. The e-Visa nationality list comes from the MFA entry-regime table entries marked 'visa, including e-Visa', checked against Wikipedia.",
+    "Taiwan (TW) and Macau (MO) are listed as e-Visa eligible by Wikipedia and some travel sites but do not appear in the MFA country table. Because this could not be confirmed officially, they were left out of the e-Visa group. Treat them as unconfirmed: possibly e-Visa, otherwise the standard visa. The MFA says the e-Visa covers 45 countries; the 41 listed plus Mauritius, Taiwan and Macau make 44.",
+    "Timor-Leste (TL) is included in the e-Visa group because the MFA table lists it explicitly, even though it joined ASEAN only in 2025.",
+    "The MFA 'Visa information' page still says 'E-Visa applications are processed within 9 working days'. The newer e-Visa page and the February 2025 announcement say 3 working days (1 day urgent). The newer figure is used here.",
+    "The standard visa fee is USD 65 by default, but reciprocal fees differ for some nationalities. Check the relevant embassy's page.",
+    "Visa-free entry for Belarusian citizens is formally in force, but in practice many are refused. Overland entry from Belarus is impossible because the border is closed.",
+    "Ukraine announced its own Electronic Travel Authorisation for visa-exempt foreigners in August 2024 (NSDC). No launch date had been found as of 27 November 2026, so it is not in force.",
+    "Saudi Arabia and Ukraine reportedly signed a visa waiver on 10 November 2026 for diplomatic, special and service passports only. It does not change the rules for ordinary passports.",
+    "Visa applicants must show medical insurance with EUR 30,000 cover and proof of funds. Border guards may also ask visa-free travellers for proof of funds and insurance at entry. Insurance as a strict requirement for visa-exempt visitors was not confirmed from a current official page.",
+    "No visa-on-arrival route exists for tourists. Airport visas were only for emergencies, official trips and aircrew, and the airports are closed."
+  ],
+  "confidence": "medium"
+}

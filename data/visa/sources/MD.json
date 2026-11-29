@@ -1,0 +1,70 @@
+{
+  "id": "MD",
+  "name": "Moldova visa regime for foreigners (short stays)",
+  "destinations": [
+    "MD"
+  ],
+  "pages": [
+    {
+      "id": "mfa-visa-regime",
+      "url": "https://mfa.gov.md/en/node/1289",
+      "title": "Visa regime for foreigners (lists of visa-required, visa-exempt and invitation-required nationals)",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Moldova",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-austria-visas",
+      "url": "https://austria.mfa.gov.md/en/content/visas-0",
+      "title": "Visas (Embassy of Moldova in Austria)",
+      "publisher": "Embassy of the Republic of Moldova to Austria (MFA)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-visa-types",
+      "url": "https://mfa.gov.md/en/content/types-visas-requirements",
+      "title": "Types of visas and requirements",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Moldova",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-things",
+      "url": "https://www.evisa.gov.md/Info/ThingsYouShouldKnow?c=en-US",
+      "title": "10 things you should know about the eVisa service",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Moldova (evisa.gov.md)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-cis-denunciation",
+      "url": "https://mfa.gov.md/en/node/5632",
+      "title": "Government approves denunciation of CIS agreements",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Moldova",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "MD",
+      "url": "https://{name}.mfa.gov.md/",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Moldova",
+      "template": {
+        "names": {
+          "RU": "rusia",
+          "TR": "turcia",
+          "GB": "regatulunit",
+          "US": "sua",
+          "AE": "uae",
+          "UA": "ucraina",
+          "UZ": "ucraina",
+          "KZ": "kazahstan"
+        },
+        "gives": "site"
+      },
+      "note": "Each embassy is <country name in Romanian>.mfa.gov.md; a country without a Moldovan embassy has no such host (the full list is https://mfa.gov.md/en/advanced-page-type/misiuni-ale-republicii-moldova-strainatate)."
+    }
+  ]
+}

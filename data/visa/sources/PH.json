@@ -1,0 +1,155 @@
+{
+  "id": "PH",
+  "name": "Philippines temporary visitor (visa-free entry and 9(a) visa) rules",
+  "destinations": [
+    "PH"
+  ],
+  "pages": [
+    {
+      "id": "tokyo-visa-free",
+      "url": "https://tokyo.philembassy.net/consular-section/services/visa/visa-free-entry-for-temporary-visits/",
+      "title": "Visa-Free Entry for Temporary Visits",
+      "publisher": "Embassy of the Philippines, Tokyo (Department of Foreign Affairs)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "meco-taiwan-extension",
+      "url": "https://www.meco.org.tw/news/detail/1178",
+      "title": "Extension of 14-Day Visa-Free Entry Privilege for Taiwan Passport Holders",
+      "publisher": "Manila Economic and Cultural Office (Philippine representative office in Taiwan)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "meco-home",
+      "url": "https://www.meco.org.tw/",
+      "title": "Manila Economic and Cultural Office - Home",
+      "publisher": "Manila Economic and Cultural Office",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "tokyo-9a",
+      "url": "https://tokyo.philembassy.net/consular-section/services/visa/non-immigrant-visa-requirements/non-immigrant-visa-requirements-for-temporary-visitors-to-the-philippines-9a/",
+      "title": "Non-Immigrant Visa Requirements for Temporary Visitors to the Philippines / 9(A)",
+      "publisher": "Embassy of the Philippines, Tokyo",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "tokyo-evisa-faq",
+      "url": "https://tokyo.philembassy.net/consular-section/services/visa/non-immigrant-visa-requirements/non-immigrant-visa-requirements-for-temporary-visitors-to-the-philippines-9a/frequently-asked-questions-faqs-on-the-philippine-e-visa/",
+      "title": "Frequently Asked Questions (FAQs) on the Philippine e-Visa",
+      "publisher": "Embassy of the Philippines, Tokyo",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "dc-fees",
+      "url": "https://philippineembassy-dc.org/schedule-and-fees",
+      "title": "Schedule of Fees",
+      "publisher": "Embassy of the Philippines, Washington DC",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "dc-visa",
+      "url": "https://philippineembassy-dc.org/visa/",
+      "title": "Visa",
+      "publisher": "Embassy of the Philippines, Washington DC",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "bi-visa-waiver",
+      "url": "https://immigration.gov.ph/visa-waiver/",
+      "title": "Temporary Visitor (9A) Visa Waiver",
+      "publisher": "Bureau of Immigration Philippines",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-portal",
+      "url": "https://evisa.gov.ph/",
+      "title": "eVisaPH - Apply for your Philippine Visa",
+      "publisher": "Department of Foreign Affairs, Office of Consular Affairs",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "PH",
+      "url": "https://{name}.dfa.gov.ph/",
+      "publisher": "Department of Foreign Affairs, Philippines",
+      "template": {
+        "names": {
+          "AR": "buenosairespe",
+          "AT": "viennape",
+          "BH": "manamape",
+          "BD": "dhakape",
+          "BE": "brusselspe",
+          "BR": "brasiliape",
+          "BN": "bruneipe",
+          "KH": "phnompenhpe",
+          "CA": "ottawape",
+          "CL": "santiagope",
+          "CN": "beijingpe",
+          "CO": "bogotape",
+          "CZ": "praguepe",
+          "DK": "copenhagenpe",
+          "EG": "cairope",
+          "FR": "parispe",
+          "DE": "berlinpe",
+          "GR": "athenspe",
+          "HU": "budapestpe",
+          "IN": "newdelhipe",
+          "ID": "jakartape",
+          "IR": "tehranpe",
+          "IQ": "baghdadpe",
+          "IT": "romepe",
+          "JP": "tokyope",
+          "JO": "ammanpe",
+          "KE": "nairobipe",
+          "KR": "seoulpe",
+          "KW": "kuwaitpe",
+          "LA": "vientianepe",
+          "LB": "beirutpe",
+          "LY": "tripolipe",
+          "MY": "kualalumpurpe",
+          "MX": "mexicope",
+          "MA": "rabatpe",
+          "MM": "yangonpe",
+          "NL": "thehaguepe",
+          "NZ": "wellingtonpe",
+          "NG": "abujape",
+          "NO": "oslope",
+          "OM": "muscatpe",
+          "PG": "portmoresbype",
+          "PL": "warsawpe",
+          "PT": "lisbonpe",
+          "QA": "dohape",
+          "RU": "moscowpe",
+          "SA": "riyadhpe",
+          "SG": "singaporepe",
+          "ZA": "pretoriape",
+          "ES": "madridpe",
+          "SE": "stockholmpe",
+          "CH": "bernepe",
+          "SY": "damascuspe",
+          "TL": "dilipe",
+          "TH": "bangkokpe",
+          "TR": "ankarape",
+          "AE": "abudhabipe",
+          "GB": "londonpe",
+          "US": "washingtonpe",
+          "VA": "vaticanpe",
+          "VN": "hanoipe"
+        },
+        "gives": "site"
+      },
+      "note": "All dfa.gov.ph hosts sit behind a Cloudflare challenge; the stage reads them through web.archive.org copies, so pages can lag months behind."
+    }
+  ]
+}

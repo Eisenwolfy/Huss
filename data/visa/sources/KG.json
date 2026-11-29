@@ -1,0 +1,17 @@
+{
+  "id": "KG",
+  "name": "Kyrgyzstan entry and stay rules for foreign citizens",
+  "destinations": [
+    "KG"
+  ],
+  "pages": [
+    {
+      "id": "evisa-eligibility",
+      "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+      "title": "e-Visa portal 'Do I need visa?' eligibility tool (api.php?method=getVisaTypeInfo), queried for all 196 listed nationalities on 2026-11-28",
+      "publisher": "Ministry of Foreign Affairs of the Kyrgyz Republic",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

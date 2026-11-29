@@ -1,0 +1,49 @@
+{
+  "id": "KW",
+  "name": "Kuwait visit visa rules (tourist visa, e-visa and visa on arrival)",
+  "destinations": [
+    "KW"
+  ],
+  "pages": [
+    {
+      "id": "moi-portal-i18n",
+      "url": "https://kuwaitvisa.moi.gov.kw/assets/i18n/en.json",
+      "title": "Kuwait Visa portal: tourist visa instructions, terms, FAQ and fee table (English and Arabic text files)",
+      "publisher": "Ministry of Interior, State of Kuwait",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "moi-portal-code",
+      "url": "https://kuwaitvisa.moi.gov.kw/",
+      "title": "Kuwait Visa portal application configuration (eligibility categories and excluded nationalities)",
+      "publisher": "Ministry of Interior, State of Kuwait",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gov-uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/kuwait/entry-requirements",
+      "title": "Kuwait travel advice: entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "serbia-mfa",
+      "url": "https://mfa.gov.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/kuwait",
+      "title": "Visa regime: Kuwait",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Serbia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "kw-embassy-ca",
+      "url": "https://kuwaitembassy.ca/index.php/consulate/visa-applications/visit-visa",
+      "title": "Visit Visa",
+      "publisher": "Embassy of the State of Kuwait, Ottawa",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

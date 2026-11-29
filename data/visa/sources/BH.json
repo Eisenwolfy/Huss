@@ -1,0 +1,49 @@
+{
+  "id": "BH",
+  "name": "Bahrain visit visa rules",
+  "destinations": [
+    "BH"
+  ],
+  "pages": [
+    {
+      "id": "evisa-voa-list",
+      "url": "https://www.evisa.gov.bh/list-of-onarrival-visa-country.html",
+      "title": "Countries Eligible to Get Visa on-Arrival",
+      "publisher": "Bahrain eVisa portal, Nationality, Passports & Residence Affairs (Ministry of Interior)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-online-list",
+      "url": "https://www.evisa.gov.bh/list-of-online-visa-country.html",
+      "title": "Countries Eligible to Get Visa Online",
+      "publisher": "Bahrain eVisa portal, Nationality, Passports & Residence Affairs (Ministry of Interior)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-faq",
+      "url": "https://www.evisa.gov.bh/VisaBhr7En.html",
+      "title": "eVisa FAQ",
+      "publisher": "Bahrain eVisa portal (NPRA)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-form",
+      "url": "https://www.evisa.gov.bh/VISA/visaInput?nav=A0S&lang=en",
+      "title": "Visa eligibility form",
+      "publisher": "Bahrain eVisa portal (NPRA)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "fcdo-bahrain",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
+      "title": "Bahrain travel advice: entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

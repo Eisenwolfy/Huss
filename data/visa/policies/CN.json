@@ -1,0 +1,345 @@
+{
+  "id": "CN",
+  "destinations": [
+    "CN"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "China (mainland) visa-free entry and visitor visa rules",
+  "summary": "Ordinary-passport holders of 48 countries, mostly in Europe plus Australia, New Zealand, Japan, South Korea, Canada, the UK, five South American and four Gulf states, can enter mainland China visa-free for up to 30 days under a unilateral trial that ends at 24:00 on 31 December 2026. Russian citizens have a separate trial that runs to 31 December 2027. Brunei has 30 days with no end date, and about 25 countries have mutual visa-exemption agreements. China has no ETA, tourist e-visa or tourist visa on arrival. Everyone else, including US citizens, needs an L (tourist) visa from a Chinese embassy, consulate or Chinese Visa Application Service Center before travelling.",
+  "visa": {
+    "name": "L visa (tourist visa)",
+    "feeAmount": 0,
+    "feeCurrency": "USD",
+    "feeUsd": 0,
+    "processingDays": 7,
+    "processingNote": "The fee depends on the applicant's nationality and the number of entries, and is set by each embassy or visa centre (the London centre charges in GBP, from a published fee table). The official visa-centre FAQ advises applying about one month before entry and not more than three months ahead. Regular processing is usually about 4 working days, but no official page opened for this research confirmed that figure.",
+    "maxStayDays": 30,
+    "stayRule": "Duration of stay is printed on the visa and counted from the day after each entry. A tourist L visa usually allows 30 days per entry, though longer stays can be granted. If you need to stay longer after entry, you must apply to the local public security exit-entry authority.",
+    "applyUrl": "https://www.visaforchina.cn/",
+    "applyAt": "Chinese embassy or consulate, or a Chinese Visa Application Service Center (visaforchina.cn) in the country of citizenship or legal residence. The form is completed online and submitted in person, with no appointment needed in most centres; some centres accept passports by post.",
+    "documents": [
+      "Original passport with at least 6 months' validity and at least 2 blank visa pages, plus a photocopy of the data page",
+      "Online visa application form, completed and printed, with an uploaded photo",
+      "One recent colour passport photo (48 x 33 mm, white background, bare head, full face)",
+      "If not applying in your country of citizenship: original and copy of proof of legal stay or residence (residence permit, work or study visa)",
+      "Round-trip flight booking and hotel reservation, OR a tourist invitation letter from a Chinese entity or individual with the inviter's ID copy",
+      "Copy of your most recent Chinese visa, if you have had one",
+      "Minors: birth certificate, parental consent and parents' documents"
+    ],
+    "passportValidity": "At least 6 months' validity remaining, with at least 2 blank visa pages",
+    "feeKnown": false
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Unilateral visa-free trial (30 days)",
+      "nationalities": [
+        "AD",
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IS",
+        "IE",
+        "IT",
+        "LV",
+        "LI",
+        "LU",
+        "MT",
+        "MC",
+        "ME",
+        "NL",
+        "MK",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "CH",
+        "GB",
+        "CA",
+        "BR",
+        "AR",
+        "CL",
+        "PE",
+        "UY",
+        "AU",
+        "NZ",
+        "JP",
+        "KR",
+        "SA",
+        "OM",
+        "KW",
+        "BH"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per entry, counted from the day after entry. Multiple entries are allowed.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Trial ends at 24:00 (Beijing time) on 31 December 2026. Ordinary passports only. Purposes: business, tourism, visiting family or friends, exchanges, transit, conferences and exhibitions, sports events, and study tours (summer or winter camps). Work, study and journalism are not allowed. Entry through any open port. UK: British citizens only (not BN(O) or other British nationality passports). The UK and Canada have been covered since 17 February 2026, and Sweden since 10 November 2025.",
+      "sourceIds": [
+        "us-embassy-faq",
+        "adelaide-notice-2025",
+        "fmprc-uk-canada-2026"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free trial for Russian citizens (30 days)",
+      "nationalities": [
+        "RU"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per entry",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Trial that began on 15 September 2025 and was extended in May 2026 to 31 December 2027. Ordinary passports only. Purposes: business, tourism, visiting family or friends, exchanges and transit.",
+      "sourceIds": [
+        "govcn-russia-2027",
+        "us-embassy-faq"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Unilateral visa exemption for Brunei (30 days)",
+      "nationalities": [
+        "BN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per entry",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports, with no end date. Purposes: business, tourism, visiting family or friends, and transit.",
+      "sourceIds": [
+        "us-embassy-faq"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Mutual visa exemption (30 days per stay)",
+      "nationalities": [
+        "AE",
+        "QA",
+        "MV",
+        "SC",
+        "MU",
+        "BS",
+        "BB",
+        "GD",
+        "FJ",
+        "TO",
+        "SR",
+        "AG",
+        "DM",
+        "RS",
+        "EC"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Each stay must be under 30 days. The official agreement list says longer stays need residence formalities.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports, under permanent bilateral agreements with no end date. Ecuador has unilaterally suspended its side of the agreement, but secondary sources say China still honours it, so Ecuadorians should check with an embassy. Dominica's agreement covers ordinary passports for public affairs on the Dominica side, so Dominican citizens should confirm their eligibility with an embassy. One secondary source gives Mauritius 60 days, but the official text gives 30.",
+      "sourceIds": [
+        "mfa-mutual-list",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Mutual visa exemption (30 days per stay, 90 days in any 180)",
+      "nationalities": [
+        "SG",
+        "TH",
+        "MY",
+        "GE",
+        "KZ",
+        "UZ",
+        "AZ",
+        "WS",
+        "SB"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per stay, and no more than 90 days in total in any 180-day period",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports, under permanent bilateral agreements with no end date. The 90-in-180 cap comes from secondary sources.",
+      "sourceIds": [
+        "mfa-mutual-list",
+        "wiki-visa-policy",
+        "china-briefing"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Mutual visa exemption for Belarus (30 days)",
+      "nationalities": [
+        "BY"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per stay, and no more than 90 days in a calendar year",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports, under a bilateral agreement in force since 10 August 2018. The calendar-year cap comes from Wikipedia.",
+      "sourceIds": [
+        "mfa-mutual-list",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Mutual visa exemption (90 days in any 180)",
+      "nationalities": [
+        "AL",
+        "AM",
+        "BA"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "No more than 90 days within any 180-day period",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports, under permanent bilateral agreements. The official MFA list confirms the exemption but states only a generic 30-day rule. The 90-day figure comes from Wikipedia, so confirm with a Chinese embassy before planning a stay over 30 days.",
+      "sourceIds": [
+        "mfa-mutual-list",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Mutual visa exemption for San Marino (90 days)",
+      "nationalities": [
+        "SM"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days per stay (secondary source)",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports, under an agreement in force since 22 July 1985. The official MFA list states only a generic 30-day rule. The 90-day figure comes from Wikipedia, so confirm before planning a stay over 30 days.",
+      "sourceIds": [
+        "mfa-mutual-list",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "us-embassy-faq",
+      "title": "Frequently Asked Questions on Visa-free Entry into China (Updated February 2026)",
+      "publisher": "Embassy of the People's Republic of China in the United States",
+      "url": "https://us.china-embassy.gov.cn/eng//lsfw/zj/notice/202412/t20241224_11516392.htm",
+      "excerpt": "Lists the unilateral visa-free countries (Europe incl. Sweden, Russia and the UK; Brunei, Japan, Republic of Korea, Australia, New Zealand; Brazil, Argentina, Chile, Peru, Uruguay, Canada; Saudi Arabia, Oman, Kuwait, Bahrain). Holders of ordinary passports 'can stay in China for no more than 30 days without a visa'. Validity: Brunei no expiry date; Russia until 14 September 2026 (since extended); others until 31 December 2026.",
+      "official": true
+    },
+    {
+      "id": "adelaide-notice-2025",
+      "title": "Notice on the Extension of the Unilateral Visa-Free Policy",
+      "publisher": "Consulate-General of the PRC in Adelaide",
+      "url": "https://adelaide.china-consulate.gov.cn/eng/gg_1_1/202511/t20251104_11746678.htm",
+      "excerpt": "Extends visa-free entry for ordinary passport holders of 45 countries (32 European countries, Australia, Japan, New Zealand, South Korea, Argentina, Brazil, Chile, Peru, Uruguay, Bahrain, Kuwait, Oman, Saudi Arabia) until 24:00 on 31 December 2026, for stays of no more than 30 days.",
+      "official": true
+    },
+    {
+      "id": "fmprc-uk-canada-2026",
+      "title": "Foreign Ministry Spokesperson remarks, 15 February 2026",
+      "publisher": "Ministry of Foreign Affairs of the PRC",
+      "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/fyrbt/202602/t20260215_11860467.html",
+      "excerpt": "Starting from February 17, 2026, regular-passport holders from Canada and the UK may enter China visa-free and stay for up to 30 days for business, tourism, family/friends visit, exchange and transit purposes, until December 31, 2026.",
+      "official": true
+    },
+    {
+      "id": "govcn-russia-2027",
+      "title": "China extends visa-free policy for Russian citizens",
+      "publisher": "The State Council of the PRC (english.www.gov.cn)",
+      "url": "https://english.www.gov.cn/news/202605/20/content_WS6a0d70aac6d00ca5f9a0b1fe.html",
+      "excerpt": "China has decided to extend the visa-free policy for Russian citizens to Dec. 31, 2027.",
+      "official": true
+    },
+    {
+      "id": "mfa-mutual-list",
+      "title": "Mutual Visa Exemption List (updated July 2026)",
+      "publisher": "Ministry of Foreign Affairs of the PRC, Consular Service",
+      "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/list/202607/t20260713_11981384.html",
+      "excerpt": "Ordinary passports are covered for Albania, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas, Barbados, Belarus, Bosnia and Herzegovina, Dominica, Ecuador, Fiji, Georgia, Grenada, Kazakhstan, Malaysia, Maldives, Mauritius, Qatar, Samoa, San Marino, Serbia, Seychelles, Singapore, Solomon Islands, Suriname, Thailand, Tonga, UAE and Uzbekistan. 'Holders of valid specified passports are permitted to stay for less than 30 days upon entry.' Brunei covers diplomatic and official passports only.",
+      "official": true
+    },
+    {
+      "id": "visaforchina-l-visa",
+      "title": "(L) Tourism visa requirements, London",
+      "publisher": "Chinese Visa Application Service Center (visaforchina.cn)",
+      "url": "https://www.visaforchina.cn/LON4_EN/qianzhengyewu/jichuzhishi/banliliucheng/552365001621508097.html",
+      "excerpt": "Original passport with at least six months of remaining validity and at least 2 blank visa pages; online application form; 48x33mm photo; proof of legal status if not a citizen of the country; round-trip flight booking and hotel reservation or an invitation letter.",
+      "official": true
+    },
+    {
+      "id": "visaforchina-faq",
+      "title": "FAQ, Chinese Visa Application Service Center London",
+      "publisher": "Chinese Visa Application Service Center (visaforchina.cn)",
+      "url": "https://www.visaforchina.cn/LON4_EN/qianzhengyewu/jichuzhishi/changjianwenti",
+      "excerpt": "Apply approximately one month prior to your intended date of entry into China; at least six months' passport validity is needed.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of China",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_China",
+      "excerpt": "Gives stay lengths per agreement: 90 days within 180 for Albania, Armenia, Bosnia and Herzegovina; 90 days for San Marino; 60 days for Mauritius; 30 days for most others; Belarus 90 days per calendar year. Ecuador has suspended the agreement unilaterally but China still honours it. Describes port visas (up to 30 days, for urgent non-tourist purposes, with an invitation).",
+      "official": false
+    },
+    {
+      "id": "china-briefing",
+      "title": "China's Visa-Free Policies: Latest Updates",
+      "publisher": "China Briefing (Dezan Shira & Associates)",
+      "url": "https://www.china-briefing.com/news/china-visa-free-travel-policies-complete-guide/",
+      "excerpt": "Mutual-exemption citizens generally get a single stay of up to 30 days or cumulative stays of no more than 90 days within 180 days. In March 2026, departments announced measures to orderly expand the unilateral list, study e-visas and pilot online visa applications.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "The 30-day unilateral trial for 48 countries ends at 24:00 on 31 December 2026. As of 17-24 November 2026, China had not announced an extension: an MFA spokesperson said on 17 November 2026 that the policy was 'being studied'. Entries from 1 January 2027 cannot rely on visa-free entry unless a new notice is published. Slovakia's foreign ministry said on 10 November 2026 that China is ready to extend for Slovaks to 31 December 2027, but no Chinese notice confirming this was found.",
+    "Czech Republic (CZ) and Lithuania (LT) are EU members that are not on the visa-free list. The United States is also not covered.",
+    "Mongolia is shown as visa-exempt for 30 days by Wikipedia, but the official MFA mutual-exemption list and other sources do not confirm it, so it was left out. Mongolians should check with a Chinese embassy.",
+    "Stay lengths for the mutual agreements, other than the generic 30-day rule, come from secondary sources: the 90 days in 180 for AL, AM and BA, the 90 days for SM, the 90-in-180 cap for SG, TH, MY, GE, KZ, UZ, AZ, WS and SB, and the 90 days per calendar year for BY. Mauritius is listed conservatively at 30 days, though Wikipedia says 60.",
+    "Agreements covering only special categories of ordinary passports are not listed as groups: Bangladesh, Benin, Laos, Tajikistan, Moldova and Turkmenistan (public-affairs ordinary passports only), and North Macedonia's public-affairs passports (North Macedonian citizens are covered anyway by the unilateral trial). Russia also has a separate group-tour visa-free agreement.",
+    "Transit-without-visa (not listed as groups): a 240-hour (10-day) visa-free transit scheme covers more than 50 countries; Kyrgyzstan and Vietnam were added on 20 August 2026, bringing it to about 57. It requires onward travel to a third country and is limited to designated regions. This was reported by the National Immigration Administration and the Beijing government, but those pages were not opened in this research.",
+    "Region-specific schemes, not listed: Hainan allows 30-day visa-free entry for about 61 nationalities (Kyrgyzstan and Vietnam were added in August 2026). Guilin has an ASEAN tour-group scheme, and the Pearl River Delta has a 144-hour scheme for foreign tour groups coming from Hong Kong or Macao.",
+    "China has no tourist e-visa, no ETA and no tourist visa on arrival. Port visas, valid for up to 30 days, are for urgent non-tourist purposes with an invitation and cannot be planned on for tourism. Online visa-application pilots and e-visa studies were announced in March 2026, but no tourist e-visa route was confirmed as in force.",
+    "L visa fees depend on nationality and are set per country, so the fee is given as 0. A temporary fee reduction has applied in recent years and its current status was not confirmed. The approximate processing time of 4 working days was not confirmed on an official page.",
+    "The web search budget ran out before Mongolia's status, the per-country mutual stay lengths and the NIA lists could be checked further. The National Immigration Administration site (en.nia.gov.cn) could not be reached."
+  ],
+  "confidence": "medium"
+}

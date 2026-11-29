@@ -1,0 +1,77 @@
+{
+  "id": "KP",
+  "destinations": [
+    "KP"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "North Korea (DPRK) entry rules for visitors",
+  "summary": "No ordinary-passport holder can enter North Korea without a visa. There is no visa exemption, e-visa, visa on arrival or online travel authorisation. Tourism is possible only as a guided tour booked through an approved operator, which also obtains the visa. As of late 2026, operators report that tours are running only for Russian passport holders and that North Korea is closed to tourists of every other nationality. US passports are invalid for travel to North Korea unless the US State Department specially validates them.",
+  "visa": {
+    "name": "DPRK tourist visa (arranged through an approved tour operator; for routes via China often issued as a separate 'tourist card')",
+    "feeAmount": 0,
+    "feeCurrency": "USD",
+    "feeUsd": 0,
+    "feeKnown": false,
+    "processingDays": 30,
+    "processingNote": "No official processing time or fee is published. The visa is obtained by the tour operator from the DPRK embassy or consulate, or the state tourism company, as part of the tour package. Russian operators advise starting 30-45 days before travel. A Russian legislator has said the standard visa costs about 6,000 RUB and is included in the tour price; this is a secondary source and not an official tariff.",
+    "maxStayDays": 0,
+    "stayRule": "The visa is valid only for the approved tour itinerary, and visitors must stay with their guides at all times. No general maximum stay is published. The Rason zone uses 15- or 30-day entry permits instead of visas, but Rason is currently closed to tourists.",
+    "applyUrl": "https://www.kdmid.ru/docs/dprk/information-about-the-country/",
+    "applyAt": "Only through an approved tour operator, which works with the DPRK state tourism company and the DPRK embassy or consulate (for Russians, the embassy in Moscow or the consulate in Vladivostok). Independent applications are not accepted.",
+    "documents": [
+      "Passport (scan or original)",
+      "Completed DPRK visa application form supplied by the tour operator",
+      "Passport photo",
+      "Booked and paid tour with an approved operator",
+      "Employment details or CV (operators usually ask for this; journalists are normally refused tourist visas)"
+    ],
+    "passportValidity": "Russian MFA guidance: the passport must be valid for at least 3 months after the planned end of the trip. Many operators ask for 6 months and blank pages."
+  },
+  "groups": [],
+  "sources": [
+    {
+      "id": "ru-mfa-dprk",
+      "title": "Information about the country (DPRK) - consular information",
+      "publisher": "Ministry of Foreign Affairs of the Russian Federation (kdmid.ru)",
+      "url": "https://www.kdmid.ru/docs/dprk/information-about-the-country/",
+      "excerpt": "Владельцы общегражданских загранпаспортов обязаны получить визу для въезда в КНДР... Туристические визы можно оформить в упрощенном порядке [via the Korean national tourism company's representatives]... паспорт, действительный не менее 3 месяцев [after the trip]. Rason: формально въездные визы не требуются, однако вместо них необходимо оформить удостоверения (15 or 30 days).",
+      "official": true
+    },
+    {
+      "id": "us-fr-2026",
+      "title": "Extension of U.S. Passport Use Restriction for travel to the DPRK (Federal Register Vol. 91 No. 137, 20 July 2026)",
+      "publisher": "US Department of State / Federal Register",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14601.htm",
+      "excerpt": "US passports remain invalid for travel to, in, or through the DPRK unless specially validated; extension effective 1 September 2026, expires 31 August 2027.",
+      "official": true
+    },
+    {
+      "id": "koryo-2026",
+      "title": "North Korea Tourism 2026 - When Will the DPRK Reopen?",
+      "publisher": "Koryo Tours",
+      "url": "https://koryogroup.com/blog/north-korea-tourism-2026",
+      "excerpt": "As of June 2026, tourism to North Korea is open only to Russian passport holders and unavailable to everyone else. Chinese tourism is not confirmed, and the 2026 Pyongyang Marathon was cancelled about a month before it.",
+      "official": false
+    },
+    {
+      "id": "sbs-2026-10",
+      "title": "Chinese agencies promote Pyongyang and Wonsan-Kalma tours",
+      "publisher": "SBS News",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008823608",
+      "excerpt": "30 October 2026: Chinese agencies were advertising tours, including one for 20-27 November, but North Korea has not officially confirmed that Chinese tourists may enter again.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "North Korea publishes no official online visa rules, fee or nationality list, and no DPRK government page could be opened. The visa rules come from the Russian MFA consular page, and tourism status comes from tour operators and the press.",
+    "Tourism status as of 2026-11-28: operators (Koryo Tours, June 2026; Young Pioneer Tours, July 2026) report that only Russian passport holders can join tours. Every other nationality cannot currently get a tourist visa, even through an operator.",
+    "Chinese group tours to Pyongyang and Wonsan-Kalma were advertised for November 2026 (SBS, 30 Oct 2026), but North Korea has not officially confirmed that Chinese tourists may enter. Treat these tours as unconfirmed.",
+    "Rason opened to Western tourists on 20 Feb 2025 and closed again in early March 2025. The 2026 Pyongyang Marathon was cancelled. Openings have been reversed at short notice, so check with an operator just before travel.",
+    "US citizens: US passports are invalid for travel to, in, or through North Korea from 1 Sep 2026 to 31 Aug 2027 unless the State Department specially validates them (Federal Register, 20 July 2026). One secondary report says North Korea also bars US dual nationals; this could not be confirmed.",
+    "South Korean (KR) citizens need separate approval from their own government (Ministry of Unification) under South Korean law, and North Korea does not issue them ordinary tourist visas.",
+    "The visa fee is not officially published. Secondary sources give about 6,000 RUB (Russian route, included in the tour price) or USD 60-75, depending on the operator.",
+    "The Russian MFA asks for 3 months' passport validity after the trip, and many operators ask for 6 months. Use 6 months to be safe.",
+    "Only diplomatic and service passports have visa-free arrangements (for example Russia-DPRK, up to 90 days). These do not apply to ordinary passports, so no visa-free group is reported."
+  ],
+  "confidence": "low"
+}

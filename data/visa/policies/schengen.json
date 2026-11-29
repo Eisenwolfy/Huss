@@ -1,0 +1,1590 @@
+{
+  "id": "schengen",
+  "destinations": [
+    "AT",
+    "BE",
+    "BG",
+    "HR",
+    "CZ",
+    "DK",
+    "EE",
+    "FI",
+    "FR",
+    "DE",
+    "GR",
+    "HU",
+    "IS",
+    "IT",
+    "LV",
+    "LI",
+    "LT",
+    "LU",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SK",
+    "SI",
+    "ES",
+    "SE",
+    "CH",
+    "AD",
+    "MC",
+    "SM",
+    "VA"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "Schengen short-stay rules (common visa policy, Regulation (EU) 2018/1806 and the Visa Code)",
+  "summary": "Citizens of the EU, EEA and Switzerland have free movement. Ordinary passport holders of the 60 states and 4 other territories listed in Annex II of Regulation (EU) 2018/1806 can visit visa-free for up to 90 days in any 180-day period. Some of them must hold a biometric passport, and ETIAS is not yet operating, so there is nothing to apply for in advance. Every other nationality needs a uniform Schengen visa (type C), applied for at the consulate of the main destination country; it costs EUR 90 and is normally decided within 15 days.",
+  "visa": {
+    "name": "Uniform Schengen visa (short-stay visa, type C)",
+    "feeAmount": 90,
+    "feeCurrency": "EUR",
+    "feeUsd": 105,
+    "processingDays": 15,
+    "processingNote": "The Commission says the normal processing time is 15 days, and up to 45 days when more scrutiny or extra documents are needed. Apply no earlier than 6 months before travel and at least 15 days before the trip.",
+    "maxStayDays": 90,
+    "stayRule": "90 days in any 180-day period",
+    "applyUrl": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+    "applyAt": "The consulate of the Schengen country you will visit, or the external visa centre it uses. On a trip to several countries, apply to the one where you will spend the longest time; if the stays are equal, apply to the country you enter first.",
+    "documents": [
+      "Completed and signed Schengen visa application form",
+      "Recent photo meeting ICAO standards",
+      "Valid passport (see validity rule)",
+      "Fingerprints, taken at the application (some exemptions apply)",
+      "Travel medical insurance covering emergency care, hospitalisation and repatriation, valid in all Schengen states, with at least EUR 30,000 of cover",
+      "Proof of the purpose of the trip (itinerary, invitation or bookings)",
+      "Proof of accommodation",
+      "Proof of enough money for the stay",
+      "Proof of intention to return (return ticket, ties to home country)",
+      "Visa fee payment (EUR 90 adults, EUR 45 children aged 6-12)"
+    ],
+    "passportValidity": "Valid for at least 3 months after the planned date of leaving the Schengen area; for a multiple-entry visa, counted from leaving the last country visited. Issued within the previous 10 years, with at least 2 blank pages.",
+    "feeKnown": true
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Free movement",
+      "nationalities": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "IS",
+        "LI",
+        "NO",
+        "CH"
+      ],
+      "maxStayDays": 0,
+      "stayRule": "No fixed limit; EU free movement rules apply (registration may be required for stays over 3 months)",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Travel on a valid passport or national identity card.",
+      "sourceIds": [
+        "ec-schengen-area"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption",
+      "nationalities": [
+        "AE",
+        "AG",
+        "AR",
+        "AU",
+        "BB",
+        "BN",
+        "BR",
+        "BS",
+        "CA",
+        "CL",
+        "CO",
+        "CR",
+        "DM",
+        "FM",
+        "GD",
+        "GT",
+        "HN",
+        "IL",
+        "JP",
+        "KI",
+        "KN",
+        "KR",
+        "LC",
+        "MH",
+        "MU",
+        "MX",
+        "MY",
+        "NI",
+        "NR",
+        "NZ",
+        "PA",
+        "PE",
+        "PW",
+        "PY",
+        "SB",
+        "SC",
+        "SG",
+        "SV",
+        "TL",
+        "TO",
+        "TT",
+        "TV",
+        "GB",
+        "US",
+        "UY",
+        "VC",
+        "VE",
+        "WS",
+        "AD",
+        "MC",
+        "SM",
+        "VA",
+        "HK",
+        "MO",
+        "TW"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days in any 180-day period across the whole Schengen area",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports only. HK: only 'Hong Kong Special Administrative Region' passports. MO: only 'Região Administrativa Especial de Macau' passports. TW: only Taiwan passports that include an identity card number. GB: British citizens. Entry conditions apply: passport valid 3 months beyond departure and issued within 10 years, enough money, a justified purpose, and no SIS refusal alert. No paid work. EES biometric registration at the first crossing of the external border.",
+      "sourceIds": [
+        "eurlex-2018-1806-consolidated",
+        "ec-etias"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (biometric passport required)",
+      "nationalities": [
+        "AL",
+        "BA",
+        "MK",
+        "ME",
+        "RS",
+        "GE",
+        "MD",
+        "UA",
+        "XK"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days in any 180-day period across the whole Schengen area",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Only for holders of biometric (ICAO-compliant) passports; holders of non-biometric passports need a Schengen visa. RS includes passports issued by the Serbian Coordination Directorate (Koordinaciona uprava). GE: the exemption is suspended for diplomatic, service and official passports from March 2026 for 12 months; ordinary passports are not affected. The same entry conditions as for other visa-exempt travellers apply.",
+      "sourceIds": [
+        "eurlex-2018-1806-consolidated",
+        "eeas-georgia-suspension"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "With a Schengen residence permit or long-stay visa",
+      "nationalities": [],
+      "everyone": true,
+      "maxStayDays": 90,
+      "stayRule": "90 days in any 180-day period in the Schengen states other than the one that issued the permit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": true,
+      "requires": [
+        {
+          "issuers": [
+            "schengen"
+          ],
+          "kinds": [
+            "residence_permit"
+          ]
+        }
+      ],
+      "conditions": "A valid residence permit or long-stay (D) visa issued by a Schengen state takes the place of the visa for a short stay in the others. A valid passport is still needed, and the other entry conditions apply.",
+      "sourceIds": [
+        "eurlex-2016-399-borders-code",
+        "youreurope-non-eu-nationals"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "eurlex-2018-1806-consolidated",
+      "title": "Regulation (EU) 2018/1806, consolidated text of 30.12.2025 (Annex I and Annex II)",
+      "publisher": "EUR-Lex, Publications Office of the European Union",
+      "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+      "excerpt": "Annex II: list of third countries whose nationals are exempt from the requirement to be in possession of a visa when crossing the external borders of the Member States for stays of no more than 90 days in any 180-day period. It lists 60 states, Hong Kong SAR and Macao SAR, British nationals who are not British citizens, Taiwan and Kosovo, with biometric-passport footnotes for AL, BA, MK, ME, RS, GE, MD, UA and XK. Vanuatu is in Annex I (moved there by Regulation (EU) 2025/11). Latest amendment: Regulation (EU) 2025/2441.",
+      "official": true
+    },
+    {
+      "id": "ec-apply-visa",
+      "title": "Applying for a Schengen visa",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+      "excerpt": "EUR 90 for adults, EUR 45 for children aged 6-12 ... The normal processing time for a visa application is 15 days ... The passport's expiry date should be at least 3 months after the date of your departure from the Schengen area.",
+      "official": true
+    },
+    {
+      "id": "ec-etias",
+      "title": "European Travel Information and Authorisation System (ETIAS)",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en",
+      "excerpt": "ETIAS is currently not in operation and no applications for travel authorisations are collected at this point ... will inform about the specific date for the start of ETIAS several months prior to its launch.",
+      "official": true
+    },
+    {
+      "id": "ec-ees",
+      "title": "Entry/Exit System (EES)",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en",
+      "excerpt": "Launch date for the progressive start of operations set for 12 October 2025 ... The system became fully operational on 10 April 2026.",
+      "official": true
+    },
+    {
+      "id": "ec-schengen-area",
+      "title": "Schengen Area",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en",
+      "excerpt": "29 countries: 25 EU Member States and 4 non-EU countries (Iceland, Norway, Switzerland and Liechtenstein). Cyprus participates in Schengen cooperation but internal border controls have not yet been abolished; Ireland does not apply the Schengen rules.",
+      "official": true
+    },
+    {
+      "id": "eeas-georgia-suspension",
+      "title": "Commission suspends visa-free travel for Georgian holders of diplomatic, service or official passports under the revised Visa Suspension Mechanism",
+      "publisher": "European External Action Service, EU Delegation to Georgia",
+      "url": "https://www.eeas.europa.eu/delegations/georgia/commission-suspends-visa-free-travel-georgian-holders-diplomatic-service-or-official-passports-under_en",
+      "excerpt": "Commission Implementing Regulation (EU) 2026/496 of 6 March 2026 suspends the visa exemption for 12 months for holders of Georgian diplomatic, service and official passports; holders of ordinary passports are not affected.",
+      "official": true
+    },
+    {
+      "id": "monaco-embassy-visiting",
+      "title": "Visiting Monaco",
+      "publisher": "Embassy of Monaco in the United Kingdom (gouv.mc)",
+      "url": "https://embassy-to-uk.gouv.mc/en/Information-and-Services/Visiting-Monaco",
+      "excerpt": "Non-EEA nationals need a valid passport and a visa for the Schengen area, requested from the embassy of the Schengen country that is their entry point. There are no independent passport controls at the French-Monegasque border.",
+      "official": true
+    },
+    {
+      "id": "uk-fcdo-san-marino",
+      "title": "San Marino entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/san-marino/entry-requirements",
+      "excerpt": "You will need to travel through Italy to enter San Marino; San Marino follows Schengen area rules on passport validity.",
+      "official": true
+    },
+    {
+      "id": "uk-fcdo-andorra",
+      "title": "Andorra entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/andorra/entry-requirements",
+      "excerpt": "Andorra is outside the Schengen area and is reached through France or Spain, so Schengen entry requirements must be met for the transit.",
+      "official": true
+    },
+    {
+      "id": "wiki-schengen-visa-policy",
+      "title": "Visa policy of the Schengen Area",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_the_Schengen_Area",
+      "excerpt": "Annex II list cross-checked: it matches EUR-Lex, with Vanuatu removed and Kosovo, Georgia, Moldova and Ukraine visa-free with biometric passports.",
+      "official": false
+    },
+    {
+      "id": "eurlex-2016-399-borders-code",
+      "title": "Regulation (EU) 2016/399 (Schengen Borders Code), Article 6: entry conditions for third-country nationals",
+      "publisher": "EUR-Lex, Publications Office of the European Union",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/399/oj/eng",
+      "excerpt": "For intended stays on the territory of the Member States of a duration of no more than 90 days in any 180-day period ... the entry conditions for third-country nationals shall be the following: ... except where they hold a valid residence permit or a valid long-stay visa",
+      "official": true
+    },
+    {
+      "id": "youreurope-non-eu-nationals",
+      "title": "Travel documents for non-EU nationals",
+      "publisher": "European Union, Your Europe",
+      "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+      "excerpt": "Under these rules you must have a: valid travel document, visa (if needed, except if you hold a valid residence permit or a valid long stay visa)",
+      "official": true
+    },
+    {
+      "id": "at-bmeia-visa",
+      "title": "Visa – BMEIA - Außenministerium Österreich",
+      "publisher": "Federal Ministry for European and International Affairs of Austria (BMEIA)",
+      "url": "https://www.bmeia.gv.at/en/travel-stay/entrance-and-residence-in-austria/visa",
+      "excerpt": "As a rule, the processing time of an admissible Schengen visa application should not exceed 15 calendar days.",
+      "official": true
+    },
+    {
+      "id": "at-oesterreich-gv-applying-for-a-visa",
+      "title": "Applying for a visa",
+      "publisher": "oesterreich.gv.at, the Austrian federal government's citizen portal",
+      "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/visum_fuer_oesterreich/Seite.3550010.html",
+      "excerpt": "Schengen visas must be issued by the representation office (BMEIA) of the country in which the main travel destination of the visa applicant is located.",
+      "official": true
+    },
+    {
+      "id": "be-diplomatie-visa-for-belgium",
+      "title": "Visa for Belgium | FPS Foreign Affairs - Foreign Trade and Development Cooperation",
+      "publisher": "Federal Public Service Foreign Affairs of Belgium",
+      "url": "https://diplomatie.belgium.be/en/travel-belgium/visa-belgium",
+      "excerpt": "You should apply for your visa in person at the Belgian embassy or consulate which is competent for your country of residence, where you will be requested to communicate your travel destination as well as the circumstances of it.",
+      "official": true
+    },
+    {
+      "id": "be-embassy-egypt-visa-forms",
+      "title": "Visa forms | FPS Foreign Affairs - Foreign Trade and Development Cooperation",
+      "publisher": "Embassy of Belgium in Egypt (Federal Public Service Foreign Affairs of Belgium)",
+      "url": "https://egypt.diplomatie.belgium.be/en/travel-belgium/visa-belgium/general-information/visa-forms",
+      "excerpt": "The visa application must be signed and dated two times, at the point nr 37 AND on the last page, by the applicant.",
+      "official": true
+    },
+    {
+      "id": "bg-mfa-visa-for-bulgaria",
+      "title": "Visa for Bulgaria :: MFA",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Bulgaria",
+      "url": "https://mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
+      "excerpt": "A decision on a Schengen visa application is taken within 15 calendar days from the date of submission of an admissible application.",
+      "official": true
+    },
+    {
+      "id": "ch-sem-faq-entry",
+      "title": "FAQ – Entry",
+      "publisher": "State Secretariat for Migration (SEM), Switzerland",
+      "url": "https://www.sem.admin.ch/en/faq-entry",
+      "excerpt": "A category C visa is issued for stays of up to 90 days in any 180-day period.",
+      "official": true
+    },
+    {
+      "id": "cz-mzv-schengen-tourism",
+      "title": "Tourism | Ministry of Foreign Affairs of the Czech Republic",
+      "publisher": "Ministry of Foreign Affairs of the Czech Republic",
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/short_stay_visa/visa_for_a_stay_up_to_90_days_for_the.html",
+      "excerpt": "The processing time for Schengen visa applications is 15 days.",
+      "official": true
+    },
+    {
+      "id": "de-aa-visas-for-germany",
+      "title": "Visas for Germany - Federal Foreign Office",
+      "publisher": "Federal Foreign Office of Germany (Auswärtiges Amt)",
+      "url": "https://www.auswaertiges-amt.de/en/visa-service/215870-215870",
+      "excerpt": "The processing fee for a Schengen visa is normally EUR 90 and for a national visa (for longer stays) EUR 75.",
+      "official": true
+    },
+    {
+      "id": "de-aa-faq-visa",
+      "title": "Visa for Germany - Federal Foreign Office",
+      "publisher": "Federal Foreign Office of Germany (Auswärtiges Amt)",
+      "url": "https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/606848",
+      "excerpt": "For private visits, an invitation is usually required to confirm the purpose of the journey.",
+      "official": true
+    },
+    {
+      "id": "dk-um-how-to-apply-for-a-visa",
+      "title": "How to apply for a visa",
+      "publisher": "Ministry of Foreign Affairs of Denmark",
+      "url": "https://um.dk/en/travel-and-residence/how-to-apply-for-a-visa/",
+      "excerpt": "You are only allowed to stay in the Schengen area on a visitor's visa for up to 90 days over a period of 180 days.",
+      "official": true
+    },
+    {
+      "id": "dk-nyidanmark-private-and-tourist-visits",
+      "title": "Apply for a short term visa to private visits and tourist visits",
+      "publisher": "Danish Immigration Service (newtodenmark.dk)",
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa",
+      "excerpt": "The visa fee is normally 90 euro and for children from the age of six years and below the age of 12 years 45 euro.",
+      "official": true
+    },
+    {
+      "id": "dk-um-where-to-apply",
+      "title": "Where to apply for a visa or residence permit",
+      "publisher": "Ministry of Foreign Affairs of Denmark",
+      "url": "https://um.dk/en/travel-and-residence/where-to-apply/",
+      "excerpt": "Only citizens/residents of the country may apply.",
+      "official": true
+    },
+    {
+      "id": "dk-applyvisa",
+      "title": "ApplyVisa",
+      "publisher": "Ministry of Foreign Affairs of Denmark",
+      "url": "https://applyvisa.um.dk/NVP.App/frontpage",
+      "excerpt": "The length of stay must not exceed 90 days in any six months period.",
+      "official": true
+    },
+    {
+      "id": "ee-vm-application-schengen-visa",
+      "title": "Application for a Schengen visa | Välisministeerium",
+      "publisher": "Ministry of Foreign Affairs of Estonia",
+      "url": "https://www.vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa",
+      "excerpt": "| Schengen visa | 90 Euros |",
+      "official": true
+    },
+    {
+      "id": "es-exteriores-manila-schengen-visas",
+      "title": "Schengen visas",
+      "publisher": "Ministry of Foreign Affairs, European Union and Cooperation of Spain (Embassy of Spain in Manila)",
+      "url": "https://www.exteriores.gob.es/Embajadas/manila/en/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx",
+      "excerpt": "The passport must be valid for at least 3 months beyond the planned departure date from the Schengen territory.",
+      "official": true
+    },
+    {
+      "id": "fi-um-visa-to-visit-finland",
+      "title": "A visa to visit Finland - Ministry for Foreign Affairs",
+      "publisher": "Ministry for Foreign Affairs of Finland",
+      "url": "https://um.fi/visa-to-visit-finland",
+      "excerpt": "The Schengen category C visa allows its holder to travel in the Schengen Area on a short-term and temporary basis for no more than 90 days over a period of 180 days.",
+      "official": true
+    },
+    {
+      "id": "fr-france-visas-short-stay",
+      "title": "Short-stay visa - France-Visas",
+      "publisher": "France-Visas, the French government's official visa website (Ministry for Europe and Foreign Affairs / Ministry of the Interior)",
+      "url": "https://france-visas.gouv.fr/en/visa-de-court-sejour",
+      "excerpt": "It is not to exceed 90 days over any period of 180 consecutive days.",
+      "official": true
+    },
+    {
+      "id": "hr-mvep-applying-schengen-visa",
+      "title": "Applying for a Schengen visa for Croatia",
+      "publisher": "Ministry of Foreign and European Affairs of the Republic of Croatia",
+      "url": "https://mvep.gov.hr/consular-information-22850/consular-information-22802/visas-22807/issuance-procedure/applying-for-a-schengen-visa-for-croatia/262010",
+      "excerpt": "A short-stay visa (C) is an authorisation for an intended stay on the territory of the Member States not exceeding 90 days in any 180-day period.",
+      "official": true
+    },
+    {
+      "id": "hr-mvep-supporting-documents",
+      "title": "Supporting documents for Schengen visa",
+      "publisher": "Ministry of Foreign and European Affairs of the Republic of Croatia",
+      "url": "https://mvep.gov.hr/consular-information-22850/consular-information-22802/visas-22807/issuance-procedure/supporting-documents-for-schengen-visa/22821",
+      "excerpt": "When submitting an application, it is necessary to submit a completed and signed visa application form, prescribed documentation and provide fingerprints.",
+      "official": true
+    },
+    {
+      "id": "hr-mvep-visa-application-forms",
+      "title": "Visa Application",
+      "publisher": "Ministry of Foreign and European Affairs of the Republic of Croatia",
+      "url": "https://mvep.gov.hr/?id=245210&pregled=1",
+      "excerpt": "Applicants must fill out the prescribed visa application form in Latin alphabet, with capital letters and sign it personally.",
+      "official": true
+    },
+    {
+      "id": "hu-konzinfo-short-term-stay",
+      "title": "Short Term Stay | Konzuli tájékoztatás",
+      "publisher": "Ministry of Foreign Affairs and Trade of Hungary (Consular Service)",
+      "url": "https://konzinfo.mfa.gov.hu/en/short-term-stay",
+      "excerpt": "A visa application shall be decided on within 15 calendar days.",
+      "official": true
+    },
+    {
+      "id": "is-island-get-a-visa",
+      "title": "Apply for a visa to Iceland (Schengen-visa) | Ísland.is",
+      "publisher": "Ministry for Foreign Affairs of Iceland, on Ísland.is",
+      "url": "https://island.is/en/get-a-visa",
+      "excerpt": "A uniform Schengen visa, issued by one of the Schengen states, is valid for travel within the whole Schengen area for up to 90 days.",
+      "official": true
+    },
+    {
+      "id": "is-island-supporting-documents",
+      "title": "Apply for a visa to Iceland (Schengen-visa) | Ísland.is",
+      "publisher": "Ministry for Foreign Affairs of Iceland, on Ísland.is",
+      "url": "https://island.is/en/get-a-visa/supporting-documents",
+      "excerpt": "Must be valid at least three (3) months beyond the planned stay.",
+      "official": true
+    },
+    {
+      "id": "is-visa-government-online-application",
+      "title": "Application",
+      "publisher": "Ministry for Foreign Affairs of Iceland",
+      "url": "https://visa.government.is/",
+      "excerpt": "The application processing time is generally 15 days, excluding the transfer of applications to/from VFS.",
+      "official": true
+    },
+    {
+      "id": "it-esteri-entry-visa",
+      "title": "The entry visa",
+      "publisher": "Ministry of Foreign Affairs and International Cooperation of Italy",
+      "url": "https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/",
+      "excerpt": "The visa issued by Italian Representations abroad allows access – for transit or for a short stay (up to 90 days) – both in Italy and in the other countries that apply the Schengen Convention, and is known as the “Uniform Schengen Visa” (USV).",
+      "official": true
+    },
+    {
+      "id": "it-e-application-visa",
+      "title": "E-Application Visa",
+      "publisher": "Ministry of Foreign Affairs and International Cooperation of Italy",
+      "url": "https://e-applicationvisa.esteri.it/",
+      "excerpt": "E-@pplication is designed only for applications for a short-term visa for a stay of up to 90 days in the Schengen countries (Schengen visa).",
+      "official": true
+    },
+    {
+      "id": "li-embassy-brussels-entry-visa",
+      "title": "Einreise (Visa) und Aufenthalt in Liechtenstein - Liechtenstein National Administration",
+      "publisher": "Embassy of Liechtenstein in Brussels, Liechtenstein National Administration",
+      "url": "https://www.llv.li/en/national-administration/diplomatic-representations/brussels-b-/einreise-visa-und-aufenthalt-in-liechtenstein",
+      "excerpt": "Individuals requiring a visa residing in Belgium, Luxembourg and the Netherlands can submit their visa application to the Swiss Regional Consular Center Benelux in The Hague.",
+      "official": true
+    },
+    {
+      "id": "lt-migris-schengen-visa",
+      "title": "Migris – To issue a Schengen visa",
+      "publisher": "Migration Department under the Ministry of the Interior of the Republic of Lithuania (MIGRIS)",
+      "url": "https://www.migracija.lt/service/uzsienieciams?lang=en#v-sv-isduoti-sengeno-viza",
+      "excerpt": "In order to obtain a Schengen visa, you should apply to the Lithuanian Visa Service in a foreign state or through the reception centras, or to the diplomatic mission or consular post of another Schengen State representing the Republic of Lithuania abroad.",
+      "official": true
+    },
+    {
+      "id": "lu-mae-visa",
+      "title": "Visa - Ministry of Foreign and European Affairs, Defence, Development Cooperation and Foreign Trade - The Luxembourg Government",
+      "publisher": "Ministry of Foreign and European Affairs of Luxembourg",
+      "url": "https://mae.gouvernement.lu/en/services-aux-citoyens/visa-immigration.html",
+      "excerpt": "Visa applications are generally processed within 15 calendar days from the date of submission.",
+      "official": true
+    },
+    {
+      "id": "lu-guichet-entry-visa",
+      "title": "Luxembourg entry visa for third-country nationals - Guichet.lu - Luxembourg",
+      "publisher": "Guichet.lu, the Luxembourg government's administrative portal",
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/autres/entree-visa.html",
+      "excerpt": "Decisions on applications will be taken within 15 calendar days of the date of submission.",
+      "official": true
+    },
+    {
+      "id": "lv-mfa-applying-visa",
+      "title": "Applying for a visa | Ārlietu ministrija",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Latvia",
+      "url": "https://www.mfa.gov.lv/en/applying-visa",
+      "excerpt": "Visa applications to Latvia's diplomatic and consular missions shall be lodged through external service provider VFS Global.",
+      "official": true
+    },
+    {
+      "id": "lv-mfa-documents-required",
+      "title": "Documents required to apply for a visa | Ārlietu ministrija",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Latvia",
+      "url": "https://www.mfa.gov.lv/en/documents-required-apply-visa",
+      "excerpt": "be valid at least three months beyond the date on which you intend to leave the Schengen territory,",
+      "official": true
+    },
+    {
+      "id": "lv-mfa-processing",
+      "title": "Processing of visa applications and prior consultation | Ārlietu ministrija",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Latvia",
+      "url": "https://www.mfa.gov.lv/en/processing-visa-applications-and-prior-consultation",
+      "excerpt": "A decision on a visa application is made within 15 calendar days of the date of the lodging of an application.",
+      "official": true
+    },
+    {
+      "id": "mt-missions-visa-faqs",
+      "title": "General Visa Questions",
+      "publisher": "Ministry for Foreign Affairs and Tourism of Malta",
+      "url": "https://missions.foreign.gov.mt/visa-faqs/",
+      "excerpt": "Applicants are required to lodge their applications at the Maltese diplomatic mission located in their country of residence.",
+      "official": true
+    },
+    {
+      "id": "nl-netherlandsworldwide-schengen-visa",
+      "title": "How to apply for a Schengen visa for the Netherlands in your country | NetherlandsWorldwide",
+      "publisher": "Ministry of Foreign Affairs of the Netherlands (NetherlandsWorldwide)",
+      "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa",
+      "excerpt": "Where you can submit your application depends on where you live:",
+      "official": true
+    },
+    {
+      "id": "nl-netherlandsworldwide-checklist-tourism",
+      "title": "Checklist: Applying for a Schengen visa for tourism | NetherlandsWorldwide",
+      "publisher": "Ministry of Foreign Affairs of the Netherlands (NetherlandsWorldwide)",
+      "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/checklist-schengen-visa-tourism",
+      "excerpt": "You will need a valid travel document, such as a passport.",
+      "official": true
+    },
+    {
+      "id": "nl-mfa-online-schengen-form",
+      "title": "Ministry of Foreign Affairs",
+      "publisher": "Ministry of Foreign Affairs of the Netherlands (consular online services)",
+      "url": "https://consular.mfaservices.nl/schengen-visa/short-stay?lang=en",
+      "excerpt": "A valid Schengen visa allows you to stay in the Schengen area for a maximum of 90 days within a 180-day period.",
+      "official": true
+    },
+    {
+      "id": "no-udi-visitor-visa",
+      "title": "Want to apply: Visitor visas for Norway - UDI",
+      "publisher": "Norwegian Directorate of Immigration (UDI)",
+      "url": "https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/",
+      "excerpt": "If you plan to visit Norway for up to 90 days, you can apply for a visitor visa.",
+      "official": true
+    },
+    {
+      "id": "no-udi-how-to-apply",
+      "title": "How to apply for a visitor visa - UDI",
+      "publisher": "Norwegian Directorate of Immigration (UDI)",
+      "url": "https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/tourism-or-visit-norway-for-other-reasons1/how-to-apply-for-a-visitors-visa/",
+      "excerpt": "You can hand in your application at the visa application centre, an embassy or a consulate no earlier than six months before you travel.",
+      "official": true
+    },
+    {
+      "id": "pl-mfa-visas",
+      "title": "VISAS - Ministry of Foreign Affairs Republic of Poland - Gov.pl website",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Poland",
+      "url": "https://www.gov.pl/web/diplomacy/visas",
+      "excerpt": "The Uniform Schengen Visa is valid in the Schengen Area and permits its holder to remain in the territory of all of the Schengen Area Member Countries for a maximum of 90 days during a 180-day period.",
+      "official": true
+    },
+    {
+      "id": "pt-vistos-where-to-lodge",
+      "title": "Where should you lodge a visa application",
+      "publisher": "Ministry of Foreign Affairs of Portugal (Visa portal)",
+      "url": "https://vistos.mne.gov.pt/en/short-stay-visas-schengen/general-information/where-should-you-lodge-a-visa-application",
+      "excerpt": "According to your nationality and/or country of residency, if your country of residency is different from that of your nationality, refer to the Portuguese consular post below where to lodge a Schengen visa:",
+      "official": true
+    },
+    {
+      "id": "pt-vistos-short-stay-documents",
+      "title": "Short Stay Visa - Required Documentation",
+      "publisher": "Ministry of Foreign Affairs of Portugal (Visa portal)",
+      "url": "https://vistos.mne.gov.pt/en/short-stay-visas-schengen/required-documentation/short-stay-visa",
+      "excerpt": "For applying for a short-stay Schengen visa, the following documentation is required:",
+      "official": true
+    },
+    {
+      "id": "pt-vistos-application-forms",
+      "title": "Application forms",
+      "publisher": "Ministry of Foreign Affairs of Portugal (Visa portal)",
+      "url": "https://vistos.mne.gov.pt/en/short-stay-visas-schengen/general-information/application-forms",
+      "excerpt": "Each applicant shall submit a complete and signed application form individually.",
+      "official": true
+    },
+    {
+      "id": "ro-eviza-supporting-documents",
+      "title": "eViza | Ministerul Afacerilor Externe",
+      "publisher": "Ministry of Foreign Affairs of Romania",
+      "url": "https://eviza.mae.ro/SupportingDocuments",
+      "excerpt": "A visa application is lodged at the diplomatic missions or consular posts of Romania competent in the area of domicile or residence of the applicant.",
+      "official": true
+    },
+    {
+      "id": "se-migrationsverket-schengen-visa",
+      "title": "Apply for a Schengen visa (visiting Sweden for up to 90 days) – Swedish Migration Agency",
+      "publisher": "Swedish Migration Agency (Migrationsverket)",
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html",
+      "excerpt": "In many countries, Sweden has an agreement with an external service provider, VFS Global, which receives applications for Schengen visas.",
+      "official": true
+    },
+    {
+      "id": "si-gov-entry-and-residence",
+      "title": "Entry and residence",
+      "publisher": "Government of the Republic of Slovenia (Ministry of Foreign and European Affairs)",
+      "url": "https://www.gov.si/en/topics/entry-and-residence/",
+      "excerpt": "The normal processing time for a visa application is 15 days.",
+      "official": true
+    },
+    {
+      "id": "sk-mzv-visa-for-foreigners",
+      "title": "Visa for foreigners to enter the Slovak Republic | Ministry of Foreign and European Affairs of the Slovak Republic",
+      "publisher": "Ministry of Foreign and European Affairs of the Slovak Republic",
+      "url": "https://www.mzv.sk/en/services/information-for-foreigners/visas-for-foreigners-to-enter-sr",
+      "excerpt": "The visa application should in principle be lodged at least 15 calendar days before the intended visit, taking into account the deadlines of the diplomatic mission for making a decision on the application.",
+      "official": true
+    }
+  ],
+  "caveats": [
+    "ETIAS was not operating on 2026-11-27. The Commission's ETIAS page says it is 'currently not in operation and no applications ... are collected' and that the start date will be announced several months ahead. The earlier 'last quarter of 2026' target appears to have been dropped; secondary reporting points to 2027. Visa-exempt nationals are therefore marked visa_free. Once ETIAS starts, they will need an authorisation, with a transition and grace period. Beware of unofficial 'ETIAS' sites taking applications now.",
+    "EES (Entry/Exit System): progressive start on 12 October 2025, fully operational since 10 April 2026 (European Commission). Non-EU short-stay visitors, visa-exempt or not, have fingerprints and a facial image taken at their first crossing of the external border, and passport stamping has ended.",
+    "Lists come from the EUR-Lex consolidated text of Regulation 2018/1806 dated 30.12.2025 (last amendment Regulation (EU) 2025/2441, the revised suspension mechanism). Searches found no 2026 amendment to Annex I or II, but no newer consolidated version could be opened to confirm this.",
+    "Georgia: Commission Implementing Regulation (EU) 2026/496 of 6 March 2026 suspends visa-free travel for 12 months, but only for diplomatic, service and official passports. Ordinary passports stay visa-free. The revised suspension mechanism (in force December 2025) lets the Commission suspend exemptions quickly, so recheck before travel.",
+    "Vanuatu was moved to Annex I (visa required) by Regulation (EU) 2025/11, following the suspension that ran from 4 February 2023. Vanuatu nationals need a Schengen visa.",
+    "British nationals who are not British citizens (BN(O), BOTC including Gibraltar, BOC, BPP and BS) are also visa-exempt under Annex II part 3. There is no separate ISO code for them, so GB in the data means British citizens.",
+    "Cyprus and Ireland are EU members but not full Schengen members. They run their own short-stay visa regimes, and a Schengen visa is not automatically valid there; Cyprus counts its 90 days separately. Bulgaria and Romania are full Schengen members since 1 January 2025.",
+    "The 90/180-day limit covers the whole Schengen area. Some bilateral visa-waiver agreements between individual Schengen states and certain countries (for example some for US, Australian, New Zealand or Canadian citizens) can allow extra time in that one state; these are not covered here.",
+    "The EUR 90 fee is the standard Visa Code fee (since June 2024). Countries with an EU visa facilitation agreement (for example Armenia, Azerbaijan and Cape Verde) pay a reduced EUR 35, and some groups are exempt (children under 6, students on study trips, and others). The USD figure uses roughly 1 EUR = 1.16 USD.",
+    "Andorra: not in the Schengen area or the EU and has no airport, so it is reached only through France or Spain. Andorra has no visa requirement of its own, but visitors must meet Schengen entry rules to cross France or Spain. Visa-required nationals need at least a double-entry or multiple-entry Schengen visa, because leaving Andorra means re-entering the Schengen area. Sources disagree on whether double entry is enough; I could not open the official Andorran page to confirm.",
+    "Monaco: applies Schengen rules through its agreements with France and has no border controls with France. Visa-required nationals need a Schengen visa, or a visa limited to France, from the consulate of their Schengen entry country (official Monaco embassy site). Monaco follows this policy in effect.",
+    "San Marino: no border controls with Italy and no visa policy of its own; it is reached through Italy, so in practice Schengen rules apply (UK FCDO; Singapore MFA). Long stays need a permit from San Marino; sources disagree on the threshold.",
+    "Vatican City (Holy See): reached only from Rome, with no border controls with Italy; in practice, entry follows Italian/Schengen rules. I found no official Vatican page on visitor entry, so this comes from secondary sources.",
+    "Some footnotes in Annex II say the exemption applies once a visa-waiver agreement with the EU enters into force (for example AE, CO, PE, DM, GD, KI, LC, MH, FM, NR, PW, WS, SB, TL, TO, TV, VC). All of these agreements are in force according to the Commission and Wikipedia, but I did not check each agreement in the Official Journal.",
+    "A planned EU online visa application platform (EU VAP) is due to be phased in; until it is, most applications are still made on paper or through each state's own portal."
+  ],
+  "confidence": "medium",
+  "countries": {
+    "AT": {
+      "visa": {
+        "feeAmount": 90,
+        "feeCurrency": "EUR",
+        "feeUsd": 105,
+        "feeKnown": true,
+        "processingDays": 15,
+        "processingNote": "Processing: 15 calendar days (at-bmeia-visa).",
+        "applyAt": "at the competent Consulate",
+        "documents": [
+          "a correctly completed visa application form",
+          "a valid passport not older than 10 years, valid for three months after expiry of the visa and with two free pages",
+          "an ICAO-compliant passport photo",
+          "consent to the collection of fingerprints (unless already stored within the last 59 months)",
+          "proof of the visa fee having been paid",
+          "proof of the plausibility and verifiability of the purpose of the trip to Austria",
+          "means of substance for living and travel expenses from own assets or income",
+          "adequate and valid travel medical insurance covering the period of the intended stay (minimum coverage of € 30,000 for a multiple-entry visa)",
+          "A fully completed and personally signed application form",
+          "Passport photo according to ICAO criteria (colour, 35x45 mm)",
+          "Passport (at least 2 free pages, not older than 10 years, valid for at least three months beyond the duration of the applied for visa)",
+          "Recording of biometric data in the form of fingerprints if not collected within the last 59 months in the course of a decision on a Schengen visa application (ten fingerprints, taken with flat fingers and digitally recorded)",
+          "Copy of the passport data sheet (the page on which the photograph is located)",
+          "Copies of previous Schengen visa",
+          "Proof of the means of transport (reservation OR booking; presentation of a paid ticket is not required)",
+          "For travel by car: Driving licence, green insurance card, registration certificate",
+          "Travel, health and accident insurance (minimum coverage € 30,000, including repatriation for medical reasons) valid for the Schengen area. Family members of EEA citizens and Swiss citizens exercising their right to freedom of movement are exempt from this obligation",
+          "For visiting trips, an informal letter of invitation may be presented",
+          "If the applicant cannot provide proof of sufficient own financial means: eight-digit ID number of the Electronic Declaration of Sponsorship (the inviter can submit an electronic declaration of sponsorship to the police department locally responsible for his/her place of residence)",
+          "Certified power of attorney from parents for underage children travelling unaccompanied by parents",
+          "Evidence of the applicant's economic, family and social roots in his or her home country (e.g. ownership of property in the country of origin, employment, confirmation of studies, pension entitlement, proof of family ties)",
+          "visa application form",
+          "a travel document valid in Austria, with a validity period exceeding the duration of the visa by at least three months and with at least two empty pages, that was issued within the last ten years",
+          "a passport photo (portrait format, 35 x 45 mm) in accordance with the specified passport photo criteria",
+          "presentation of an fully comprehensive travel health insurance policy for the planned duration of the stay (amount of cover: 30.000 Euro, valid for the entire Schengen area)"
+        ],
+        "passportValidity": "a valid passport not older than 10 years, valid for three months after expiry of the visa and with two free pages"
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "Visa for travels to Austria have to be applied for at the competent Austrian Consulate, which is placed in the country where the applicant legally resides.",
+        "missions": []
+      },
+      "caveats": [],
+      "sourceIds": [
+        "at-bmeia-visa",
+        "at-oesterreich-gv-applying-for-a-visa"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "BE": {
+      "visa": {
+        "applyAt": "In person at the Belgian embassy or consulate which is competent for your country of residence; in a number of cases through an external service provider (outsourcing partner)",
+        "documents": [
+          "visa application form",
+          "letter of guarantee in the prescribed form (Short stay: Individual tourism)"
+        ]
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "You should apply for your visa in person at the Belgian embassy or consulate which is competent for your country of residence, where you will be requested to communicate your travel destination as well as the circumstances of it.",
+        "missions": []
+      },
+      "caveats": [],
+      "sourceIds": [
+        "be-diplomatie-visa-for-belgium",
+        "be-embassy-egypt-visa-forms"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "BG": {
+      "visa": {
+        "feeAmount": 90,
+        "feeCurrency": "EUR",
+        "feeUsd": 105,
+        "feeKnown": true,
+        "processingDays": 15,
+        "processingNote": "Processing: 15 calendar days (bg-mfa-visa-for-bulgaria).",
+        "applyUrl": "https://www.vfsglobal.com/en/individuals/index.html",
+        "applyAt": "Directly at a Bulgarian representation abroad; Through an external visa service provider at the respective visa centers - https://www.vfsglobal.com/en/individuals/index.html",
+        "documents": [
+          "Photocopy of the first page of the foreign travel document",
+          "Photocopy of the latest Bulgarian and Schengen visas, if any",
+          "A color photograph measuring 3.5 cm x 4.5 cm against a light background",
+          "Health insurance valid for EU member states for the entire period of the trip, covering all costs for repatriation, emergency medical assistance, and emergency hospital treatment for the period of stay specified in the visa",
+          "Proof of secured transport (round trip), tickets, or travel reservation"
+        ],
+        "passportValidity": "Its validity expires at least three months after the planned date of departure from the territory of the Republic of Bulgaria"
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "As a general rule, you must apply for a Schengen visa at the consulate with territorial responsibility for the country where you legally reside.",
+        "missions": []
+      },
+      "caveats": [],
+      "sourceIds": [
+        "bg-mfa-visa-for-bulgaria"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "CH": {
+      "visa": {
+        "feeAmount": 90,
+        "feeCurrency": "EUR",
+        "feeUsd": 105,
+        "feeKnown": true,
+        "processingDays": 15,
+        "processingNote": "Processing: within 15 days (ch-sem-faq-entry).",
+        "applyAt": "submitted online using the application form provided or directly to the Swiss representation responsible for your place of residence",
+        "documents": [
+          "the visa application",
+          "travel document",
+          "photograph",
+          "other relevant documents"
+        ]
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "Applications for a category C visa must be submitted online using the application form provided or directly to the Swiss representation responsible for your place of residence.",
+        "missions": []
+      },
+      "caveats": [],
+      "sourceIds": [
+        "ch-sem-faq-entry"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "CZ": {
+      "visa": {
+        "processingDays": 15,
+        "processingNote": "Processing: 15 days (cz-mzv-schengen-tourism).",
+        "applyAt": "FIND THE CONSULATE / VISA CENTER WHERE YOU WILL APPLY",
+        "documents": [
+          "PASSPORT",
+          "APPLICATION FORM",
+          "PHOTO",
+          "SUPPORTING DOCUMENTS ON PURPOSE OF STAY (for example organized trip reservation, individual trip reservation, travel agency confirmation, plan of journey, paid or pre-paid travel agency invoice etc.)",
+          "ACCOMMODATION",
+          "FINANCIAL MEANS",
+          "DOCUMENT PROVING INTENTION TO LEAVE SCHENGEN (mostly air ticket reservation / other reservation + proof of ties and integration in the home county)",
+          "TRAVEL MEDICAL INSURANCE",
+          "SUPPORTING DOCUMENTS BASED ON HARMONIZED LISTS"
+        ],
+        "passportValidity": "valid passport"
+      },
+      "caveats": [],
+      "sourceIds": [
+        "cz-mzv-schengen-tourism"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "DE": {
+      "visa": {
+        "feeAmount": 90,
+        "feeCurrency": "EUR",
+        "feeUsd": 105,
+        "feeKnown": true,
+        "processingDays": 15,
+        "processingNote": "Processing: up to 15 calendar days (de-aa-visas-for-germany).",
+        "applyAt": "at a German mission abroad; Schengen applications cannot yet be accepted online through the Consular Services Portal",
+        "documents": [
+          "invitation (usually required for private visits to confirm the purpose of the journey)",
+          "formal pledge to cover all costs (declaration of commitment), if the visitor is not able to fully cover the expenses of the trip"
+        ],
+        "passportValidity": "valid at least for another three months on the planned date of departure from Germany, and issued within the last 10 years"
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "Ratione loci competence (local responsibility) for processing visa applications lies with the mission responsible for the area in which you have your ordinary residence or domicile.",
+        "missions": []
+      },
+      "caveats": [],
+      "sourceIds": [
+        "de-aa-visas-for-germany",
+        "de-aa-faq-visa"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "DK": {
+      "visa": {
+        "processingDays": 15,
+        "processingNote": "Processing: Case processing time for visa applications at the Danish Missions is 15 days. (dk-um-how-to-apply-for-a-visa); up to 15 calendar days, when all required documentation has been provided (dk-um-how-to-apply-for-a-visa). Fees stated: 90 euro (dk-nyidanmark-private-and-tourist-visits); approximately DKK 598 for the standard fee (dk-applyvisa).",
+        "applyAt": "Danish Missions or the local Visa Application Centre (VFS Global), with the online application made via ApplyVisa",
+        "documents": [
+          "signed cover letter from ApplyVisa",
+          "passport",
+          "supporting documents",
+          "passport photo which is no older than 6 months prior to application",
+          "signed cover letter",
+          "other required documents",
+          "biometrics (photo and, where applicable, fingerprints)"
+        ],
+        "passportValidity": "valid for a minimum of at least three months after the intended date of departure from the Schengen area"
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "You can submit your application in your country of residence.",
+        "missions": [
+          {
+            "residenceCountries": [
+              "CU"
+            ],
+            "name": "Embassy of Sweden",
+            "city": "Havana",
+            "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/cuba/going-to-sweden/visiting-sweden/apply-for-a-visa/",
+            "note": "",
+            "sourceIds": [
+              "dk-um-where-to-apply"
+            ]
+          },
+          {
+            "residenceCountries": [
+              "CY"
+            ],
+            "name": "Embassy of Germany",
+            "city": "Nicosia",
+            "url": "",
+            "note": "",
+            "sourceIds": [
+              "dk-um-where-to-apply"
+            ]
+          },
+          {
+            "residenceCountries": [
+              "DO"
+            ],
+            "name": "Embassy of France",
+            "city": "Santo Domingo",
+            "url": "",
+            "note": "",
+            "sourceIds": [
+              "dk-um-where-to-apply"
+            ]
+          },
+          {
+            "residenceCountries": [
+              "EC"
+            ],
+            "name": "Swedish Visa Application Centre, VFS Global",
+            "city": "Quito",
+            "url": "",
+            "note": "",
+            "sourceIds": [
+              "dk-um-where-to-apply"
+            ]
+          },
+          {
+            "residenceCountries": [
+              "KP"
+            ],
+            "name": "Embassy of Sweden",
+            "city": "Pyongyang",
+            "url": "",
+            "note": "",
+            "sourceIds": [
+              "dk-um-where-to-apply"
+            ]
+          },
+          {
+            "residenceCountries": [
+              "PE"
+            ],
+            "name": "Embassy of Finland",
+            "city": "Lima",
+            "url": "",
+            "note": "",
+            "sourceIds": [
+              "dk-um-where-to-apply"
+            ]
+          }
+        ]
+      },
+      "caveats": [
+        "Its official pages disagree. Standard visa fee differs between pages: 90 euro (dk-nyidanmark-private-and-tourist-visits); approximately DKK 598 for the standard fee (dk-applyvisa). Marked as not known."
+      ],
+      "sourceIds": [
+        "dk-um-how-to-apply-for-a-visa",
+        "dk-nyidanmark-private-and-tourist-visits",
+        "dk-um-where-to-apply",
+        "dk-applyvisa"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "EE": {
+      "visa": {
+        "feeAmount": 90,
+        "feeCurrency": "EUR",
+        "feeUsd": 105,
+        "feeKnown": true,
+        "processingDays": 15,
+        "processingNote": "Processing: within 15 days from the date the application has been considered admissible (ee-vm-application-schengen-visa).",
+        "applyAt": "at the consulate of the country that you intend to visit; as a general rule visa application is lodged in the residence country",
+        "documents": [
+          "Schengen visa application form",
+          "travel document (passport)",
+          "photograph",
+          "supporting documents indicating the purpose of the journey",
+          "proof of accommodation or sufficient means to cover the cost of accommodation",
+          "proof of sufficient means of subsistence both for the duration of the intended stay and for the return to his country of origin or residence"
+        ],
+        "passportValidity": "travel document must be issued within last 10 years, must be valid at least three months beyond the intended departure from Schengen area and must include at least two free pages intended for affixing visas"
+      },
+      "caveats": [],
+      "sourceIds": [
+        "ee-vm-application-schengen-visa"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "ES": {
+      "visa": {
+        "feeAmount": 80,
+        "feeCurrency": "EUR",
+        "feeUsd": 94,
+        "feeKnown": true,
+        "processingDays": 15,
+        "processingNote": "Processing: 15 calendar days as of the day after the application submission date (es-exteriores-manila-schengen-visas).",
+        "applyAt": "Submitted in person at the Consular Office or, when available, at the Visa Application Centre. In either case, an appointment is necessary.",
+        "documents": [
+          "Schengen visa application form",
+          "Photograph",
+          "Valid, unexpired passport. Original and a photocopy of the page or pages of the passport that contain biometric data",
+          "Travel medical insurance",
+          "Payment of the visa fee",
+          "Documents corroborating the purpose of travel and the specifics of the stay, that the visa applicant has sufficient financial means, as well as the intention of the visa applicant to leave the Schengen area before the visa expires",
+          "Proof of residence in the consular district."
+        ],
+        "passportValidity": "valid for at least 3 months beyond the planned departure date from the Schengen territory"
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "This Consular Office is competent to accept visa applications from third-country nationals residing in the consular district who are travelling to Spain as their only or main destination.",
+        "missions": []
+      },
+      "caveats": [],
+      "sourceIds": [
+        "es-exteriores-manila-schengen-visas"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "FI": {
+      "visa": {
+        "processingDays": 15,
+        "processingNote": "Processing: 15 days (fi-um-visa-to-visit-finland).",
+        "applyAt": "at the Visa Application Centre indicated by a Finnish mission, at a Finnish mission or at a Schengen country mission representing Finland",
+        "documents": [
+          "The visa application form completed and signed",
+          "One photograph",
+          "A passport",
+          "Travel insurance",
+          "Supporting documents",
+          "Parental consent is required for minors"
+        ],
+        "passportValidity": "valid for at least three (3) months after the end of your intended travel and issued no later than ten (10) years ago"
+      },
+      "caveats": [],
+      "sourceIds": [
+        "fi-um-visa-to-visit-finland"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "FR": {
+      "visa": {
+        "applyAt": "you start your process online"
+      },
+      "caveats": [],
+      "sourceIds": [
+        "fr-france-visas-short-stay"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "HR": {
+      "visa": {
+        "applyAt": "embassy/consulate of the Schengen area Member State that is the main destination of the travel; if the main destination is Croatia, the competent Croatian embassy/consulate or VFS Global Visa Application Center",
+        "documents": [
+          "completed and signed visa application form",
+          "prescribed documentation with photograph",
+          "Visa application form, completed and signed by the applicant",
+          "A passport that meets the following conditions: it must contain at least two empty pages for the visa; it must be issued in the previous 10 years; the validity period of the travel document must be at least three months longer than the date you intend to leave the Schengen area, or, in the case of multiple trips, from the date you intend to leave it on the occasion of the last trip",
+          "A recent identity photograph in accordance with ICAO standards",
+          "Travel medical insurance covering emergency medical assistance, hospitalisation and repatriation (including in case of death)",
+          "Evidence of paid visa fee.",
+          "If the application is submitted at the VFS Global Visa Application Center, the so-called service fee is also paid.",
+          "Documentation related to the purpose of stay, means of support, means of travel and the intention to return to the home country or the possibility of entering a third country",
+          "Prescribed visa application form, filled in Latin alphabet with capital letters and signed personally"
+        ],
+        "passportValidity": "the validity period of the travel document must be at least three months longer than the date you intend to leave the Schengen area, or, in the case of multiple trips, from the date you intend to leave it on the occasion of the last trip"
+      },
+      "caveats": [],
+      "sourceIds": [
+        "hr-mvep-applying-schengen-visa",
+        "hr-mvep-supporting-documents",
+        "hr-mvep-visa-application-forms"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "HU": {
+      "visa": {
+        "feeAmount": 90,
+        "feeCurrency": "EUR",
+        "feeUsd": 105,
+        "feeKnown": true,
+        "processingDays": 15,
+        "processingNote": "Processing: within 15 calendar days from the date of submission (hu-konzinfo-short-term-stay); 15 calendar days (hu-konzinfo-short-term-stay).",
+        "applyAt": "at the representation of the country which is the main/sole destination of the visit; personally, by an accredited commercial intermediary, or by a professional, cultural, sports or educational association or institution on behalf of its members",
+        "documents": [
+          "legibly filled out, signed application form",
+          "valid travel document satisfying the following criteria: contains at least two blank pages; issued within the previous 10 years",
+          "one passport-size colour photo (not older than 6 months) is attached",
+          "Certificate of residence or of legal stay if the applicants are not nationals of the country where they lodge the application",
+          "Travel medical insurance: The insurance shall be valid for the territory of the Schengen Member States and cover the entire period of the person's intended stay or transit. The minimum coverage shall be EUR 30 000.",
+          "documents establishing the purpose of the visit",
+          "proof of sufficient funds for the visit and return to the country of origin or to a third country",
+          "return air ticket and / or proof of reservation of an organized tourist trip and of the accommodation"
+        ],
+        "passportValidity": "the validity shall extend at least three months after the intended date of departure from the territory of the member States"
+      },
+      "caveats": [],
+      "sourceIds": [
+        "hu-konzinfo-short-term-stay"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "IS": {
+      "visa": {
+        "feeAmount": 90,
+        "feeCurrency": "EUR",
+        "feeUsd": 105,
+        "feeKnown": true,
+        "processingDays": 15,
+        "processingNote": "Processing: approximately two weeks (is-island-get-a-visa); The application processing time is generally 15 days, excluding the transfer of applications to/from VFS. (is-visa-government-online-application).",
+        "applyAt": "at the embassy or consulate of the Schengen country which is your main destination",
+        "documents": [
+          "Applicant's passport photo (35 x 45 mm).",
+          "Applicants' Passport / Travel document; Must not be more than ten (10) years old. Must be valid at least three (3) months beyond the planned stay. Must have at least two (2) blank pages.",
+          "Documents confirming financial means. Either: the applicant's bank statement, or guarantee from host, along with payslips or bank statement.",
+          "Documentation allowing for the assessment of the applicant's intention to leave the territory of the member states, for example: Reservation of or return or round ticket. Proof of financial means in the country of residence; bank statements. Proof of employment and a certificate from the employer that the applicant can come back to work upon his return. Proof of real estate property. Proof of integration into the country of residence: family ties; professional status.",
+          "Travel medical insurance with a minimum coverage of EUR 30,000. Applicants shall, in principle, take out insurance in their country of residence. Where this is not possible, they shall seek to obtain insurance in any other country. The insurance shall be valid throughout the Schengen area and cover the entire period of the applicant's intended stay or transit.",
+          "Documents confirming the purpose of travel: Letter of invitation from host (reference person), if the purpose of the trip is to visit friends or family. For a family visit, documentation of the family relationship is required. For a business trip, confirmation/invitation from a company in Iceland. For tourists, hotel booking and tour booking, as applicable. If the intention is to attend a meeting or seminar, confirmation/invitation from the applicable conference organiser/institution.",
+          "signed printout of the online application",
+          "Schengen visa application form",
+          "a valid passport",
+          "all the required documents as stated in the appropriate checklist"
+        ],
+        "passportValidity": "be valid at least 3 months beyond the intended departure date"
+      },
+      "caveats": [
+        "Its official pages disagree. Standard visa processing time differs between pages: approximately two weeks (is-island-get-a-visa); The application processing time is generally 15 days, excluding the transfer of applications to/from VFS. (is-visa-government-online-application). The longest was used."
+      ],
+      "sourceIds": [
+        "is-island-get-a-visa",
+        "is-island-supporting-documents",
+        "is-visa-government-online-application"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "IT": {
+      "visa": {
+        "applyAt": "It can only be requested at the competent Italian Embassy or Consulate.",
+        "documents": [
+          "your travel document",
+          "your travel or flight schedule",
+          "hotel reservation, if applicable",
+          "letter of invitation, if applicable",
+          "signed application form",
+          "barcodes with encrypted data",
+          "any additional documents"
+        ],
+        "passportValidity": "must be valid for at least three months after the end of your planned trip"
+      },
+      "caveats": [],
+      "sourceIds": [
+        "it-esteri-entry-visa",
+        "it-e-application-visa"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "LI": {
+      "visa": {
+        "feeAmount": 90,
+        "feeCurrency": "EUR",
+        "feeUsd": 105,
+        "feeKnown": true,
+        "processingDays": 15,
+        "processingNote": "Processing: within 15 days (ch-sem-faq-entry).",
+        "applyAt": "submitted online using the application form provided or directly to the Swiss representation responsible for your place of residence",
+        "documents": [
+          "the visa application",
+          "travel document",
+          "photograph",
+          "other relevant documents"
+        ]
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "Applications for a category C visa must be submitted online using the application form provided or directly to the Swiss representation responsible for your place of residence.",
+        "missions": [
+          {
+            "residenceCountries": [
+              "BE",
+              "LU",
+              "NL"
+            ],
+            "name": "Swiss Regional Consular Center Benelux",
+            "city": "The Hague",
+            "url": "",
+            "note": "",
+            "sourceIds": [
+              "li-embassy-brussels-entry-visa"
+            ]
+          }
+        ]
+      },
+      "caveats": [],
+      "sourceIds": [
+        "ch-sem-faq-entry",
+        "li-embassy-brussels-entry-visa"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "LT": {
+      "visa": {
+        "applyAt": "Lithuanian Visa Service in a foreign state or through the reception centras, or the diplomatic mission or consular post of another Schengen State representing the Republic of Lithuania abroad"
+      },
+      "caveats": [],
+      "sourceIds": [
+        "lt-migris-schengen-visa"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "LU": {
+      "visa": {
+        "feeAmount": 90,
+        "feeCurrency": "EUR",
+        "feeUsd": 105,
+        "feeKnown": true,
+        "processingDays": 15,
+        "processingNote": "Processing: within 15 calendar days from the date of submission (lu-mae-visa); Decisions on applications will be taken within 15 calendar days of the date of submission. (lu-guichet-entry-visa).",
+        "applyAt": "the Luxembourg embassy or consulate responsible for your place of residence",
+        "documents": [
+          "2 recent and identical identity photos",
+          "a valid passport or a travel document accepted in the Schengen area, which is valid for at least 3 months after the expiry date of the requested visa",
+          "supporting documents associated with the purpose of the journey, such as: a legalised statement of financial support (French, Pdf - 333 Kb) from the reference person in Luxembourg",
+          "official letter of invitation for a business visit",
+          "a hotel reservation",
+          "a return airline ticket",
+          "proof of sufficient means of subsistence (bank account statements, cash, credit cards, etc.)",
+          "proof of legal residence in the usual country of residence",
+          "health insurance covering the travel period",
+          "Application form for a Schengen Visa"
+        ],
+        "passportValidity": "valid for at least 3 months after the expiry date of the requested visa"
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "If you plan to travel to Luxembourg, you must submit your visa application to the Luxembourg embassy or consulate responsible for your place of residence.",
+        "missions": []
+      },
+      "caveats": [],
+      "sourceIds": [
+        "lu-mae-visa",
+        "lu-guichet-entry-visa"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "LV": {
+      "visa": {
+        "processingDays": 15,
+        "processingNote": "Processing: 15 calendar days (lv-mfa-processing).",
+        "applyAt": "A Latvian Embassy or Consulate, if there is one in the country where the foreign national legally resides; visa applications to Latvia's diplomatic and consular missions are lodged through external service provider VFS Global",
+        "documents": [
+          "passport or other travel document:",
+          "a visa application form (online visa application form) completed and signed by the applicant",
+          "one colour photograph (35mm x 45mm)",
+          "Travel medical insurance policy valid for all of the Schengen Member States and covering the entire period of the foreign national’s intended visit in the Schengen area.",
+          "a visa fee for processing the visa application."
+        ],
+        "passportValidity": "be valid at least three months beyond the date on which you intend to leave the Schengen territory"
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "A Latvian Embassy or Consulate, if there is one in the country where the foreign national legally resides.",
+        "missions": []
+      },
+      "caveats": [],
+      "sourceIds": [
+        "lv-mfa-applying-visa",
+        "lv-mfa-documents-required",
+        "lv-mfa-processing"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "MT": {
+      "visa": {
+        "feeAmount": 90,
+        "feeCurrency": "EUR",
+        "feeUsd": 105,
+        "feeKnown": true,
+        "processingDays": 15,
+        "processingNote": "Processing: 15 calendar days, extendable up to 45 calendar days should additional documentation or further review be required (mt-missions-visa-faqs).",
+        "applyAt": "Applicants are required to lodge their applications at the Maltese diplomatic mission located in their country of residence.",
+        "documents": [
+          "demonstrating the purpose of stay",
+          "evidence of sufficient financial means",
+          "accommodation for the duration of stay",
+          "evidence of intention to return to the country of residence upon the conclusion of stay"
+        ],
+        "passportValidity": "the expiration date of your passport is 3 months AFTER your return from the Schengen State"
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "Applicants are required to lodge their applications at the Maltese diplomatic mission located in their country of residence.",
+        "missions": []
+      },
+      "caveats": [],
+      "sourceIds": [
+        "mt-missions-visa-faqs"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "NL": {
+      "visa": {
+        "applyAt": "In most cases you must submit your application in person.",
+        "documents": [
+          "a completed and signed Schengen visa application form",
+          "a valid travel document, such as a passport",
+          "a photo that meets Dutch requirements",
+          "valid proof of legal residence in the country where you are applying for a visa",
+          "proof of social or economic ties to the country where you live",
+          "proof of where you will be staying in the Netherlands",
+          "proof of who will pay your international travel costs and your costs of stay in the Netherlands",
+          "a reservation in your name for your travel to and from the Schengen area, or another document showing your travel plans",
+          "proof of travel medical insurance in your name",
+          "official application form, downloaded, printed, signed and taken to your appointment"
+        ],
+        "passportValidity": "it must be valid for at least 3 months after you leave the Schengen area"
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "Where you can submit your application depends on where you live:",
+        "missions": [
+          {
+            "residenceCountries": [
+              "AW"
+            ],
+            "name": "Cabinet of the Governor of Aruba",
+            "city": "",
+            "url": "https://www.gouverneuraruba.com/consulaire-zaken/visa",
+            "note": "",
+            "sourceIds": [
+              "nl-netherlandsworldwide-schengen-visa"
+            ]
+          },
+          {
+            "residenceCountries": [
+              "BQ",
+              "CW"
+            ],
+            "name": "Cabinet of the Governor of Curaçao",
+            "city": "",
+            "url": "https://www.gouverneurcuracao.com/consulaire-zaken/visa",
+            "note": "",
+            "sourceIds": [
+              "nl-netherlandsworldwide-schengen-visa"
+            ]
+          },
+          {
+            "residenceCountries": [
+              "SX"
+            ],
+            "name": "Cabinet of the Governor of St Maarten",
+            "city": "",
+            "url": "https://www.kabgsxm.com/consular-dutch-visa.aspx?language=EN",
+            "note": "",
+            "sourceIds": [
+              "nl-netherlandsworldwide-schengen-visa"
+            ]
+          }
+        ]
+      },
+      "caveats": [],
+      "sourceIds": [
+        "nl-netherlandsworldwide-schengen-visa",
+        "nl-netherlandsworldwide-checklist-tourism",
+        "nl-mfa-online-schengen-form"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "NO": {
+      "visa": {
+        "applyAt": "the visa application centre, an embassy or a consulate, no earlier than six months before you travel"
+      },
+      "caveats": [],
+      "sourceIds": [
+        "no-udi-visitor-visa",
+        "no-udi-how-to-apply"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "PL": {
+      "visa": {
+        "applyAt": "For more details, please contact the relevant consular post. If you want to submit a visa application, please register with E-KONSULAT!",
+        "documents": [
+          "A travel document (passport document) which: is valid for at least three months after the planned date for leaving the Schengen Area or, in the event of multiple visits, after the planned date for the last leave of the Schengen Area, contains at least two blank pages, was issued during the last ten years",
+          "A filled out and signed visa application",
+          "A photograph",
+          "A proof of visa payment",
+          "A medical travel insurance whose coverage amounts to not less than EUR 30,000, valid throughout the Schengen Area, covering the entire period of the person's intended stay or transit (or, in the case of applicants for a multiple-entry visa, covering the period of the first intended visit), covering all expenses that may arise in connection with the need to return for medical reasons, a medical emergency, urgent hospitalisation or death",
+          "Supporting documents: A document confirming the purpose of travel",
+          "Supporting documents: A document confirming possession of adequate financial resources to cover the costs of living during the planned stay and to cover the costs of return to the country of origin or residence, or to cover the costs of transit to a third country, which will certainly give permission for entry, or documents confirming that the applicant can legally obtain such funds",
+          "Supporting documents: A document concerning accommodation or possession of financial resources to cover the costs of accommodation",
+          "Supporting documents: A document that permits to assess whether the applicant will leave the Schengen Area before the visa expires"
+        ],
+        "passportValidity": "is valid for at least three months after the planned date for leaving the Schengen Area or, in the event of multiple visits, after the planned date for the last leave of the Schengen Area; contains at least two blank pages; was issued during the last ten years"
+      },
+      "caveats": [],
+      "sourceIds": [
+        "pl-mfa-visas"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "PT": {
+      "visa": {
+        "applyAt": "Portuguese consular post listed for your nationality and/or country of residency",
+        "documents": [
+          "Duly filled form and signed (For minors and incapacitated forms should be signed the legal guardian)",
+          "Passport Photograph",
+          "Authentic and Valid (over 3 months after the date of exit) Travel Document; a photocopy of prior passport and visas.",
+          "Certificate of being in a regular situation when the applicant is from a different nationality than that of the country where the visa is being requested",
+          "Travel reservation (return ticket)",
+          "Travel medical insurance. Shall a multiple visa be granted, applicants shall sign the statement, set out in the application form, declaring that they are aware of the need to be in possession of travel medical insurance for subsequent stays.",
+          "Economic and work conditions: work certificate and salary, as well as three last bank transcripts (proof of means of subsistence), covering the entire stay and return to the country of origin.",
+          "Travel authorization for minors or court decision (when applicable)",
+          "Hotel reservation (if applicable) or statement of responsibility",
+          "If staying with a family member, proof of family relationship is required, and proof of housing conditions may be requested. If the person signing the term of responsibility is not a Portuguese national, proof of being legally in Portugal is required; or,",
+          "For business purposes, an invitation clarifying on the purpose of travelling and date of arrival and departure, as well as host organization and person responsible; or,",
+          "For participation in political, economic, scientific, cultural, sport or religious events, proof of attendance is required, registration or entry ticket; or,",
+          "For journeys undertaken for medical reasons: an official document of the medical institution confirming necessity for medical care in that institution and proof of sufficient financial means to pay for the medical treatment; or,",
+          "Entry visa for the destination country (if applicable).",
+          "A complete and signed application form, submitted individually by each applicant"
+        ],
+        "passportValidity": "Authentic and Valid (over 3 months after the date of exit) Travel Document"
+      },
+      "caveats": [],
+      "sourceIds": [
+        "pt-vistos-where-to-lodge",
+        "pt-vistos-short-stay-documents",
+        "pt-vistos-application-forms"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "RO": {
+      "visa": {
+        "applyAt": "at the diplomatic missions or consular posts of Romania competent in the area of domicile or residence of the applicant",
+        "documents": [
+          "submit a duly filled in and signed harmonised application form",
+          "present a valid travel document on which the visa shall be applied",
+          "submit one photo, color, ¾, of recent date",
+          "allow fingerprinting",
+          "provide supporting documents specific to the purpose of the journey",
+          "provide proof of appropriate and valid travel medical insurance",
+          "provide proof of means of subsistence during the stay",
+          "provide proof of the possibility of returning to their country of origin or continuing their journey in another country at the end of their stay in the Schengen area",
+          "provide proof of payment of the visa fee",
+          "documents relating to accommodation: an invitation from the host if staying with one, a document from the establishment providing accommodation or any other appropriate document indicating the proof of accommodation",
+          "documents relating to the travel itinerary: confirmation of the booking of an organised trip or any other appropriate document indicating the envisaged travel plans",
+          "the reservation of or return or round ticket",
+          "proof of financial means in the country of residence",
+          "proof of adequate and valid travel medical insurance covering all expenses, including repatriation on medical grounds, emergency medical treatment and/or hospitalization emergency or death"
+        ],
+        "passportValidity": "be valid for at least three months after the estimated day of exit from the territory of the Member States"
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "A visa application is lodged at the diplomatic missions or consular posts of Romania competent in the area of domicile or residence of the applicant.",
+        "missions": []
+      },
+      "caveats": [],
+      "sourceIds": [
+        "ro-eviza-supporting-documents"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "SE": {
+      "visa": {
+        "processingDays": 14,
+        "processingNote": "Processing: within two weeks (se-migrationsverket-schengen-visa).",
+        "applyAt": "an external service provider, VFS Global, or a Swedish embassy or consulate-general, or another Schengen country's embassy or consulate-general, depending on the country"
+      },
+      "caveats": [],
+      "sourceIds": [
+        "se-migrationsverket-schengen-visa"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "SI": {
+      "visa": {
+        "feeAmount": 90,
+        "feeCurrency": "EUR",
+        "feeUsd": 105,
+        "feeKnown": true,
+        "processingDays": 15,
+        "processingNote": "Processing: 15 days (si-gov-entry-and-residence).",
+        "applyAt": "An application for a C type visa should be submitted with the Schengen country that is the main destination.",
+        "documents": [
+          "an appropriate visa application and the required documents",
+          "a letter of guarantee (certified and registered at the relevant administrative unit in Slovenia) or an Invitation letter",
+          "A valid passport",
+          "A visa application form",
+          "A photo in compliance with ICAO standards",
+          "Medical insurance covering emergency medical care, hospitalisation and repatriation (including in the event of death)",
+          "Supporting documents relating to the purpose of your stay, evidence of financial means and accommodation during your stay, and evidence of your intention to return to your home country after your stay"
+        ],
+        "passportValidity": "The travel document must be valid for a period of at least three months after the intended departure from the country visited."
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "If you live in a country in which the Republic of Slovenia has a diplomatic mission or a consular post authorised for visa processing or in which a representation arrangement has been concluded you must apply for a visa in that country.",
+        "missions": []
+      },
+      "caveats": [],
+      "sourceIds": [
+        "si-gov-entry-and-residence"
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    "SK": {
+      "visa": {
+        "processingDays": 15,
+        "processingNote": "Processing: The decision-making procedure may take up to 15 calendar days. (sk-mzv-visa-for-foreigners).",
+        "applyAt": "The Schengen visa application shall be lodged at the territorially competent Slovak diplomatic mission. Alternatively, the application may be lodged in the visa centre, as long as the Slovak Republic is cooperating with an external service provider in the country of residence.",
+        "documents": [
+          "present a completed application form",
+          "present a valid travel document",
+          "present a full-face colour photo, conform to ICAO standards",
+          "allow the collection of his fingerprints, where applicable",
+          "provide supporting documents indicating the purpose and conditions of the journey",
+          "where applicable, provide proof of possession of adequate and valid travel medical insurance"
+        ],
+        "passportValidity": "its validity shall extend at least three months after the intended date of departure from the territory of the Member States"
+      },
+      "applyFrom": {
+        "rule": "residence",
+        "note": "If the foreigner is residing in the third country (other than the country of his nationality), s/he may submit his/her visa application at the diplomatic mission territorially competent for the country of his current residence.",
+        "missions": []
+      },
+      "caveats": [],
+      "sourceIds": [
+        "sk-mzv-visa-for-foreigners"
+      ],
+      "checkedAt": "2026-11-28"
+    }
+  }
+}

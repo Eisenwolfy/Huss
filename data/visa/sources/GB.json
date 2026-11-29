@@ -1,0 +1,73 @@
+{
+  "id": "GB",
+  "name": "UK visitor rules (Electronic Travel Authorisation and Standard Visitor visa)",
+  "destinations": [
+    "GB"
+  ],
+  "pages": [
+    {
+      "id": "visa-national-list",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+      "title": "Immigration Rules Appendix Visitor: Visa national list",
+      "publisher": "UK Home Office (GOV.UK)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "eta-national-list",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+      "title": "Immigration Rules Appendix ETA National List",
+      "publisher": "UK Home Office (GOV.UK)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "eta-appendix",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-electronic-travel-authorisation",
+      "title": "Immigration Rules Appendix Electronic Travel Authorisation",
+      "publisher": "UK Home Office (GOV.UK)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "govuk-eta",
+      "url": "https://www.gov.uk/eta",
+      "title": "Get an electronic travel authorisation (ETA) to visit the UK",
+      "publisher": "GOV.UK",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "govuk-eta-apply",
+      "url": "https://www.gov.uk/eta/apply",
+      "title": "Apply for an ETA",
+      "publisher": "GOV.UK",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "govuk-standard-visitor",
+      "url": "https://www.gov.uk/standard-visitor",
+      "title": "Visit the UK as a Standard Visitor",
+      "publisher": "GOV.UK",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "govuk-standard-visitor-apply",
+      "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+      "title": "Apply for a Standard Visitor visa",
+      "publisher": "GOV.UK",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "hc584",
+      "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible",
+      "title": "Statement of changes to the Immigration Rules: HC 584, 3 September 2026",
+      "publisher": "UK Home Office (GOV.UK)",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

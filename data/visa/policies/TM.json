@@ -1,0 +1,92 @@
+{
+  "id": "TM",
+  "destinations": [
+    "TM"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Turkmenistan visitor visa rules",
+  "summary": "No nationality can enter Turkmenistan visa-free on an ordinary passport, so every tourist needs a visa arranged before travel. Since 1 October 2026, tourists and conference or exhibition participants get an electronic visa (e-TU) through the State Migration Service portal. GOV.UK says a licensed tour agency or event organiser has to sponsor and file it. Other purposes still need a letter of invitation from the State Migration Service, and the visa is then issued at an embassy or on arrival at the border.",
+  "visa": {
+    "name": "Tourist electronic visa (e-TU), sponsored by a Turkmen tour agency",
+    "feeAmount": 0,
+    "feeCurrency": "USD",
+    "feeUsd": 0,
+    "feeKnown": false,
+    "processingDays": 10,
+    "processingNote": "The official portal lists processing times in working days: Regular 7 days, Urgent 3 days, Super Urgent 24 hours. It says the fee 'is calculated during the application process and depends on the application parameters', is quoted in USD and is paid when the application is submitted, with bank charges extra. On arrival there is also a migration fee of USD 14 and a tourism tax of USD 2 per day (GOV.UK).",
+    "maxStayDays": 30,
+    "stayRule": "Stay is limited to the validity dates printed on the e-visa. Secondary sources say a tourist e-visa is valid for up to one month, for one or two entries, and cannot be extended. The portal states 30 days only for the business e-visa. Foreigners staying more than 3 working days must register with the State Migration Service within 3 working days of arrival; the hotel or sponsor usually does this.",
+    "applyUrl": "https://evisa.migration.gov.tm/web/",
+    "applyAt": "Online portal of the State Migration Service (evisa.migration.gov.tm). GOV.UK says tourists cannot apply themselves: a Turkmen tour agency, or an event organiser for conferences, acts as sponsor and submits it, and the traveller pays the USD invoice online. For purposes other than tourism or conferences, a letter of invitation from the State Migration Service is needed, followed by a visa from a Turkmen embassy (about 10 working days, or 1 to 3 days expedited) or on arrival (USD 50 extra).",
+    "documents": [
+      "Scan of the passport biographical page",
+      "ICAO-compliant colour passport photo with a white background, taken within the last 6 months",
+      "Valid email address, used for notifications, verification and delivery of the e-visa",
+      "Sponsorship by a licensed Turkmen tour agency or event organiser, which files the application (per GOV.UK)",
+      "Optional: travel itinerary or confirmed hotel booking",
+      "Optional: medical insurance",
+      "Business e-visa only: letter of invitation from a company or organisation registered in Turkmenistan",
+      "Humanitarian e-visa only: official letter from the humanitarian organisation or UN agency"
+    ],
+    "passportValidity": "Valid at least 6 months after the planned departure from Turkmenistan (GOV.UK). The e-visa portal asks for 6 months from the entry date, so use the stricter rule. No blank-page rule was found in an official source."
+  },
+  "groups": [],
+  "sources": [
+    {
+      "id": "tm-evisa-portal",
+      "title": "EvisaPortal: Before You Apply / Visa Types & Required Documents (portal translation file assets/i18n/en.json)",
+      "publisher": "State Migration Service of Turkmenistan",
+      "url": "https://evisa.migration.gov.tm/web/",
+      "excerpt": "Tourist e-TU, Business e-BS (up to 30 days), Humanitarian e-HM. Tourist mandatory documents: passport biographical page scan (valid ≥ 6 months from entry date) and an ICAO-compliant photograph. Optional: travel itinerary or hotel booking, medical insurance. Processing: Regular 7 days, Urgent 3 days, Super Urgent 24 hours (working days). The fee is calculated during the application and quoted in USD. The application summary refers to 'the authorized representative of the Inviting Party' entering data on the applicant's behalf.",
+      "official": true
+    },
+    {
+      "id": "gov-uk-entry",
+      "title": "Turkmenistan travel advice: Entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements",
+      "excerpt": "E-visa introduced 1 October 2026 for tourists and conference or exhibition participants. You cannot apply directly: a tour agency or event organiser sponsors it, and 'The e-visa replaces the former two-part process.' A letter of invitation is needed for other purposes, followed by a visa from an embassy or on arrival (USD 50 extra). Passport valid 6 months after departure. Registration within 3 days if staying more than 3 working days. Migration fee USD 14; tourism tax USD 2 per day.",
+      "official": true
+    },
+    {
+      "id": "tm-embassy-uk",
+      "title": "Visa-info",
+      "publisher": "Embassy of Turkmenistan in the United Kingdom",
+      "url": "https://uk.tmembassy.gov.tm/en/consular-services/visa-info",
+      "excerpt": "A tourist visa needs a Letter of Invitation from the State Migration Service, obtained through a travel agency. Documents: LOI, application form with photo, passport valid at least 6 months from departure, fee. Standard processing 10 business days; expedited 1 to 3 business days. Transit visa USD 10, maximum 5 days.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Turkmenistan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Turkmenistan",
+      "excerpt": "Visa exemption covers only diplomatic, official and service passports of certain countries, plus UN Laissez-Passer holders (30 days) and Uzbek citizens in the Shavat-Dashoguz Border Trade Zone (15 days, since November 2025). The e-visa from 1 October 2026 has tourist, business and humanitarian categories, and tour agencies or event organisers apply as sponsors.",
+      "official": false
+    },
+    {
+      "id": "timesca-evisa",
+      "title": "Turkmenistan launches e-visa system, but questions remain",
+      "publisher": "The Times of Central Asia",
+      "url": "https://timesca.com/turkmenistan-launches-e-visa-system-but-questions-remain/",
+      "excerpt": "The State Migration Service announced the e-visa and online registration system on 30 September 2026. A tour operator said eligibility, fees and whether the invitation letter is dropped were all unclear at launch.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "No nationality is visa-exempt on an ordinary passport. Exemptions apply only to diplomatic, official or service passports of some countries, which this dataset does not cover.",
+    "Uzbek citizens are reported (Wikipedia, from November 2025) to be visa-free for up to 15 days, but only inside the Shavat-Dashoguz Border Trade Zone. This is not general entry to Turkmenistan and could not be confirmed from an official source, so it is not reported as a group.",
+    "UN Laissez-Passer holders are reported visa-free for 30 days (Wikipedia, 2023). That is not a nationality and was not confirmed officially.",
+    "Letter of invitation: since the e-visa launched on 1 October 2026 (portal live about 2 October 2026), tourists and conference participants no longer need a separate LOI. The official portal lists no LOI for the tourist e-TU category, and GOV.UK says the e-visa replaces the former two-part LOI-plus-visa process. Business e-visas still need an invitation letter from a Turkmen-registered company. Every purpose other than tourism or conferences still needs an LOI from the State Migration Service.",
+    "The UK embassy visa-info page still describes the old route (an LOI through a travel agency, then a visa at the embassy) and appears not to have been updated for the e-visa.",
+    "Sources disagree on who can submit the application. GOV.UK says tourists cannot apply directly and that a tour agency or event organiser must sponsor them. The portal now also has an 'Apply for an e-Visa' flow for individuals, and its summary page refers to an 'Inviting Party' entering data on the applicant's behalf. Treat tour-agency sponsorship as required until officially clarified; independent tourist travel has historically not been allowed.",
+    "No official fee for the tourist e-visa is published: the portal calculates it during the application. Secondary sources cite USD 40 single or USD 60 double entry, or a flat USD 80; none is confirmed. Agency service fees are extra. On arrival, GOV.UK gives a USD 14 migration fee (other sources say USD 10) and a USD 2 per day tourism tax.",
+    "The 30-day maximum stay for the tourist e-visa comes from secondary sources (up to one month, one or two entries, not extendable). The official portal states 'up to 30 days' only for the business e-visa.",
+    "No official list of nationalities eligible for the e-visa has been published. The launch was described as applying to foreign visitors in general.",
+    "Visa on arrival at Ashgabat airport and at land borders still exists only for holders of a pre-approved LOI. GOV.UK gives USD 50 extra. It is not an easier route, so it is not reported as a group.",
+    "Special permits from the Ministry of Foreign Affairs are needed for border areas such as Kerki, Hazar, Dashoguz, Serakhs and Serhetabat, whatever the visa type.",
+    "One agency page gives 1 November 2026 as the e-visa start date. GOV.UK and most reports give 1 October 2026.",
+    "The US State Department country page returned HTTP 403 and could not be checked."
+  ],
+  "confidence": "medium"
+}

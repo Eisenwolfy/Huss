@@ -1,0 +1,65 @@
+{
+  "id": "MX",
+  "name": "Mexico visitor entry rules (visitante sin permiso para realizar actividades remuneradas)",
+  "destinations": [
+    "MX"
+  ],
+  "pages": [
+    {
+      "id": "inm-no-visa",
+      "url": "https://www.inm.gob.mx/gobmx/word/index.php/paises-no-requieren-visa-para-mexico/",
+      "title": "Países y regiones que no requieren visa para viajar a México",
+      "publisher": "Instituto Nacional de Migración (INM)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "inm-visa-required",
+      "url": "https://www.inm.gob.mx/gobmx/word/index.php/paises-requieren-visa-para-mexico/",
+      "title": "Países y regiones que requieren visa para viajar a México",
+      "publisher": "Instituto Nacional de Migración (INM)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "inm-sae",
+      "url": "https://www.gob.mx/inm/acciones-y-programas/sistema-de-autorizacion-electronica-sae",
+      "title": "Sistema de Autorización Electrónica (SAE)",
+      "publisher": "Instituto Nacional de Migración (INM), gob.mx",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "vu-evisa",
+      "url": "https://ventanillaunica.economia.gob.mx/procedure/336/step/479?l=en",
+      "title": "Obtener visa electrónica (Realizar visita temporal de negocios – Extranjero que requiere visa)",
+      "publisher": "Ventanilla Única, Gobierno de México",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "sre-brazil-brochure",
+      "url": "https://embamex.sre.gob.mx/suiza/images/pdf/Formatos_Consulares/Folleto_Visa_Electronica_brasileos_ES_EN_FR_DE.pdf",
+      "title": "Visa electrónica para nacionales de Brasil (folleto)",
+      "publisher": "Embajada de México en Suiza, SRE",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "dof-lineamientos-2025",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5763837&fecha=25/07/2025",
+      "title": "Lineamientos generales para la expedición de visas (DOF 25/07/2025)",
+      "publisher": "Diario Oficial de la Federación",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "lfd-2026-fees",
+      "url": "https://consulmex.sre.gob.mx/sandiego/images/DSC25878-_Anexo_1_Tabla_actualizacin_derechos_dlares_LFD_2026.pdf",
+      "title": "Tabla actualización derechos en dólares LFD 2026 (Anexo 1)",
+      "publisher": "Consulado General de México en San Diego, SRE",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

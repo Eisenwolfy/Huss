@@ -1,0 +1,25 @@
+{
+  "id": "SA",
+  "name": "Saudi Arabia tourist visa rules (eVisa / visa on arrival)",
+  "destinations": [
+    "SA"
+  ],
+  "pages": [
+    {
+      "id": "evisa-portal-home",
+      "url": "https://visa.visitsaudi.com/",
+      "title": "Saudi eVisa | The Official website for Tourist Visa to Saudi Arabia",
+      "publisher": "Saudi Ministry of Tourism (Visit Saudi eVisa portal)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-portal-terms",
+      "url": "https://visa.visitsaudi.com/Home/TermsConditions",
+      "title": "eVisa Terms and Conditions",
+      "publisher": "Saudi Ministry of Tourism",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

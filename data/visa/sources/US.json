@@ -1,0 +1,104 @@
+{
+  "id": "US",
+  "name": "United States visitor entry rules (Visa Waiver Program / ESTA and B-1/B-2 visitor visa)",
+  "destinations": [
+    "US"
+  ],
+  "pages": [
+    {
+      "id": "dhs-vwp",
+      "url": "https://www.dhs.gov/visa-waiver-program",
+      "title": "Visa Waiver Program",
+      "publisher": "U.S. Department of Homeland Security",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "cbp-vwp",
+      "url": "https://www.cbp.gov/travel/international-visitors/visa-waiver-program",
+      "title": "Visa Waiver Program",
+      "publisher": "U.S. Customs and Border Protection",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "cbp-esta",
+      "url": "https://www.cbp.gov/travel/international-visitors/esta",
+      "title": "Electronic System for Travel Authorization (ESTA)",
+      "publisher": "U.S. Customs and Border Protection",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "fr-esta-fy2027",
+      "url": "https://public-inspection.federalregister.gov/2026-20185.pdf",
+      "title": "Notice of Fiscal Year 2027 Adjustments for Inflation for Certain DHS Immigration-Related Fees Required by HR-1 (FR Doc. 2026-20185, 91 FR 62534)",
+      "publisher": "Federal Register / DHS-CBP",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "cfr-212-1",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/pdf/CFR-2025-title8-vol1-sec212-1.pdf",
+      "title": "8 CFR 212.1 Documentary requirements for nonimmigrants (2025 edition)",
+      "publisher": "U.S. Government Publishing Office (govinfo)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "fr-2006-whti",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2006-11-24/pdf/06-9402.pdf",
+      "title": "Documents Required for Travelers Departing From or Arriving in the United States at Air Ports-of-Entry From Within the Western Hemisphere (71 FR 68412)",
+      "publisher": "Federal Register",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "cbp-six-month",
+      "url": "https://www.cbp.gov/sites/default/files/2025-04/Six-Month%20Passport%20Exemption%20Update%2020250410.pdf",
+      "title": "Exemption of the Six-Month Passport Validity Rule (Carrier Liaison Program update, April 2025)",
+      "publisher": "U.S. Customs and Border Protection",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "doi-cofa",
+      "url": "https://www.doi.gov/oia/COFAinUS",
+      "title": "The Compacts of Free Association and Living in the United States",
+      "publisher": "U.S. Department of the Interior, Office of Insular Affairs",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "proc-10998",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/pdf/2025-23570.pdf",
+      "title": "Proclamation 10998: Restricting and Limiting the Entry of Foreign Nationals to Protect the Security of the United States (90 FR 59717)",
+      "publisher": "Federal Register / The White House",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "dos-visitor",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html",
+      "title": "Visitor Visa",
+      "publisher": "U.S. Department of State, Bureau of Consular Affairs",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "US",
+      "url": "https://{iso2}.usembassy.gov/visas/",
+      "publisher": "U.S. Department of State",
+      "template": {
+        "names": {
+          "GB": "uk",
+          "CN": "china.usembassy-china.org.cn/visas/#"
+        },
+        "gives": "site"
+      },
+      "note": "CN's embassy is on its own domain, so its entry carries the whole address up to a '#' (the rest of the template becomes a fragment that is dropped); GB is 'uk'. Every other country checked uses {iso2}."
+    }
+  ]
+}

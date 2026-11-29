@@ -1,0 +1,97 @@
+{
+  "id": "SY",
+  "name": "Syria entry visa rules (Decision No. 128 of 2025)",
+  "destinations": [
+    "SY"
+  ],
+  "pages": [
+    {
+      "id": "tr-mfa-visa",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "title": "Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "publisher": "Ministry of Foreign Affairs of Türkiye",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "de-aa-syria",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/syrien-node/syriensicherheit-204278",
+      "title": "Syrien: Reise- und Sicherheitshinweise (Stand 28.11.2026)",
+      "publisher": "Auswärtiges Amt (German Federal Foreign Office)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "uk-fcdo-entry",
+      "url": "https://www.gov.uk/foreign-travel-advice/syria/entry-requirements",
+      "title": "Syria travel advice: Entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-sy",
+      "url": "https://evisa.sy",
+      "title": "Syrian e-visa portal",
+      "publisher": "Syrian Arab Republic (evisa.sy)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "es-exteriores",
+      "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Siria",
+      "title": "Recomendaciones de viaje: Siria",
+      "publisher": "Ministerio de Asuntos Exteriores de España",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "fr-diplomatie",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/syrie/conseils-aux-voyageurs-entree-sejour",
+      "title": "Syrie – Entrée / séjour",
+      "publisher": "France Diplomatie",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ca-travel",
+      "url": "https://travel.gc.ca/destinations/syria",
+      "title": "Travel advice and advisories for Syria",
+      "publisher": "Government of Canada",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "nl-reisadvies",
+      "url": "https://www.nederlandwereldwijd.nl/reisadvies/syrie",
+      "title": "Reisadvies Syrië",
+      "publisher": "Nederland Wereldwijd (Netherlands MFA)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "sana-128-in-force",
+      "url": "https://sana.sy/locals/2463390/",
+      "title": "وزارة الخارجية: لا صحة لوجود أي إجراءات أو تعديلات على دخول الوافدين إلى سوريا",
+      "publisher": "SANA (Syrian Arab News Agency, state agency) quoting the Ministry of Foreign Affairs and Expatriates",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "sana-us-uk-lifted",
+      "url": "https://sana.sy/en/politics/2358517/",
+      "title": "Syria lifts prior approval requirement for U.S. and U.K. citizens",
+      "publisher": "SANA (Syrian Arab News Agency, state agency)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "aa-de-syria",
+      "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/10-2-8/syriensicherheit-204278",
+      "title": "Syrien: Reise- und Sicherheitshinweise (Reisewarnung)",
+      "publisher": "Auswärtiges Amt (German Federal Foreign Office)",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

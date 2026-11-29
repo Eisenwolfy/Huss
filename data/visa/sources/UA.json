@@ -1,0 +1,92 @@
+{
+  "id": "UA",
+  "name": "Ukraine entry rules for foreign visitors",
+  "destinations": [
+    "UA"
+  ],
+  "pages": [
+    {
+      "id": "mfa-entry-regime",
+      "url": "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/entry-regime-ukraine-foreign-citizens",
+      "title": "Entry regime to Ukraine for foreign citizens (table by nationality, 'as of June 08, 2023')",
+      "publisher": "Ministry of Foreign Affairs of Ukraine",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-evisa",
+      "url": "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/e-visa",
+      "title": "e-Visa",
+      "publisher": "Ministry of Foreign Affairs of Ukraine",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-evisa-resumed",
+      "url": "https://mfa.gov.ua/en/events/mfa-resumes-issuing-electronic-visas-e-visa-foreigners",
+      "title": "MFA resumes issuing electronic visas (e-Visa) for foreigners",
+      "publisher": "Ministry of Foreign Affairs of Ukraine",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-visa-info",
+      "url": "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/visa-information",
+      "title": "Visa information",
+      "publisher": "Ministry of Foreign Affairs of Ukraine",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-airport-visas",
+      "url": "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/visas-issued-boryspil-and-odesa-international-airports",
+      "title": "Visas issued at Boryspil and Odesa international airports",
+      "publisher": "Ministry of Foreign Affairs of Ukraine",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "president-decree-921-2025",
+      "url": "https://www.president.gov.ua/documents/9212025-57465",
+      "title": "Decree of the President of Ukraine No. 921/2025 amending Decree No. 28/2020",
+      "publisher": "Office of the President of Ukraine",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "rada-mauritius-in-force",
+      "url": "https://zakon.rada.gov.ua/rada/show/v8039321-25",
+      "title": "Notice on the entry into force of the Ukraine–Mauritius visa waiver agreement",
+      "publisher": "Verkhovna Rada of Ukraine (official legislation portal)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "rada-mauritius-agreement",
+      "url": "https://zakon.rada.gov.ua/laws/show/480_001-24",
+      "title": "Agreement between Ukraine and Mauritius on mutual abolition of visa requirements",
+      "publisher": "Verkhovna Rada of Ukraine (official legislation portal)",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "UA",
+      "url": "https://{name}.mfa.gov.ua/en",
+      "publisher": "Ministry of Foreign Affairs of Ukraine",
+      "template": {
+        "names": {
+          "GB": "uk",
+          "US": "usa",
+          "AE": "uae",
+          "SA": "saudiarabia",
+          "KR": "korea",
+          "ZA": "rsa"
+        },
+        "gives": "site"
+      },
+      "note": "Each embassy is <english-country-name>.mfa.gov.ua; the sites answer plain requests with 403 at times (bot protection), so the stage's browser fallback is needed."
+    }
+  ]
+}

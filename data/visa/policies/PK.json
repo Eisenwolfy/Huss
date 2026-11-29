@@ -1,0 +1,184 @@
+{
+  "id": "PK",
+  "destinations": [
+    "PK"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Pakistan visitor visa rules (Pakistan Online Visa System)",
+  "summary": "Citizens of the six Gulf Cooperation Council states can enter Pakistan without a visa for up to 90 days. Maldivian citizens can stay up to three months and Nepali citizens up to one month. Since 1 January 2026, Pakistan has suspended its free Visa Prior to Arrival (VPA) route and its visa on arrival, so every other ordinary-passport holder must get a paid tourist e-visa through the Pakistan Online Visa System (visa.nadra.gov.pk) before travelling.",
+  "visa": {
+    "name": "Tourist / Visit visa (e-visa via Pakistan Online Visa System)",
+    "feeAmount": 0,
+    "feeCurrency": "USD",
+    "feeUsd": 0,
+    "feeKnown": false,
+    "processingDays": 14,
+    "processingNote": "Pakistani missions give a standard processing time of 7-10 working days, and longer in some cases. The fee depends on nationality and number of entries. Examples from official mission pages are EUR 34 single entry for Irish nationals and USD 25 single entry on the Ankara embassy schedule. Third-party sources give about USD 60 for US citizens. Apply well ahead and do not travel until the electronic Visa Grant Notice is received.",
+    "maxStayDays": 90,
+    "stayRule": "Up to 3 months on a first tourist visa (single entry 90 days); multiple-entry visas of up to one year or more are available at higher fees",
+    "applyUrl": "https://visa.nadra.gov.pk/",
+    "applyAt": "Online portal (Pakistan Online Visa System, NADRA), processed by the Pakistani mission responsible for the applicant's place of residence",
+    "documents": [
+      "Valid ordinary passport (scan uploaded)",
+      "Passport-style photograph",
+      "Confirmed hotel booking, or an invitation/sponsor letter from a host in Pakistan with their CNIC, address and phone number, or a letter from a registered Pakistani tour operator",
+      "Proof of residence in the mission's jurisdiction (e.g. local ID or residence permit) where the mission requires it",
+      "For applicants under 16/18: birth certificate, parents' IDs and a notarised parental consent form",
+      "Online card payment of the visa fee"
+    ],
+    "passportValidity": "Passport must be valid for at least 6 months after the date of the visa application (UK FCDO); third-party sources also advise at least one or two blank visa pages"
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption for GCC citizens",
+      "nationalities": [
+        "BH",
+        "KW",
+        "OM",
+        "QA",
+        "SA",
+        "AE"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days per visit, for tourism or business",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Unilateral Pakistani policy since August 2024: no visa or electronic travel authorisation needed, air ticket only. Applies to citizens; GCC residents of other nationalities still need an e-visa.",
+      "sourceIds": [
+        "mofa-gcc",
+        "wiki-visa-policy"
+      ],
+      "entryBy": [
+        "air"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa abolition agreement (Maldives)",
+      "nationalities": [
+        "MV"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Three months",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Bilateral visa abolition agreement covering all Maldivian nationals",
+      "sourceIds": [
+        "moi-abolition-list",
+        "wiki-visa-policy"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa abolition agreement (Nepal)",
+      "nationalities": [
+        "NP"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "One month",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Bilateral visa abolition agreement covering all Nepali nationals",
+      "sourceIds": [
+        "moi-abolition-list",
+        "wiki-visa-policy"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "moi-abolition-list",
+      "title": "Travel Information: List of countries with whom Pakistan has visa abolition / exemption agreements (as on 02-02-2026)",
+      "publisher": "Ministry of Foreign Affairs / Ministry of Interior, Government of Pakistan",
+      "url": "https://mofa.gov.pk/tabs/higher-education-commission",
+      "excerpt": "28. Maldives Three Months All Nationals of the Country ... 34. Nepal One Month All Nationals of the country. All other 51 listed countries cover diplomatic/official/service passports only.",
+      "official": true
+    },
+    {
+      "id": "mofa-gcc",
+      "title": "Exemption of Visa for GCC citizens",
+      "publisher": "Ministry of Foreign Affairs, Government of Pakistan",
+      "url": "https://mofa.gov.pk/press-releases/gcc-citizens-now-enjoy-visa-free-travel-to-pakistan-for-business-and-tourism",
+      "excerpt": "Citizens of GCC countries i.e. Saudi Arabia, Kuwait, UAE, Oman, Qatar and Bahrain, are not required to apply for Electronic Travel Authorization or Visa ... can stay in Pakistan upto ninty (90) days.",
+      "official": true
+    },
+    {
+      "id": "mofa-washington-visa",
+      "title": "Visa for Pakistan",
+      "publisher": "Embassy of Pakistan, Washington D.C.",
+      "url": "https://mofa.gov.pk/washington-visa",
+      "excerpt": "All visa applications are submitted and processed online only through the Pakistan Online Visa System (POVS) ... Standard processing time is 7-10 working days ... Visit / Tourist Visa: signed, notarized invitation letter ... OR confirmed hotel booking. Indian nationals are not eligible for online visa applications.",
+      "official": true
+    },
+    {
+      "id": "mofa-ankara-visa",
+      "title": "Pakistan Visa Services",
+      "publisher": "Embassy of Pakistan, Ankara",
+      "url": "https://mofa.gov.pk/ankara-visa",
+      "excerpt": "Visa fee structure: Entry/Tourist single entry USD 25 ... Tourist Visa: Duration up to 3 months (first time) ... Processing time 7-10 working days.",
+      "official": true
+    },
+    {
+      "id": "mofa-fee-schedule",
+      "title": "Visa Fee Schedule",
+      "publisher": "Ministry of Foreign Affairs, Government of Pakistan",
+      "url": "https://mofa.gov.pk/visa-fee-schedule",
+      "excerpt": "Visit/Tourist single entry (90 days) EUR 34; multiple entry up to one year EUR 50 (for Irish nationals only).",
+      "official": true
+    },
+    {
+      "id": "mofa-kabul-faq",
+      "title": "Kabul FAQs",
+      "publisher": "Embassy of Pakistan, Kabul",
+      "url": "https://www.mofa.gov.pk/kabul-faqs",
+      "excerpt": "Visa is issued online, and you will get a Visa Grant Notice online that you must print out ... You will pay online by credit card ... Parents must submit Parent Consent Form for each child below 18.",
+      "official": true
+    },
+    {
+      "id": "fcdo-pakistan",
+      "title": "Pakistan travel advice: Entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/pakistan/entry-requirements",
+      "excerpt": "Your passport must have an expiry date at least 6 months after the date of your visa application. You need a visa to visit Pakistan and you must apply in advance.",
+      "official": true
+    },
+    {
+      "id": "fragomen-vpa",
+      "title": "Pakistan: Suspension of Visas-on-Arrival and Visa Prior to Arrival Programs",
+      "publisher": "Fragomen",
+      "url": "https://www.fragomen.com/insights/pakistan-suspension-of-visas-on-arrival-and-visa-prior-to-arrival-programs.html",
+      "excerpt": "Pakistan has stopped issuing visas-on-arrival and its Visa Prior to Arrival ... affected travelers must obtain a visa in advance through the standard eVisa process. No formal announcement has been issued.",
+      "official": false
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Pakistan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Pakistan",
+      "excerpt": "Starting January 1, 2026, Pakistan has suspended the Visa Prior to Arrival ... visa-exempt: all GCC member states (90 days), Maldives (90 days), Nepal (30 days). Online visa available to all except Armenia, India, Israel and Taiwan.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "The official portal visa.nadra.gov.pk could not be opened from this location (HTTP 403, geo-blocked), so the current nationality fee table and the list of visa categories were not read directly.",
+    "Visa Prior to Arrival (VPA, formerly free for about 126 nationalities and issued within 24-72 hours) and visa on arrival have been suspended since 1 January 2026, according to Wikipedia, Fragomen (19 March 2026) and news reports. Fragomen says there was no formal government announcement. Some official mission pages, such as Ankara, still describe 'Tourist Visa (On Arrival)'; treat these as outdated. A minister's January 2026 statement that 120 countries get visa on arrival conflicts with the suspension reports. No visa-on-arrival or VPA group is reported.",
+    "In March 2026, Pakistani media reported that the Ministry of Interior had withdrawn VOA/VPA issuing authority and that visas would be issued only by missions through the online portal. Fragomen cites about 20 business days for processing, while missions say 7-10 working days.",
+    "The tourist e-visa fee varies by nationality (reciprocity) and no single official fee table was readable. Examples: Irish nationals EUR 34 single entry (MOFA), Ankara embassy schedule USD 25 single entry, US citizens reportedly about USD 60 (secondary).",
+    "Wikipedia states that nationals of Turkey holding a valid Schengen, UK or US visa can obtain a visa on arrival. This was not confirmed by any official source, and visa on arrival is reported suspended in 2026, so it is not listed as a group.",
+    "Indian nationals cannot use the online system and are not granted tourist visas. They must apply manually at a mission (the Washington embassy lists a USD 60 fee). Per Wikipedia, nationals of Armenia, Israel and Taiwan are also not eligible for the online visa.",
+    "The GCC visa exemption (MOFA press release, policy dated August 2024) is not on the Ministry of Interior's bilateral agreements list, because it is a unilateral policy. That it is still in force in November 2026 is supported by Wikipedia (last edited 15 November 2026), not by a dated 2026 official page.",
+    "Visa-exemption agreements with Saudi Arabia (21 September 2026), Oman (14 October 2026) and Sudan (7 November 2026) were signed recently but are not yet ratified. They cover diplomatic/official/special passports only and do not affect ordinary passports.",
+    "Holders of a Pakistan Origin Card or NICOP do not need a visa. This depends on the document held, not on nationality, so it is not modelled as a group."
+  ],
+  "confidence": "medium"
+}

@@ -1,0 +1,359 @@
+{
+  "id": "LB",
+  "destinations": [
+    "LB"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Lebanon entry visa rules (General Security)",
+  "summary": "Citizens of the six GCC states can enter Lebanon without a visa for up to 6 months, and Jordanians for up to 3 months. About 80 other nationalities, including the EU, UK, US, Canada, Australia, Japan, China and South Korea, get a free 1-month visa at the border that can be extended to 3 months. Turkish citizens get a free 3-month multiple-entry visa at the border. Some Arab and African nationals get a 1-month border visa if they carry a return ticket, a hotel booking and US$2,000. Everyone else needs a visa from a Lebanese embassy or a prior approval from General Security before travelling. There is no Lebanese e-visa.",
+  "visa": {
+    "name": "Tourist / visit visa (consular visa or General Security prior approval)",
+    "feeAmount": 2000000,
+    "feeCurrency": "LBP",
+    "feeUsd": 22,
+    "feeKnown": true,
+    "processingDays": 30,
+    "processingNote": "General Security says applications made through Lebanese embassies go through several steps (diplomatic pouch, security, judicial and administrative review) and must be lodged at least one month before travel. Embassy fees in local currency may differ from the General Security fee of 2,000,000 LBP for a tourist or visit visa.",
+    "maxStayDays": 30,
+    "stayRule": "Usually 1 month from entry, extendable at General Security up to 3 months; the stay granted on a consular visa is whatever the visa states",
+    "applyUrl": "https://www.general-security.gov.lb/en/posts/61",
+    "applyAt": "Lebanese embassy or consulate in the country of residence, or a prior-approval request lodged with the Directorate General of General Security in Lebanon (usually by a host or sponsor)",
+    "documents": [
+      "Completed visa application form",
+      "Colour copy of a passport valid at least 6 months from the application date",
+      "One passport photo, 3.5 x 4.5 cm",
+      "Hotel booking in the applicant's name, or a detailed Lebanese address and phone number with a letter from the host (proof of Lebanese nationality, or a Lebanese residence permit valid at least 3 months)",
+      "Round-trip flight reservation",
+      "Bank statement for the last 3 months, or other proof of sufficient funds",
+      "Document showing the applicant's profession",
+      "Unemployed applicants: the sponsor's bank statement and proof of profession",
+      "Residence permit valid 6 months, if living outside the country of nationality"
+    ],
+    "passportValidity": "At least 6 months from the date of application (General Security embassy checklist). The UK FCDO says at least 3 months from entry for visitors arriving at the border. A passport with any Israeli stamp, visa or seal leads to refusal."
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "GCC citizens - free entry stamp",
+      "nationalities": [
+        "SA",
+        "KW",
+        "AE",
+        "BH",
+        "QA",
+        "OM"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "6 months stamped on entry, free; extendable free to 1 year by General Security",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Tourism. Family members, maids, drivers and bodyguards travelling with them are covered under the stated conditions. No Israeli stamps.",
+      "sourceIds": [
+        "gs-visa-list"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Jordanian citizens - free entry stamp",
+      "nationalities": [
+        "JO"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "3 months stamped on entry, free; extendable free to 1 year by General Security",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Only Jordanian passports with a national number. Jordanian passports without a national number, which are issued to West Bank Palestinians, need prior approval from General Security.",
+      "sourceIds": [
+        "gs-visa-list",
+        "gs-embassy-docs"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Free visa on arrival (1 month)",
+      "nationalities": [
+        "AD",
+        "AG",
+        "AR",
+        "AM",
+        "AU",
+        "AT",
+        "AZ",
+        "BS",
+        "BB",
+        "BY",
+        "BE",
+        "BZ",
+        "BT",
+        "BR",
+        "BG",
+        "CA",
+        "CL",
+        "CN",
+        "CR",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "GE",
+        "DE",
+        "GB",
+        "GR",
+        "NL",
+        "HK",
+        "HU",
+        "IS",
+        "IQ",
+        "IE",
+        "IT",
+        "JP",
+        "KG",
+        "LV",
+        "LI",
+        "LT",
+        "LU",
+        "MO",
+        "MK",
+        "MY",
+        "MT",
+        "MX",
+        "MD",
+        "MC",
+        "ME",
+        "NZ",
+        "NO",
+        "PA",
+        "PY",
+        "PE",
+        "PL",
+        "PT",
+        "RO",
+        "RU",
+        "WS",
+        "SM",
+        "RS",
+        "SG",
+        "SK",
+        "SI",
+        "KR",
+        "ES",
+        "KN",
+        "SE",
+        "CH",
+        "TJ",
+        "TM",
+        "UA",
+        "UY",
+        "US",
+        "UZ",
+        "VE"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "1 month, free, extendable at General Security to 3 months",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Issued at Beirut airport and other border posts. Visitors must give General Security their address in Lebanon. Women aged 17 to 45 from Armenia, Azerbaijan, Belarus, Bulgaria, China, Croatia, the Czech Republic, Estonia, Georgia, Hong Kong, Hungary, Kyrgyzstan, Latvia, Lithuania, Macao, North Macedonia, Moldova, Montenegro, Poland, Russia, Romania, Serbia, Slovakia, Slovenia, Tajikistan, Ukraine, Turkmenistan and Uzbekistan must also show a non-refundable return ticket and a hotel booking or a clear address. No Israeli stamps.",
+      "sourceIds": [
+        "gs-visa-list",
+        "gov-uk-entry"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Free multiple-entry visa on arrival (Turkey)",
+      "nationalities": [
+        "TR"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "3 months, multiple entry, free",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Tourism. Issued at the airport and border posts. No Israeli stamps.",
+      "sourceIds": [
+        "gs-visa-list"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Conditional visa on arrival (return ticket, hotel, US$2,000)",
+      "nationalities": [
+        "DZ",
+        "DJ",
+        "LY",
+        "MA",
+        "MR",
+        "SO",
+        "TN",
+        "YE"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "1 month, extendable to 3 months",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Travellers must show a round-trip ticket, a hotel booking or a Lebanese address with a phone number, and US$2,000 in cash or a certified bank cheque for that amount. No Israeli stamps.",
+      "sourceIds": [
+        "gs-visa-list"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "11-month visa at the border for professionals resident in the GCC",
+      "nationalities": [
+        "EG",
+        "IN",
+        "PK",
+        "BD",
+        "PH",
+        "LK",
+        "NP",
+        "ID",
+        "SD",
+        "ET",
+        "KE",
+        "NG",
+        "GH",
+        "CI",
+        "IR",
+        "AF",
+        "ZA",
+        "VN",
+        "TH",
+        "KZ",
+        "DO",
+        "CO",
+        "BA",
+        "AL",
+        "XK"
+      ],
+      "maxStayDays": 330,
+      "stayRule": "11-month visa issued at the airport or a border post",
+      "feeUsd": 0,
+      "feeKnown": false,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": true,
+      "conditions": "Only for businesspeople, directors, CEOs, doctors, engineers, lawyers and similar professionals who hold a valid residence permit of a GCC state. Spouses and children without their own GCC residence follow the rules for their own nationality. The nationality list is illustrative: the rule names no nationalities and is open to any holder of a GCC residence permit with a qualifying profession. Airlines check this before boarding.",
+      "sourceIds": [
+        "gs-visa-list"
+      ],
+      "requires": [
+        {
+          "issuers": [
+            "gcc"
+          ],
+          "kinds": [
+            "residence_permit"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gs-visa-list",
+      "title": "The list of countries that have the right to a Lebanese visa",
+      "publisher": "Directorate General of General Security, Lebanon",
+      "url": "https://www.general-security.gov.lb/en/posts/38",
+      "excerpt": "Article 1: GCC citizens 6 months and Jordanians 3 months, free and exempt from entry visas. Article 2: a cost-free visa of one month extendable to 3 months for Andorra ... Venezuela. Article 5: an 11-month visa for professionals with a GCC residence permit. Article 8: 1 month extendable to 3 for Algeria, Djibouti, Egypt, Comoros, Jordan, Libya, Morocco, Mauritania, Somalia, Sudan, Tunisia, Yemen, Ivory Coast, Ghana and Nigeria with a round-trip ticket, hotel and US$2,000. Turkish citizens: free multiple-entry 3-month visa at the airport. Article 11: other countries need a visa from a Lebanese embassy or prior approval from General Security.",
+      "official": true
+    },
+    {
+      "id": "gs-embassy-docs",
+      "title": "Visa granted by the embassy",
+      "publisher": "Directorate General of General Security, Lebanon",
+      "url": "https://www.general-security.gov.lb/en/posts/61",
+      "excerpt": "Tourist visa: application form, passport copy valid at least six months, photo 3.5x4.5, hotel booking or address with an invitation letter, round-trip ticket reservation, 3 months of bank statements, proof of profession. Applications through embassies must be lodged at least one month before travel.",
+      "official": true
+    },
+    {
+      "id": "gs-visa-fees",
+      "title": "Types Of Visas",
+      "publisher": "Directorate General of General Security, Lebanon",
+      "url": "https://www.general-security.gov.lb/en/posts/37",
+      "excerpt": "Tourist or visit visa: 2,000,000 LBP. Collective visa: groups from countries usually given free visas at the border are exempt from fees; others pay 2,450,000 LBP each (countries needing pre-approval: Nigeria, Ghana, Ivory Coast).",
+      "official": true
+    },
+    {
+      "id": "gs-labour-countries",
+      "title": "Entry of Nationals from Labour-Supplying Countries",
+      "publisher": "Directorate General of General Security, Lebanon",
+      "url": "https://www.general-security.gov.lb/en/posts/561",
+      "excerpt": "Lists the countries whose nationals may or may not be recruited for work (categories 3 and 4), including Egypt, Ghana, Nigeria, Ivory Coast, Comoros, Sudan, India, Pakistan, Bangladesh and the Philippines.",
+      "official": true
+    },
+    {
+      "id": "gs-drc-uganda",
+      "title": "Suspension of Issuing Entry Visas for Nationals of the Democratic Republic of the Congo and Uganda",
+      "publisher": "Directorate General of General Security, Lebanon",
+      "url": "https://www.general-security.gov.lb/en/posts/552",
+      "excerpt": "Issuance of all types of entry visas (work / visit) to Lebanon is suspended for nationals of the DRC and Uganda because of the spread of the Ebola virus.",
+      "official": true
+    },
+    {
+      "id": "gs-iran",
+      "title": "Regulation of Entry of Iranian Nationals into Lebanon",
+      "publisher": "Directorate General of General Security, Lebanon",
+      "url": "https://www.general-security.gov.lb/en/posts/559",
+      "excerpt": "Iranian nationals arriving in Lebanon for tourism are required to obtain a consular visa or prior approval issued by the Directorate General of General Security.",
+      "official": true
+    },
+    {
+      "id": "gs-afghan",
+      "title": "Conditions for Receiving Entry Visa Applications for Afghan Nationals",
+      "publisher": "Directorate General of General Security, Lebanon",
+      "url": "https://www.general-security.gov.lb/en/posts/558",
+      "excerpt": "Applications for Afghan nationals are received at General Security departments, and entry is allowed only through Beirut Rafic Hariri International Airport.",
+      "official": true
+    },
+    {
+      "id": "gov-uk-entry",
+      "title": "Lebanon entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/lebanon/entry-requirements",
+      "excerpt": "Free single-entry tourist visa on arrival at Beirut airport, valid one month and extendable to three months. Passport valid at least 3 months from entry. An Israeli stamp may lead to refusal of entry.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Lebanon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Lebanon",
+      "excerpt": "Free visa on arrival list similar to General Security's, but it also includes Dominican Republic, Kazakhstan and Vatican City and leaves out Uruguay. It describes a conditional visa on arrival with US$2,000 cash and a hotel booking.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Security situation (as of 2026-11-28): the US State Department advisory (issued 21 August 2026) is Level 4, Do Not Travel. The UK FCDO advises against all travel to parts of Lebanon and against all but essential travel elsewhere. Strikes and fighting continue, especially in the south, despite a June 2026 framework. Beirut airport is open, but flights can be cancelled or diverted at short notice.",
+    "Israeli nationals are refused entry and transit. Passports bearing any Israeli stamp, visa or entry/exit seal are refused and the holder may be detained.",
+    "Land borders with Israel are closed. Entry from Syria is subject to separate, frequently changing rules.",
+    "Since the Ebola outbreak, General Security has suspended all entry visas, work and visit, for nationals of the Democratic Republic of the Congo (CD) and Uganda (UG). The notice is undated, so check whether it has been lifted.",
+    "Article 8 of the General Security list gives a conditional 1-month visa on arrival (round-trip ticket, hotel, US$2,000) to Egypt, Sudan, Comoros, Côte d'Ivoire, Ghana and Nigeria. Other General Security texts contradict this: they put these countries among labour-sending nationalities that need prior approval, the fees page names Nigeria, Ghana and Côte d'Ivoire as needing pre-approval, and Article 10 requires prior approval for tourism by women from Egypt, Ghana, Indonesia and Sierra Leone. These six (EG, SD, KM, CI, GH, NG) were therefore left out of the visa-on-arrival group and should be treated as needing a consular visa or prior approval. Egyptian men in particular may in practice receive the conditional visa on arrival.",
+    "Syrian nationals: entry works by category (tourism, business, study, medical, transit and others), each with its own documents and stay, and General Security reportedly published new rules for Syrians in September 2026. The details could not be confirmed from an official page, so Syria is not placed in any group.",
+    "Iranian tourists need a consular visa or prior approval (General Security notice). Afghan nationals may enter only through Beirut airport, on an approved visa.",
+    "Wikipedia also lists Dominican Republic, Kazakhstan and Vatican City for the free visa on arrival, but the official General Security list does not. Kazakhstan is listed there only for diplomatic and service passports, and the Vatican only for diplomatic and service passports, for one month. Those three were not included. Uruguay is on the official list but missing from Wikipedia, and was included.",
+    "No Lebanese e-visa exists. In November 2026 General Security announced a 'Ma'ak' online platform with BLOM Bank and Mastercard for services including entry visa applications. Its scope for foreign tourists is unconfirmed.",
+    "Visit visa fees were raised in the 2026 budget to 2,000,000 LBP (about US$22). Embassies may charge a different amount in local currency.",
+    "A Lebanon–Seychelles visa exemption agreement was signed on 21 November 2024. Wikipedia reports it as not yet ratified, so Seychelles is treated as needing a visa.",
+    "General Security's labour page lists some visa-on-arrival nationalities (e.g. Andorra, Georgia, New Zealand, Panama, Peru) as 'not permitted entry due to lack of diplomatic representation'. This applies only to work recruitment (categories 3 and 4), not tourism.",
+    "The 11-month visa for GCC-resident professionals is open to any nationality that meets the profession and residence rules. Its nationality list is illustrative, and its fee is not published."
+  ],
+  "confidence": "medium"
+}

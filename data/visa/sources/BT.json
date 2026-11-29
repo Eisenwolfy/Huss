@@ -1,0 +1,49 @@
+{
+  "id": "BT",
+  "name": "Bhutan visa, permit and Sustainable Development Fee rules",
+  "destinations": [
+    "BT"
+  ],
+  "pages": [
+    {
+      "id": "bhutan-travel-visa",
+      "url": "https://bhutan.travel/visa",
+      "title": "Visa",
+      "publisher": "Department of Tourism, Royal Government of Bhutan (bhutan.travel)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "bhutan-travel-faq",
+      "url": "https://bhutan.travel/faqs",
+      "title": "FAQs",
+      "publisher": "Department of Tourism, Royal Government of Bhutan (bhutan.travel)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "dot-sdf-2026",
+      "url": "https://a.storyblok.com/f/171618/x/2be308eb0d/press-release_-department-of-tourism.pdf",
+      "title": "Royal Government extends 50% SDF Waiver until December 2029",
+      "publisher": "Department of Tourism, Ministry of Industry, Commerce and Employment",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "indian-embassy-thimphu",
+      "url": "https://indembthimphu.gov.in/pages/NDA5",
+      "title": "Travel to Bhutan for Indian nationals",
+      "publisher": "Embassy of India, Thimphu",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-visa",
+      "url": "https://mfa.gov.bt/?p=9196",
+      "title": "Visa to enter Bhutan",
+      "publisher": "Ministry of Foreign Affairs and External Trade, Bhutan",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

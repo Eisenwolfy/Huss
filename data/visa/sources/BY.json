@@ -1,0 +1,125 @@
+{
+  "id": "BY",
+  "name": "Belarus entry rules for foreign visitors (visa-free regimes, e-visa and short-term visa)",
+  "destinations": [
+    "BY"
+  ],
+  "pages": [
+    {
+      "id": "mfa-europe",
+      "url": "https://mfa.gov.by/en/visa/freemove/europe/",
+      "title": "Visa-free entry for citizens of a number of European countries",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-general",
+      "url": "https://mfa.gov.by/visa/freemove/general/",
+      "title": "Visa-free travel (general information)",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-airport",
+      "url": "https://mfa.gov.by/en/visa/freemove/airport/",
+      "title": "Information on visa-free travel via the airports of the Republic of Belarus",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-airport-list",
+      "url": "https://www.mfa.gov.by/kcfinder/upload/files/GKU/21.10.17_List_countries_eng.pdf",
+      "title": "List of countries (airport visa-free regime), PDF",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-evisa",
+      "url": "https://mfa.gov.by/en/visa/general/evisa/",
+      "title": "E-visa of the Republic of Belarus",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "pravo-annex81",
+      "url": "https://pravo.by/upload/docs/op/C22400953_1734555600.pdf",
+      "title": "Council of Ministers Resolution No. 953 of 16.12.2024, Annex 8-1 to the Visa Rules (list of states whose citizens receive e-visas)",
+      "publisher": "National Legal Internet Portal of the Republic of Belarus (pravo.by)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-visa-procedure",
+      "url": "https://mfa.gov.by/en/visa/oformlenie/",
+      "title": "Entry visas. Visa application process",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-visa-types",
+      "url": "https://mfa.gov.by/en/visa/ru_visa_types/",
+      "title": "Types of entry visas and visa support documents",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-fees",
+      "url": "https://mfa.gov.by/en/visa/stavki/",
+      "title": "Consular fee rates",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-airport-visa",
+      "url": "https://mfa.gov.by/en/visa/NationalAirportMinsk/",
+      "title": "Peculiarities of issuance of entry visas at Minsk National Airport",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-registration",
+      "url": "https://mfa.gov.by/en/visa/viezd_vyezd/",
+      "title": "Registration of foreign citizens temporary staying in Belarus",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-brest-grodno",
+      "url": "https://mfa.gov.by/en/visa/freemove/brest_hrodna/",
+      "title": "Visa-free travel to Brest-Grodno",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "BY",
+      "url": "https://{name}.mfa.gov.by/en/",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "template": {
+        "names": {
+          "TR": "turkey",
+          "GB": "uk",
+          "US": "usa",
+          "AE": "uae",
+          "KR": "korea",
+          "ZA": "rsa",
+          "CZ": "czech"
+        },
+        "gives": "site"
+      },
+      "note": "Each embassy has its own host under mfa.gov.by, named after the country in English; the full list is the <select> on https://mfa.gov.by/en/bilateral/belarus/. Sites for Russia and Poland have no /en/ edition."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "AF",
+  "name": "Afghanistan visitor visa rules",
+  "destinations": [
+    "AF"
+  ],
+  "pages": [
+    {
+      "id": "eafghans-requirements",
+      "url": "https://eafghans.com/e-visa/visa-requirements.html",
+      "title": "E-Visa Requirements and Eligibility Checker",
+      "publisher": "E-Afghans consular platform (Afghan consular services portal, linked to the Afghan Consulate General in Dubai)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-tourist-visa",
+      "url": "https://mfa.gov.af/en/tourist-visa",
+      "title": "Tourist Visa",
+      "publisher": "Ministry of Foreign Affairs, Islamic Emirate of Afghanistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "fcdo-afghanistan",
+      "url": "https://www.gov.uk/foreign-travel-advice/afghanistan/entry-requirements",
+      "title": "Afghanistan entry requirements and travel advice",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "AF",
+      "url": "https://mfa.gov.af/en/{name}",
+      "publisher": "Ministry of Foreign Affairs, Islamic Emirate of Afghanistan",
+      "template": {
+        "names": {
+          "BD": "bangladish",
+          "CZ": "czech-country",
+          "NL": "netherland",
+          "NO": "norway-embassy",
+          "KW": "page/31626",
+          "MY": "page/31639",
+          "SA": "page/47468",
+          "TR": "page/47527",
+          "TM": "turkministan",
+          "AE": "uae",
+          "JP": "page/27115"
+        },
+        "gives": "list"
+      },
+      "note": "JP is mapped to the missions overview page only so the stage has a page without missions to compare against (the default other country, Japan, has no page); Norway's page wrongly links the Baku mission."
+    }
+  ]
+}

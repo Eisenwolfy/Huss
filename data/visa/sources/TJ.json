@@ -1,0 +1,151 @@
+{
+  "id": "TJ",
+  "name": "Tajikistan entry rules for foreign visitors",
+  "destinations": [
+    "TJ"
+  ],
+  "pages": [
+    {
+      "id": "consular-entry-rules",
+      "url": "https://consular.tj/en/pages/entry-rules/",
+      "title": "The procedure for entry into the Republic of Tajikistan",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of Tajikistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "consular-evisa",
+      "url": "https://consular.tj/en/pages/e-visa/",
+      "title": "Electronic visa",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of Tajikistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "consular-voa",
+      "url": "https://consular.tj/en/pages/visa-on-arrival/",
+      "title": "Visa on arrival",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of Tajikistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "consular-tourist",
+      "url": "https://consular.tj/en/pages/tourist/",
+      "title": "Tourist visa category «Т»",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of Tajikistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "consular-fees",
+      "url": "https://consular.tj/en/consular-fees/",
+      "title": "Consular fees (Annex 6 to Government Resolution No. 476 of 8 September 2025)",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of Tajikistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-consular-country-data",
+      "url": "https://consular.tj/search-country/en.json",
+      "title": "Do I need a visa? (country data behind consular.tj/pages/need-visa)",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of Tajikistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-consular-entry-rules",
+      "url": "https://consular.tj/pages/entry-rules/",
+      "title": "Entry rules",
+      "publisher": "Consular Department, MFA of Tajikistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-consular-bilateral-table",
+      "url": "https://consular.tj/pages/visa-free/",
+      "title": "Visa-free regime (bilateral table)",
+      "publisher": "Consular Department, MFA of Tajikistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-consular-evisa",
+      "url": "https://consular.tj/pages/e-visa/",
+      "title": "Electronic visa (e-Visa)",
+      "publisher": "Consular Department, MFA of Tajikistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-consular-fees",
+      "url": "https://consular.tj/consular-fees/",
+      "title": "Consular fee rates",
+      "publisher": "Consular Department, MFA of Tajikistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-consular-voa",
+      "url": "https://consular.tj/pages/visa-on-arrival/",
+      "title": "Visa on arrival",
+      "publisher": "Consular Department, MFA of Tajikistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "embassy-my",
+      "url": "https://tajemb-my.org/consular-section/visa-information/",
+      "title": "Visa Information",
+      "publisher": "Embassy of the Republic of Tajikistan in Malaysia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gov-uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/tajikistan/entry-requirements",
+      "title": "Tajikistan entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "TJ",
+      "url": "https://mfa.tj/en/{name}",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Tajikistan",
+      "template": {
+        "names": {
+          "AT": "vienna",
+          "AZ": "baku",
+          "BE": "brussels",
+          "BY": "minsk",
+          "CH": "geneva",
+          "CN": "beijing",
+          "DE": "berlin",
+          "EG": "cairo",
+          "FR": "paris",
+          "GB": "london",
+          "IN": "newdelhi",
+          "IR": "tehran",
+          "JO": "kuwait",
+          "JP": "tokyo",
+          "KG": "bishkek",
+          "KR": "korea",
+          "KZ": "nur-sultan",
+          "PK": "islamabad",
+          "RU": "moscow",
+          "SA": "saudi",
+          "TM": "ashgabat",
+          "TR": "tajembankara",
+          "UA": "kiev",
+          "US": "washington",
+          "UZ": "tashkent"
+        },
+        "gives": "site"
+      },
+      "note": "Embassy sites are sections of mfa.tj named by city (beijing, newdelhi, tajembankara ...); taken from each mission's 'Web:' line on mfa.tj/en/main/ministry/tajikistan-foreign-missions (3 pages). Unknown addresses redirect to a 'page not found'."
+    }
+  ]
+}

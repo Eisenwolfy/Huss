@@ -1,0 +1,594 @@
+{
+  "id": "BY",
+  "destinations": [
+    "BY"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "Belarus entry rules for foreign visitors (visa-free regimes, e-visa and short-term visa)",
+  "summary": "Citizens of 38 European countries can enter Belarus visa-free through any international checkpoint until 31 December 2027: 30 days per trip, or 90 days for Poland, Lithuania and Latvia, with no more than 90 days in a calendar year. Bilateral agreements give visa-free entry to CIS countries, China, Türkiye, Serbia, the UAE, several Latin American countries and others, and about 35 more nationalities can stay 30 days visa-free if they fly into one of six Belarusian airports, though not on a flight from Russia. Citizens of 68 countries, including the United States, can get a single-entry e-visa for up to 30 days online. Everyone else needs a short-term (type C) visa from a Belarusian embassy or consulate.",
+  "visa": {
+    "name": "Short-term entry visa, type C (tourism)",
+    "feeAmount": 60,
+    "feeCurrency": "EUR",
+    "feeUsd": 70,
+    "processingDays": 7,
+    "processingNote": "The MFA says a decision is taken within 5 working days of application, or within 2 working days for urgent processing at double the fee. The consular officer may extend the processing time. The fee is EUR 60 for all visa types (EUR 35 for EU citizens under the Belarus-EU facilitation agreement), and children under 14 do not pay.",
+    "maxStayDays": 30,
+    "stayRule": "Type C visas are valid for up to 90 days, but a tourist visa is single- or double-entry and issued for no longer than 30 days.",
+    "applyUrl": "https://mfa.gov.by/en/visa/oformlenie/",
+    "applyAt": "At a Belarusian embassy or consulate. A visa on arrival can be issued at Minsk National Airport only if the inviting party has lodged the visa support documents with the MFA division there at least 2 working days before arrival. That costs 2x or 3x the standard fee, and it is not available to passengers on flights from Russia.",
+    "documents": [
+      "Completed and signed visa application form",
+      "One 35x45 mm photo taken within the last 6 months",
+      "Valid passport or other travel document",
+      "Visa support for tourism: a letter from a Belarusian tour company, sanatorium or resort, or agritourism host, or a hotel booking confirmation (no hotel bookings for nationals of 'migration-risk' countries). The consul may waive visa support for stays of up to 30 days.",
+      "Medical insurance from Belgosstrakh, Beleximgarant or any foreign insurer",
+      "Proof that the consular fee has been paid"
+    ],
+    "passportValidity": "The MFA visa pages I read state no explicit validity or blank-page rule for visas. The MFA airport visa-free page requires an ordinary passport valid for at least 90 days beyond departure from Belarus, so plan on at least 90 days of validity beyond the end of the stay and a blank page for the visa.",
+    "feeKnown": true
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free regime for European countries (30 days)",
+      "nationalities": [
+        "AD",
+        "AT",
+        "BE",
+        "BA",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IS",
+        "IE",
+        "IT",
+        "LI",
+        "LU",
+        "MT",
+        "MC",
+        "MK",
+        "NL",
+        "NO",
+        "PT",
+        "RO",
+        "SM",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "CH",
+        "GB",
+        "VA"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days from the date of entry. Total visa-free stays may not exceed 90 days in a calendar year, and there is no limit on the number of entries.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports only. Valid until 31 December 2027 inclusive. Applies at all international road and rail checkpoints and at airports, but not to arrivals from Russia: the Belarus-Russia border has no border control, so a visa is needed to enter that way. Stateless persons permanently resident in Estonia are included.",
+      "sourceIds": [
+        "mfa-europe",
+        "mfa-general"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free regime for European countries (90 days, neighbouring states)",
+      "nationalities": [
+        "PL",
+        "LT",
+        "LV"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days from the date of entry, and no more than 90 days in total per calendar year.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports only. Valid until 31 December 2027 inclusive. Latvian non-citizens are included. Applies at all international road and rail checkpoints and at airports, but not to entry from Russia.",
+      "sourceIds": [
+        "mfa-europe"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Russia, Union State)",
+      "nationalities": [
+        "RU"
+      ],
+      "maxStayDays": 0,
+      "stayRule": "No fixed limit on stay. Russian citizens are exempt from registration for 90 days.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Russian citizens may also enter on an internal passport.",
+      "sourceIds": [
+        "mfa-general",
+        "mfa-registration"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (CIS agreements)",
+      "nationalities": [
+        "AM",
+        "AZ",
+        "GE",
+        "KZ",
+        "KG",
+        "MD",
+        "TJ",
+        "UZ"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "The MFA lists these countries as visa-free without stating a stay limit. 90 days is the general limit for visa-free temporary stay, taken from Wikipedia. Registration is required after 10 working days, or after 30 days for Kazakhstan.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport.",
+      "sourceIds": [
+        "mfa-general",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Ukraine)",
+      "nationalities": [
+        "UA"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days within any 180-day period. This limit is from Wikipedia; the MFA list gives no stay limit.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport. Reports say Ukrainian citizens may face additional security screening on entry.",
+      "sourceIds": [
+        "mfa-general",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (bilateral, 90 days)",
+      "nationalities": [
+        "BR",
+        "VE",
+        "CO",
+        "MN",
+        "NI",
+        "AE"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days. For the UAE, no more than 90 days from the date of entry.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports.",
+      "sourceIds": [
+        "mfa-general"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Argentina)",
+      "nationalities": [
+        "AR"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days, counted continuously from the date of first entry, within a calendar year.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports.",
+      "sourceIds": [
+        "mfa-general"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Israel)",
+      "nationalities": [
+        "IL"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days in any 180-day period.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports.",
+      "sourceIds": [
+        "mfa-general"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (bilateral, 30 days)",
+      "nationalities": [
+        "AL",
+        "CN",
+        "HK",
+        "MO",
+        "VN",
+        "QA",
+        "CU",
+        "LA",
+        "MM",
+        "OM",
+        "KN",
+        "RS",
+        "TR",
+        "EC"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per stay. Albania, China and Macao: no more than 90 days in a calendar year. Hong Kong: 30 days per trip.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports. CN means the PRC passport, HK the HKSAR passport and MO the Macao SAR passport.",
+      "sourceIds": [
+        "mfa-general",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "30-day visa-free entry via Belarusian airports",
+      "nationalities": [
+        "AG",
+        "AU",
+        "BH",
+        "BB",
+        "CA",
+        "CL",
+        "DM",
+        "SV",
+        "ID",
+        "JP",
+        "KW",
+        "MY",
+        "MX",
+        "FM",
+        "NZ",
+        "PA",
+        "PE",
+        "VC",
+        "SA",
+        "SC",
+        "SG",
+        "KR",
+        "UY",
+        "VU"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days counted in calendar days, with the arrival and departure days both counted. Cannot be extended.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Entry and exit only through Minsk National Airport or the airports of Brest, Gomel, Grodno, Mogilev or Vitebsk. Not valid for flights from Russia. Required: ordinary passport valid at least 90 days beyond departure, medical insurance of at least EUR 10,000 valid in Belarus, and funds of 2 base units per day (or 50 base units for 30 days). Register after 10 working days unless staying at a hotel.",
+      "sourceIds": [
+        "mfa-airport",
+        "mfa-airport-list"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "entryBy": [
+        "air"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "30-day visa-free entry via Belarusian airports (Schengen/EU visa holders)",
+      "nationalities": [
+        "EG",
+        "GM",
+        "HT",
+        "IN",
+        "IR",
+        "JO",
+        "LB",
+        "NA",
+        "PK",
+        "WS",
+        "ZA"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days counted in calendar days. Cannot be extended.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Only with a valid multiple-entry EU or Schengen visa in the passport used for the trip, showing an entry stamp from one of those states, plus an air ticket confirming departure within 30 days. Also requires entry and exit through Minsk National Airport or the Brest, Gomel, Grodno, Mogilev or Vitebsk airports; not valid for flights from Russia. Also required: insurance of at least EUR 10,000, the funds requirement, and a passport valid 90 days beyond departure.",
+      "sourceIds": [
+        "mfa-airport",
+        "mfa-airport-list"
+      ],
+      "needsOtherVisa": true,
+      "feeKnown": true,
+      "requires": [
+        {
+          "issuers": [
+            "eu",
+            "schengen"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "multipleEntry": true,
+          "usedBefore": true
+        }
+      ],
+      "entryBy": [
+        "air"
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "Belarus e-visa (EUR 35 fee)",
+      "nationalities": [
+        "AT",
+        "BE",
+        "BG",
+        "HU",
+        "DE",
+        "GR",
+        "ES",
+        "IT",
+        "CY",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "FI",
+        "FR",
+        "HR",
+        "CZ",
+        "SE",
+        "EE"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single-entry, valid for no more than 30 days.",
+      "feeUsd": 48,
+      "processingDays": 7,
+      "applyUrl": "https://e-pasluga.by/en_US/home.html",
+      "conditions": "EUR 35 consular fee plus EUR 6 service fee. Free for children under 12, but the EUR 6 fee still applies. Apply on the E-Pasluga portal under service code 3.04.01, and pay by Visa or Mastercard. Valid at all international checkpoints, but not for entry from Russia. Latvian non-citizens and stateless residents of Estonia are covered. These nationalities can also enter visa-free.",
+      "sourceIds": [
+        "mfa-evisa",
+        "pravo-annex81"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "Belarus e-visa (free for Japan)",
+      "nationalities": [
+        "JP"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single-entry, valid for no more than 30 days.",
+      "feeUsd": 7,
+      "processingDays": 7,
+      "applyUrl": "https://e-pasluga.by/en_US/home.html",
+      "conditions": "No consular fee; only the EUR 6 service fee. Not valid for entry from Russia.",
+      "sourceIds": [
+        "mfa-evisa",
+        "pravo-annex81"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "Belarus e-visa (EUR 60 fee)",
+      "nationalities": [
+        "AU",
+        "AD",
+        "AG",
+        "BB",
+        "BH",
+        "BO",
+        "BA",
+        "VU",
+        "VA",
+        "GB",
+        "DK",
+        "DM",
+        "ID",
+        "IE",
+        "IS",
+        "CA",
+        "CO",
+        "KR",
+        "KW",
+        "LI",
+        "MY",
+        "MX",
+        "FM",
+        "MC",
+        "NZ",
+        "NO",
+        "OM",
+        "PA",
+        "PY",
+        "PE",
+        "SM",
+        "SA",
+        "MK",
+        "SC",
+        "VC",
+        "SG",
+        "US",
+        "UY",
+        "CL",
+        "CH",
+        "SV",
+        "IN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single-entry, valid for no more than 30 days.",
+      "feeUsd": 77,
+      "processingDays": 7,
+      "applyUrl": "https://e-pasluga.by/en_US/home.html",
+      "conditions": "EUR 60 consular fee plus EUR 6 service fee. Free for children under 14, but the EUR 6 fee still applies. Apply on the E-Pasluga portal under service code 3.04.01. Valid at all international road, rail and airport checkpoints, but not for entry from Russia. India was added by the visa rules of 14 September 2026, so check that India can be selected on the portal.",
+      "sourceIds": [
+        "mfa-evisa",
+        "pravo-annex81"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "mfa-europe",
+      "title": "Visa-free entry for citizens of a number of European countries",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "url": "https://mfa.gov.by/en/visa/freemove/europe/",
+      "excerpt": "Lists 38 states. Up to 30 days from entry; up to 90 days for Poland, Lithuania and Latvia (including non-citizens); no more than 90 days per calendar year. Valid 'until December 31, 2027 inclusive' at all road and rail checkpoints, and the airport visa-free regime 'remains fully in effect'.",
+      "official": true
+    },
+    {
+      "id": "mfa-general",
+      "title": "Visa-free travel (general information)",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "url": "https://mfa.gov.by/visa/freemove/general/",
+      "excerpt": "Column 'To Belarus for foreign citizens with ordinary passports': Azerbaijan, Albania (30 days, 90 per calendar year), Argentina (90), Armenia, Brazil (90), Venezuela (90), Vietnam (30), Georgia, Israel (90 in 180), Kazakhstan, Qatar (30), China/HK/Macao (30), Colombia (90), Cuba (30), Kyrgyzstan, Laos (30), Moldova, Mongolia (90), Myanmar (30), Nicaragua (90), UAE (90), Oman (30), Russia, North Macedonia, St Kitts and Nevis (30), Serbia (30), Tajikistan, Türkiye (30), Uzbekistan, Ukraine, Ecuador (30). Montenegro is not listed.",
+      "official": true
+    },
+    {
+      "id": "mfa-airport",
+      "title": "Information on visa-free travel via the airports of the Republic of Belarus",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "url": "https://mfa.gov.by/en/visa/freemove/airport/",
+      "excerpt": "Citizens of 76 countries may stay up to 30 days when entering and leaving through Minsk National Airport or the Brest, Gomel, Grodno, Mogilev or Vitebsk airports. Not applicable to flights from Russia. Requires a passport valid 90 days beyond departure, EUR 10,000 insurance and funds. Extra conditions apply for Egypt, Gambia, Haiti, India, Iran, Jordan, Lebanon, Namibia, Pakistan, Samoa, South Africa and Vietnam.",
+      "official": true
+    },
+    {
+      "id": "mfa-airport-list",
+      "title": "List of countries (airport visa-free regime), PDF",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "url": "https://www.mfa.gov.by/kcfinder/upload/files/GKU/21.10.17_List_countries_eng.pdf",
+      "excerpt": "76 countries, from Andorra to Viet Nam, including Australia, Bahrain, Canada, Chile, Japan, Korea, Kuwait, Mexico, New Zealand, Saudi Arabia, Singapore and Uruguay. The USA is not listed. Countries marked * need a multiple-entry EU/Schengen visa with an entry stamp and a return ticket.",
+      "official": true
+    },
+    {
+      "id": "mfa-evisa",
+      "title": "E-visa of the Republic of Belarus",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "url": "https://mfa.gov.by/en/visa/general/evisa/",
+      "excerpt": "Available to ordinary passport holders of 68 states. Single-entry, up to 30 days, decided within 7 calendar days, applied for on E-Pasluga under service code 3.04.01. Fees: EUR 35 for listed EU states, EUR 60 for others, free for Japan, plus EUR 6 service fee. Entry from Russia on a Belarusian e-visa is not allowed.",
+      "official": true
+    },
+    {
+      "id": "pravo-annex81",
+      "title": "Council of Ministers Resolution No. 953 of 16.12.2024, Annex 8-1 to the Visa Rules (list of states whose citizens receive e-visas)",
+      "publisher": "National Legal Internet Portal of the Republic of Belarus (pravo.by)",
+      "url": "https://pravo.by/upload/docs/op/C22400953_1734555600.pdf",
+      "excerpt": "67 states, including Australia, Austria, Andorra, Antigua and Barbuda, Barbados, Bahrain, Belgium, Bulgaria, Bolivia, Bosnia and Herzegovina, Vanuatu, Vatican, UK, ..., Colombia, Korea, Kuwait, ..., Paraguay, ..., USA, Uruguay, ..., El Salvador, Estonia and Japan.",
+      "official": true
+    },
+    {
+      "id": "mfa-visa-procedure",
+      "title": "Entry visas. Visa application process",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "url": "https://mfa.gov.by/en/visa/oformlenie/",
+      "excerpt": "Visa rules approved by Council of Ministers resolution No. 464 of 14 September 2026. C is a short-term visa valid up to 90 days. Documents: application form, photo, travel document, visa support documents, medical insurance and fee payment. Decision within 5 working days, or 2 working days urgently.",
+      "official": true
+    },
+    {
+      "id": "mfa-visa-types",
+      "title": "Types of entry visas and visa support documents",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "url": "https://mfa.gov.by/en/visa/ru_visa_types/",
+      "excerpt": "For tourism: a visa support letter from a Belarusian tour company, sanatorium or agritourism host, or a hotel booking. 'Visa for tourist purposes can be single- or double-entry and is issued for the period not longer than 30 days.'",
+      "official": true
+    },
+    {
+      "id": "mfa-fees",
+      "title": "Consular fee rates",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "url": "https://mfa.gov.by/en/visa/stavki/",
+      "excerpt": "60 Euro for all types of visa. 35 Euro for citizens of the listed EU states under the Belarus-EU visa facilitation agreement. Under 14 exempt (under 12 under the agreement). Doubled for urgent processing. At Minsk National Airport the fee is increased by 100% or 200%.",
+      "official": true
+    },
+    {
+      "id": "mfa-airport-visa",
+      "title": "Peculiarities of issuance of entry visas at Minsk National Airport",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "url": "https://mfa.gov.by/en/visa/NationalAirportMinsk/",
+      "excerpt": "Visa support documents must be submitted by the inviting party at least 2 business days before arrival. Passengers on flights from Russia cannot apply for visas there.",
+      "official": true
+    },
+    {
+      "id": "mfa-registration",
+      "title": "Registration of foreign citizens temporary staying in Belarus",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "url": "https://mfa.gov.by/en/visa/viezd_vyezd/",
+      "excerpt": "Registration within ten days. Ukraine, Lithuania, Estonia, Kazakhstan and the UAE: 30 days without registration. Russian citizens: 90 days without registration.",
+      "official": true
+    },
+    {
+      "id": "mfa-brest-grodno",
+      "title": "Visa-free travel to Brest-Grodno",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "url": "https://mfa.gov.by/en/visa/freemove/brest_hrodna/",
+      "excerpt": "Up to 15 days in the Brest and Grodno tourist zones with a document from an authorised Belarusian tour agency and health insurance.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Belarus",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Belarus",
+      "excerpt": "90 days for Armenia, Azerbaijan, Georgia, Kazakhstan, Kyrgyzstan, Moldova, Tajikistan and Uzbekistan. Ukraine: 90 days within 180. US citizens have needed a visa since 17 October 2021. Montenegro exemption cancelled effective 1 November 2026. Maldives visa waiver signed 24 September 2026.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Stay lengths for CIS nationalities (AM, AZ, GE, KZ, KG, MD, TJ, UZ) and Ukraine: the MFA lists them as visa-free without giving a stay period. The 90-day and 90-in-180-day figures come from Wikipedia and the general Belarusian rule, not from an official page I opened.",
+    "The European visa-free regime runs only until 31 December 2027 inclusive, according to the MFA page. It was earlier extended by decree to 31 December 2026.",
+    "Montenegro: the bilateral visa waiver ended effective 1 November 2026. The MFA list no longer includes Montenegro, so Montenegrin citizens need a standard visa. Montenegro is not on the e-visa list.",
+    "India: the Council of Ministers added India to the e-visa list in the new Visa Rules (resolution No. 464 of 14 September 2026), and the MFA now says 68 countries. I could not open the official annex naming India; the 67 other e-visa countries come from the official December 2024 annex. Indian travellers should check that India appears on e-pasluga.by.",
+    "Maldives: a visa waiver was signed on 24 September 2026, but it does not appear on the MFA list and is not treated as in force. Maldivians currently need a visa.",
+    "United States citizens are not visa-free (the visa requirement has applied since 17 October 2021) and are not in the airport regime. They can use the e-visa.",
+    "Entry from Russia: the Belarus-Russia border has no passport control. Visa-free regimes (other than for Russian citizens and the bilateral partners), the airport regime and e-visas cannot be used to enter from Russia. Third-country nationals arriving from Russia need a Belarusian visa or a Russian visa recognised under the 2025 mutual visa recognition agreement.",
+    "The airport visa-free country list PDF dates from October 2021. It still matches the MFA's count of 76 countries and Wikipedia, but the PDF itself has no current date.",
+    "Visa on arrival at Minsk National Airport exists only when the inviting party has lodged visa support documents with the MFA division at the airport beforehand. It costs 2 to 3 times the EUR 60 fee and is not available on flights from Russia. It is not listed as a group because it is not tied to nationality and cannot be obtained on the spot.",
+    "The Brest-Grodno visa-free zone allows up to 15 days in the Brest and Grodno areas with a voucher from an authorised Belarusian tour agency and insurance. The MFA page gives no nationality list or fee, so it is not listed as a group.",
+    "Fee conversions use roughly 1 EUR = 1.16 USD. E-visa USD amounts include the EUR 6 service fee.",
+    "The State Border Committee site (gpk.gov.by) could not be reached, so border-guard rules were not cross-checked there. The MFA notes that the bilateral list for destinations abroad is for reference only; the inbound column is what was used here."
+  ],
+  "confidence": "medium"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "CN",
+  "name": "China (mainland) visa-free entry and visitor visa rules",
+  "destinations": [
+    "CN"
+  ],
+  "pages": [
+    {
+      "id": "us-embassy-faq",
+      "url": "https://us.china-embassy.gov.cn/eng//lsfw/zj/notice/202412/t20241224_11516392.htm",
+      "title": "Frequently Asked Questions on Visa-free Entry into China (Updated February 2026)",
+      "publisher": "Embassy of the People's Republic of China in the United States",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "adelaide-notice-2025",
+      "url": "https://adelaide.china-consulate.gov.cn/eng/gg_1_1/202511/t20251104_11746678.htm",
+      "title": "Notice on the Extension of the Unilateral Visa-Free Policy",
+      "publisher": "Consulate-General of the PRC in Adelaide",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "fmprc-uk-canada-2026",
+      "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/fyrbt/202602/t20260215_11860467.html",
+      "title": "Foreign Ministry Spokesperson remarks, 15 February 2026",
+      "publisher": "Ministry of Foreign Affairs of the PRC",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "govcn-russia-2027",
+      "url": "https://english.www.gov.cn/news/202605/20/content_WS6a0d70aac6d00ca5f9a0b1fe.html",
+      "title": "China extends visa-free policy for Russian citizens",
+      "publisher": "The State Council of the PRC (english.www.gov.cn)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-mutual-list",
+      "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/list/202607/t20260713_11981384.html",
+      "title": "Mutual Visa Exemption List (updated July 2026)",
+      "publisher": "Ministry of Foreign Affairs of the PRC, Consular Service",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "visaforchina-l-visa",
+      "url": "https://www.visaforchina.cn/LON4_EN/qianzhengyewu/jichuzhishi/banliliucheng/552365001621508097.html",
+      "title": "(L) Tourism visa requirements, London",
+      "publisher": "Chinese Visa Application Service Center (visaforchina.cn)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "visaforchina-faq",
+      "url": "https://www.visaforchina.cn/LON4_EN/qianzhengyewu/jichuzhishi/changjianwenti",
+      "title": "FAQ, Chinese Visa Application Service Center London",
+      "publisher": "Chinese Visa Application Service Center (visaforchina.cn)",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "CN",
+      "url": "https://{iso2}.china-embassy.gov.cn/eng/",
+      "publisher": "Ministry of Foreign Affairs of the People's Republic of China",
+      "template": {
+        "names": {},
+        "gives": "site"
+      },
+      "note": "Every embassy answers at its country's ISO code; where there is no English edition (/eng/) the address redirects to the Chinese or local-language front page. Applications are mostly handed in at a Chinese Visa Application Service Center (visaforchina.cn, one site per city), which the embassy's notices link to."
+    }
+  ]
+}

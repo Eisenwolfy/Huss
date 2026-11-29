@@ -1,0 +1,41 @@
+{
+  "id": "MV",
+  "name": "Maldives tourist visa on arrival rules",
+  "destinations": [
+    "MV"
+  ],
+  "pages": [
+    {
+      "id": "mv-immigration-tourist-visa",
+      "url": "https://immigration.gov.mv/visa/tourist-visa/",
+      "title": "Tourist Visa",
+      "publisher": "Maldives Immigration",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mv-mission-uk-visa-info",
+      "url": "https://mdvmission.gov.mv/uk/articles/visa-and-passport-information-17",
+      "title": "Visa and Passport Information",
+      "publisher": "High Commission of the Republic of Maldives, London (mdvmission.gov.mv)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mv-presidency-visa-extension",
+      "url": "https://blogs.presidency.gov.mv/daily-blogs/tourist-visa-extension-streamlined-under-maldives-20-initiative",
+      "title": "Tourist visa extension streamlined under Maldives 2.0 initiative",
+      "publisher": "President's Office, Maldives",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mv-presidency-azerbaijan",
+      "url": "https://blogs.presidency.gov.mv/daily-blogs/visa-exemption-for-maldivians-travelling-to-azerbaijan",
+      "title": "Visa exemption for Maldivians travelling to Azerbaijan",
+      "publisher": "President's Office, Maldives",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

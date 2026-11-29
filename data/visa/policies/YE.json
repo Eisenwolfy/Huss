@@ -1,0 +1,124 @@
+{
+  "id": "YE",
+  "destinations": [
+    "YE"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Yemen entry and visa rules",
+  "summary": "Yemen's official sources confirm only one easier route. Holders of Hong Kong SAR passports have visa-free or visa-on-arrival access for 30 days, according to the Hong Kong Immigration Department. Every other nationality should plan on a visa arranged in advance. The application starts on the Immigration, Passports and Nationality Authority's (IPNA) e-visa portal and needs a Yemeni host or an accredited tourism agency. The visa itself is a sticker issued by a Yemeni embassy or consulate, or at a port of entry after IPNA approval. Tourist travel is effectively restricted: tourist visas go to groups of at least ten through accredited agencies, the Washington embassy says it is not issuing tourist visas, and the UK and US advise against all travel.",
+  "visa": {
+    "name": "Visit visa / group tourism visa (sticker visa issued after IPNA e-visa portal approval)",
+    "feeAmount": 75,
+    "feeCurrency": "USD",
+    "feeUsd": 75,
+    "feeKnown": true,
+    "processingDays": 7,
+    "processingNote": "IPNA says an e-Visa application is processed within 3-5 working days after it receives the complete application. The sticker is then issued by a Yemeni embassy or consulate, or by a port of entry for the 'special' and 'urgent tourist' visas. Embassies that are not processing tourist visas, such as Washington, will add delay or make the route unavailable. Fees were payable in cash in US dollars in Aden or at embassies, because online payment was not yet available.",
+    "maxStayDays": 30,
+    "stayRule": "IPNA does not publish the length of stay for visit or tourist visas; it is set on the visa. 30 days single entry is the commonly reported grant and is not officially confirmed.",
+    "applyUrl": "https://yemenevisa.org/Types-Of-Visas",
+    "applyAt": "Online on the IPNA e-visa portal (yemenevisa.org), followed by sticker issue at a Yemeni embassy or consulate. Tourists must apply as a group of 10 or more through a Yemeni agency accredited by the General Authority for Tourism. Individual visitors need a host in Yemen, either a Yemeni or a resident foreigner.",
+    "documents": [
+      "Passport data page scan, passport valid at least 6 months",
+      "Health certificate from an official authority showing freedom from infectious diseases",
+      "Round-trip tickets",
+      "Tourists: letter from the General Authority for Tourism and an application from an accredited Yemeni travel agency with the tour programme (group of at least 10)",
+      "Individual visit: request from a Yemeni or resident foreign host who undertakes to support the visitor and ensure departure",
+      "Signed pledge to leave at the end of the authorised stay",
+      "Proof of purpose (kinship, study, treatment) where relevant",
+      "Proof of sufficient funds",
+      "Payment of the visa fee (USD 75)"
+    ],
+    "passportValidity": "At least 6 months: the IPNA visa pages and the UK FCDO say 6 months beyond arrival, and the IPNA FAQ says 180 days. No official blank-page rule was found."
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free / visa on arrival (HKSAR passport)",
+      "nationalities": [
+        "HK"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "The Hong Kong Immigration Department lists Yemen as granting 'visa-free access or visa-on-arrival' for 30 days and says entry is decided by the receiving authorities. No Yemeni official source confirms this.",
+      "sourceIds": [
+        "hk-immd-visa-free"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ipna-evisa-types",
+      "title": "Types of Visa - Yemen eVisa Portal",
+      "publisher": "Republic of Yemen, Ministry of Interior, Immigration, Passports and Nationality Authority",
+      "url": "https://yemenevisa.org/Types-Of-Visas",
+      "excerpt": "Visit Visa USD 75; Vist Groups Tourism USD 75: 'Tourist visa for tourist groups of foreigners... issuance of the visa sticker is granted by the embassies and consulates... The tourist groups must be brought through a Yemeni tourism agency accredited by the General Authority for Tourism. The number of the tourist group must not be less than ten people... passport... valid for a period of not less than six months.' Urgent tourist visa USD 75: 'The visa sticker is granted by the border crossings after the approval of the Authority... based on a request submitted by an accredited tourism agency.' Business Visa USD 150; Multi-entry USD 300; Transit 72 hour USD 75.",
+      "official": true
+    },
+    {
+      "id": "ipna-evisa-eligibility",
+      "title": "Eligibility - Yemen eVisa Portal",
+      "publisher": "Republic of Yemen, Ministry of Interior, Immigration, Passports and Nationality Authority",
+      "url": "https://yemenevisa.org/Eligibility",
+      "excerpt": "All 247 listed nationalities are shown as eligible for the same visa types, including Vist Groups Tourism, Visit Visa, Business Visa, Urgent tourist visa, Transit visa 72 Hour and Family visit visa. No nationality is shown as exempt.",
+      "official": true
+    },
+    {
+      "id": "ipna-evisa-faq",
+      "title": "FAQ - Yemen eVisa Portal",
+      "publisher": "Republic of Yemen, Ministry of Interior, Immigration, Passports and Nationality Authority",
+      "url": "https://yemenevisa.org/FAQ",
+      "excerpt": "'An e-Visa is processed within 3-5 working days after the IPNA receives the completed application.' Entry requires a passport 'valid for at least 180 days', sufficient financial resources and a return ticket. Payment is 'Cash payments in US dollars... in the interim capital Aden... or through... consulates and embassies'.",
+      "official": true
+    },
+    {
+      "id": "hk-immd-visa-free",
+      "title": "Visa-free access for HKSAR passport holders",
+      "publisher": "Immigration Department, Hong Kong SAR Government",
+      "url": "https://www.immd.gov.hk/eng/service/travel_document/visa_free_access.html",
+      "excerpt": "Yemen (Republic of) - Duration of Stay: 30 days. The information on visa-free access or visa-on-arrival... is intended for general reference only.",
+      "official": true
+    },
+    {
+      "id": "yemen-embassy-us",
+      "title": "Visa - Embassy of the Republic of Yemen, Washington DC",
+      "publisher": "Embassy of the Republic of Yemen in the United States",
+      "url": "https://www.yemenembassy.org/visa/",
+      "excerpt": "'THE EMBASSY IN WASHINGTON DC IS NOT ISSUING ANY TOURIST'S VISA AT THIS TIME.' Fee USD 65 for US passport holders and residents. Requires an invitation letter from Yemen's Department of Immigration, an application form, 2 photos and a doctor's letter. The passport must be valid at least six months.",
+      "official": true
+    },
+    {
+      "id": "fcdo-yemen",
+      "title": "Yemen travel advice - Entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/yemen/entry-requirements",
+      "excerpt": "FCDO advises against all travel to Yemen. Your passport must be valid for at least six months from the date you arrive. You need a visa to enter Yemen. Updated 18 November 2026.",
+      "official": true
+    },
+    {
+      "id": "wikipedia-visa-policy-yemen",
+      "title": "Visa policy of Yemen",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Yemen",
+      "excerpt": "Cites Timatic data from May 2024: visa on arrival for 3 months for Bahrain, Jordan, Kuwait, Malaysia, Oman, Qatar, Saudi Arabia, Syria and UAE, 1 month for Algeria arriving from Algeria, and for Egypt arriving from Egypt. Hong Kong is visa-free for 30 days. The e-visa was introduced 24 June 2025 for tourist groups via accredited agencies. Holders of Israeli passports or visas may be refused.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Security: the UK FCDO advises against all travel to Yemen and tells anyone there to leave (page updated 18 Nov 2026, still current 28 Nov 2026). It reports Houthi strikes on Saudi territory and Red Sea shipping since July 2026. The US State Department advises Americans not to travel to any part of Yemen. The UK embassy in Sana'a has suspended services, and neither government can help citizens leave.",
+    "Divided control: the IPNA e-visa portal is run by the internationally recognised government, based in Aden. Houthi-controlled areas, including Sana'a, apply their own entry and permit practice. A visa from one authority may not be honoured by the other, and travel between zones and to Socotra may need extra permits.",
+    "Suspension of issuance: the Yemeni Embassy in Washington says it is 'not issuing any tourist's visa at this time' (page live in Nov 2026). Other missions may also decline individual tourist applications. Officially, tourist visas are only for groups of 10 or more through an accredited Yemeni agency. Flights and airspace can close at short notice.",
+    "Not confirmed from any official source: Timatic data cited by Wikipedia (May 2024) lists visa on arrival for Bahrain, Jordan, Kuwait, Malaysia, Oman, Qatar, Saudi Arabia, Syria and the UAE (3 months), Algeria (1 month, arriving from Algeria) and Egypt (arriving from Egypt). An undated page attributed to the Yemeni embassy in China exempts Egypt, Jordan, Syria and Gulf nationals. The IPNA portal lists all nationalities as needing a visa. Because of this conflict these routes are left out of the groups; Gulf and Arab nationals should confirm with their airline or a Yemeni mission.",
+    "No official source states how long a visit or tourist visa allows. The 30-day figure is an estimate.",
+    "IPNA's 'urgent tourist visa' (USD 75; 50% less for groups over ten) and 'special visa' (USD 75) are issued at ports of entry. Both need prior IPNA approval requested through an accredited agency or host, so they are not a true visa on arrival.",
+    "Wikipedia/Timatic report other restrictions: Israeli passport holders and travellers with Israeli visas or stamps may be refused; Comoros nationals need prior approval; Libyan, Sudanese and Tunisian nationals must start their journey in their home country. Airside transit within 24 hours with an onward ticket needs no visa. None of these was confirmed officially.",
+    "The Washington embassy charges USD 65 for US citizens and residents. The IPNA portal lists USD 75. Fees may differ by mission and by reciprocity.",
+    "The Hong Kong 30-day route rests on the Hong Kong government's list, which it says is for 'general reference only'. Yemeni sources do not confirm it."
+  ],
+  "confidence": "low"
+}

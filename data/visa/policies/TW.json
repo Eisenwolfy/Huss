@@ -1,0 +1,443 @@
+{
+  "id": "TW",
+  "destinations": [
+    "TW"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Taiwan (ROC) entry rules for foreign visitors",
+  "summary": "Nationals of about 60 countries can enter Taiwan visa-free: for 90 days (most of Europe, plus the US, Japan, South Korea, Australia, New Zealand, Canada and the UK), 30 days (Malaysia, Singapore and a few Caribbean states) or 14 days (Thailand, the Philippines, Brunei and Oman). Some nationalities can get a 30-day eVisa online. Nationals of India, Indonesia, Vietnam, Laos and Myanmar who hold a qualifying Western, Japanese or Korean visa or residence permit can get a free online Travel Authorization Certificate. Everyone else applies for a visitor visa at a Taiwan (ROC) overseas mission.",
+  "visa": {
+    "name": "ROC (Taiwan) Visitor Visa",
+    "feeAmount": 1600,
+    "feeCurrency": "TWD",
+    "feeUsd": 50,
+    "feeKnown": true,
+    "processingDays": 5,
+    "processingNote": "BOCA does not publish a single processing time. Overseas missions quote about 2 to 7 working days, for example 5 business days at a US office and 2 working days at the Singapore office. A multiple-entry visa costs NT$3,200 (about US$100). US passport holders pay a reciprocity fee of NT$5,120 (about US$160). Nationals of countries with reciprocal visa agreements receive the visa free of charge.",
+    "maxStayDays": 90,
+    "stayRule": "Each visa allows a stay of 14, 30, 60 or 90 days. Visa validity is generally 3 months to 1 year. A 60- or 90-day stay without a 'no extension' remark can be extended at National Immigration Agency service centres, up to 180 days in total.",
+    "applyUrl": "https://www.boca.gov.tw/cp-157-248-4f20b-2.html",
+    "applyAt": "A Taiwan (ROC) embassy, representative office or other overseas mission, using the online General Visa Application form (printed and signed). The form is not available to PRC, Hong Kong or Macao passport holders. BOCA offices inside Taiwan also handle visas.",
+    "documents": [
+      "Passport valid for at least six months",
+      "Online visa application form, completed, printed and signed",
+      "Two passport photos taken within the last six months",
+      "Return or onward air or ship ticket, or a confirmed itinerary",
+      "Documents showing the purpose of the visit (e.g. hotel booking, itinerary, invitation)",
+      "Proof of sufficient funds, such as bank statements, when the mission asks for it",
+      "Any other documents the mission requests"
+    ],
+    "passportValidity": "Passport valid for at least six months. Visa-exempt entry also needs at least six months' validity on arrival, except for US and Japanese nationals, whose passports need only be valid for the length of the stay."
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (90 days)",
+      "nationalities": [
+        "AL",
+        "AD",
+        "AU",
+        "AT",
+        "BE",
+        "BG",
+        "CL",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "SZ",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "GT",
+        "VA",
+        "HU",
+        "IS",
+        "IE",
+        "IL",
+        "IT",
+        "JP",
+        "XK",
+        "KR",
+        "LV",
+        "LI",
+        "LT",
+        "LU",
+        "MT",
+        "MH",
+        "MC",
+        "NL",
+        "NZ",
+        "MK",
+        "NO",
+        "PW",
+        "PY",
+        "PL",
+        "PT",
+        "RO",
+        "SM",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "CH",
+        "TV",
+        "US",
+        "HN"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days, counted from the day after arrival. Not extendable.",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Ordinary passport valid at least 6 months on arrival (US and Japan: valid for the stay). Return or onward ticket with a confirmed seat required. North Macedonia's exemption runs until 2030-03-31. Honduras: diplomatic and official passports are excluded. Eswatini and Tuvalu passport holders born in Afghanistan, Iran, Iraq, Libya, Nigeria, Pakistan, the PRC, Syria or Yemen are not eligible. Honduran passport holders born in the PRC are not eligible. US emergency passports are accepted.",
+      "sourceIds": [
+        "boca-visa-exempt"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (90 days, extendable to 180)",
+      "nationalities": [
+        "CA",
+        "GB"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days from the day after arrival, extendable up to 180 days in total.",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "UK: British Citizen passports only. Passport valid at least 6 months on arrival. Return or onward ticket required. Extension beyond 90 days is applied for with the National Immigration Agency.",
+      "sourceIds": [
+        "boca-visa-exempt"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (30 days)",
+      "nationalities": [
+        "BZ",
+        "MY",
+        "KN",
+        "LC",
+        "VC",
+        "SG",
+        "DO"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days, counted from the day after arrival. Not extendable.",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Passport valid at least 6 months on arrival. Return or onward ticket required. Dominican Republic: diplomatic and official passports are excluded. Belize, Saint Kitts and Nevis and Saint Lucia passport holders born in Afghanistan, Iran, Iraq, Libya, Nigeria, Pakistan, the PRC, Syria or Yemen are not eligible.",
+      "sourceIds": [
+        "boca-visa-exempt"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (14 days)",
+      "nationalities": [
+        "TH",
+        "PH",
+        "BN",
+        "OM"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days, counted from the day after arrival. Not extendable.",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Thailand, Philippines and Brunei: trial programme effective until 2027-07-31. Ordinary passports only (Brunei Certificate of Identity also accepted). Must show a hotel booking or host contact details and sufficient funds. Oman: for stays over 14 days, an eVisa is needed. Passport valid at least 6 months. Return or onward ticket required.",
+      "sourceIds": [
+        "boca-visa-exempt"
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "Tourist/business eVisa",
+      "nationalities": [
+        "BH",
+        "DM",
+        "EC",
+        "KW",
+        "OM",
+        "QA",
+        "RU",
+        "SA",
+        "AE"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry, stay up to 30 days. Valid 3 months from issue. Not extendable or convertible.",
+      "feeUsd": 52,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do",
+      "needsOtherVisa": false,
+      "conditions": "Fee NT$1,600 plus NT$46 card processing fee (NT$1,646, about US$52), payable by Visa, MasterCard or JCB. Passport valid at least 6 months from the application date. A printed eVisa must be shown on arrival. Russia: ordinary passports only, eligible 2026-07-07 to 2027-07-06. No expedited service.",
+      "sourceIds": [
+        "boca-evisa-eligibility",
+        "boca-evisa-fee",
+        "boca-evisa-portal"
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "Tourist/business eVisa (free of charge)",
+      "nationalities": [
+        "BA",
+        "HT",
+        "MU",
+        "ME",
+        "PA",
+        "PE",
+        "TR"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry, stay up to 30 days. Valid 3 months from issue. Not extendable or convertible.",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do",
+      "needsOtherVisa": false,
+      "conditions": "Issued free of charge to these nationalities. Passport valid at least 6 months from application. A printed eVisa must be shown on arrival. Türkiye: ordinary and special passports, adjusted under reciprocity.",
+      "sourceIds": [
+        "boca-evisa-eligibility",
+        "boca-evisa-fee",
+        "boca-evisa-portal"
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "eVisa for holders of a Schengen or US visa/residence permit",
+      "nationalities": [
+        "AM",
+        "KZ",
+        "UZ"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry, stay up to 30 days. Valid 3 months from issue.",
+      "feeUsd": 52,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do",
+      "needsOtherVisa": true,
+      "conditions": "From 2026-03-31 to 2027-03-31, applicants must hold a valid Schengen visa or residence certificate, or a valid US residence certificate or a US visa valid for more than 180 days. This does not apply to invitees of a Taiwan central government agency, who use an Ecode. Fee NT$1,646 (about US$52).",
+      "sourceIds": [
+        "boca-evisa-eligibility",
+        "boca-evisa-fee"
+      ],
+      "requires": [
+        {
+          "issuers": [
+            "schengen"
+          ],
+          "kinds": [
+            "visa"
+          ]
+        },
+        {
+          "issuers": [
+            "schengen"
+          ],
+          "kinds": [
+            "residence_permit"
+          ]
+        },
+        {
+          "issuers": [
+            "US"
+          ],
+          "kinds": [
+            "residence_permit"
+          ]
+        },
+        {
+          "issuers": [
+            "US"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "minValidDays": 180
+        }
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "eVisa for holders of a Schengen or US visa/residence permit (free)",
+      "nationalities": [
+        "CO"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry, stay up to 30 days. Valid 3 months from issue.",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do",
+      "needsOtherVisa": true,
+      "conditions": "Must hold a valid Schengen visa or residence certificate, or a valid US residence certificate or a US visa valid for more than 180 days. This does not apply to invitees of a Taiwan central government agency. Free of charge for Colombians.",
+      "sourceIds": [
+        "boca-evisa-eligibility",
+        "boca-evisa-fee"
+      ],
+      "requires": [
+        {
+          "issuers": [
+            "schengen"
+          ],
+          "kinds": [
+            "visa"
+          ]
+        },
+        {
+          "issuers": [
+            "schengen"
+          ],
+          "kinds": [
+            "residence_permit"
+          ]
+        },
+        {
+          "issuers": [
+            "US"
+          ],
+          "kinds": [
+            "residence_permit"
+          ]
+        },
+        {
+          "issuers": [
+            "US"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "minValidDays": 180
+        }
+      ]
+    },
+    {
+      "requirement": "eta",
+      "label": "Travel Authorization Certificate (TAC)",
+      "nationalities": [
+        "IN",
+        "ID",
+        "LA",
+        "MM",
+        "VN"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "TAC is valid 90 days with multiple entries. Each stay is up to 14 days from the day after arrival. Maximum 6 entries per calendar year.",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "https://niaspeedy.immigration.gov.tw/nia_southeast/",
+      "needsOtherVisa": true,
+      "conditions": "Ordinary passport valid at least 6 months on arrival, return or onward ticket, and never employed as a migrant worker in Taiwan. Must also hold one of the following: a valid (or expired less than 10 years ago) visa or residence or permanent residence card from the US, Canada, the UK, an EU/Schengen country, Australia, New Zealand, Japan or Korea; or an ROC visa or residence card issued within the last 10 years (FL, X and migrant-worker documents are excluded). Japan or Korea documents require proof of entry there and cannot be used by Vietnamese nationals. Indonesians with a Japan Visa Waiver Registration also qualify. The printed TAC must be presented on arrival.",
+      "sourceIds": [
+        "nia-tac-notes",
+        "nia-tac-portal"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "boca-visa-exempt",
+      "title": "Visa-Exempt Entry",
+      "publisher": "Bureau of Consular Affairs, Ministry of Foreign Affairs, Republic of China (Taiwan)",
+      "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+      "excerpt": "90 days: Albania, Andorra, Australia ... United Kingdom*, and United States of America*; Honduras (90 days, except diplomatic/official passports); 30 days: Belize*, Malaysia, Saint Kitts and Nevis*, Saint Lucia*, Saint Vincent and the Grenadines, and Singapore; Dominican Republic 30 days; Oman 14 days; Thailand, Brunei, Philippines 14 days (effective until July 31, 2027). Passport with remaining validity of at least six months. Page updated 2026-07-17.",
+      "official": true
+    },
+    {
+      "id": "boca-landing-visa",
+      "title": "Landing Visa",
+      "publisher": "Bureau of Consular Affairs, MOFA (Taiwan)",
+      "url": "https://www.boca.gov.tw/cp-149-271-2fdc9-2.html",
+      "excerpt": "Holders of emergency or temporary passports with remaining validity of more than six months, for nationals of countries eligible for visa-exempt entry (except the USA): 30-day stay, visa fee NT$1,600 plus NT$800 handling fee.",
+      "official": true
+    },
+    {
+      "id": "boca-evisa-eligibility",
+      "title": "eVisa eligibility",
+      "publisher": "Bureau of Consular Affairs, MOFA (Taiwan)",
+      "url": "https://www.boca.gov.tw/cp-181-8051-69fbd-2.html",
+      "excerpt": "Armenia*, Bahrain, Bosnia and Herzegovina, Colombia*, Dominica, Ecuador, Haiti, Kazakhstan*, Kuwait, Mauritius, Montenegro, Oman, Panama, Peru, Qatar, Russia*, Saudi Arabia, Türkiye*, United Arab Emirates, Uzbekistan*. Colombia, and from March 31, 2026 to March 31, 2027 Armenia, Kazakhstan and Uzbekistan, must hold a valid Schengen or US visa/residence document. Sri Lanka temporarily ineligible from August 12, 2026.",
+      "official": true
+    },
+    {
+      "id": "boca-evisa-fee",
+      "title": "What is the application fee for an eVisa?",
+      "publisher": "Bureau of Consular Affairs, MOFA (Taiwan)",
+      "url": "https://www.boca.gov.tw/cp-181-4492-0447f-2.html",
+      "excerpt": "The eVisa application fee is NT$1,600; with the NT$46 processing fee for online credit card payment, the total is NT$1,646. Citizens of Bosnia and Herzegovina, Colombia, Haiti, Mauritius, Montenegro, Panama, Peru and Türkiye receive eVisas free of charge.",
+      "official": true
+    },
+    {
+      "id": "boca-evisa-portal",
+      "title": "General Information on eVisa Application",
+      "publisher": "Bureau of Consular Affairs, MOFA (Taiwan)",
+      "url": "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do",
+      "excerpt": "eVisa valid three months from issue, single entry, maximum stay 30 days, not extendable or convertible; passport valid at least six months; paper copy must be presented on arrival.",
+      "official": true
+    },
+    {
+      "id": "nia-tac-notes",
+      "title": "Online Application for R.O.C. (Taiwan) Travel Authorization Certificate - Notes",
+      "publisher": "National Immigration Agency, Ministry of the Interior (Taiwan)",
+      "url": "https://niaspeedy.immigration.gov.tw/nia_southeast/doMessage?language=1",
+      "excerpt": "Eligible: India, Indonesia, Laos, Myanmar, Vietnam. Requires a valid or recently expired visa or residence certificate from the US, Canada, UK, EU/Schengen, New Zealand, Australia, Japan or Korea, or an ROC visa/resident certificate issued in the past 10 years. TAC valid 90 days, multiple entries, stay up to 14 days, six entries per year.",
+      "official": true
+    },
+    {
+      "id": "nia-tac-portal",
+      "title": "Online Application for R.O.C. Travel Authorization Certificate",
+      "publisher": "National Immigration Agency, Ministry of the Interior (Taiwan)",
+      "url": "https://niaspeedy.immigration.gov.tw/nia_southeast/",
+      "excerpt": "Applicable to citizens of India, Vietnam, Indonesia, Myanmar and Laos. Effective August 1, 2026, Cambodian passport holders will no longer be eligible. Vietnamese passport holders cannot apply based on Japanese or Korean documents since September 14, 2023.",
+      "official": true
+    },
+    {
+      "id": "boca-visitor-visa",
+      "title": "Visitor Visa",
+      "publisher": "Bureau of Consular Affairs, MOFA (Taiwan)",
+      "url": "https://www.boca.gov.tw/cp-157-248-4f20b-2.html",
+      "excerpt": "For stays of no more than six months; passport valid at least six months; application form and two photos; ticket; purpose documents. Fee NT$1,600 (US$50) single, NT$3,200 (US$100) multiple, NT$5,120 (US$160) for US passport holders; gratis under reciprocity. Stays of 14, 30, 60 or 90 days.",
+      "official": true
+    },
+    {
+      "id": "visatraveler-tac",
+      "title": "Taiwan Travel Authorization Certificate",
+      "publisher": "Visa Traveler",
+      "url": "https://www.visatraveler.com/visa/taiwan/tac/",
+      "excerpt": "The TAC is completely free of charge.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Residents of mainland China, Hong Kong and Macao do not use the foreign visa system. They enter on separate entry permits (Exit and Entry Permits) handled under the cross-strait and Hong Kong/Macao regulations, so CN, HK and MO appear in no group. Foreign passport holders born in the PRC face extra restrictions under several routes.",
+    "The Thailand, Philippines and Brunei 14-day visa exemption is a trial that runs until 2027-07-31. North Macedonia's 90-day exemption runs until 2030-03-31.",
+    "Cambodia was removed from the Travel Authorization Certificate scheme on 2026-08-01. A TAC issued on or before that date can still be used while valid. Cambodians now need a visitor visa, apart from designated group-tour eVisas.",
+    "Russia's visa-exempt trial ended on 2022-07-31. Russians with ordinary passports can use the eVisa between 2026-07-07 and 2027-07-06.",
+    "The Schengen/US visa condition for the Armenian, Kazakh and Uzbek eVisa applies from 2026-03-31 to 2027-03-31. Colombia's condition has no stated end date.",
+    "Sri Lanka has been temporarily ineligible for the eVisa since 2026-08-12.",
+    "The Travel Authorization Certificate stay is now 14 days per entry according to the National Immigration Agency. An older BOCA page (last updated 2023) still says 30 days and lists the Philippines and Thailand. The NIA page, which is the current one, was used.",
+    "No official page found states the TAC fee. A secondary source says it is free, and no fee is collected in the online flow.",
+    "No official source gives a processing time for the eVisa or the TAC, so processingDays is 0. Applicants should apply a few working days ahead. Visitor-visa processing time varies by mission (about 2 to 7 working days).",
+    "Landing visa (visa on arrival, 30 days, NT$1,600 plus NT$800 fee) is only for emergency or temporary passport holders of visa-exempt countries other than the US. It is not a route for ordinary passports, so it is not listed as a group.",
+    "Further eVisa routes exist only in special cases: high-end group tourists from Cambodia, India, Indonesia, Laos, Myanmar and Vietnam travelling with designated agencies; business visitors from Bangladesh, Bhutan, India, Iran, Nepal, Pakistan and Sri Lanka recommended by TAITRA; and invitees of Taiwan government agencies (Ecode). These are not listed as groups.",
+    "The eVisa fee in US dollars (about US$52) is converted from NT$1,646 and is approximate."
+  ],
+  "confidence": "high"
+}

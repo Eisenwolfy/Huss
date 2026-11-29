@@ -1,0 +1,73 @@
+{
+  "id": "VN",
+  "name": "Vietnam entry rules for short-stay visitors (visa exemption and e-visa)",
+  "destinations": [
+    "VN"
+  ],
+  "pages": [
+    {
+      "id": "mofa-exemption-list",
+      "url": "https://mofa.gov.vn/tin-chi-tiet/chi-tiet/viet-nam-39-s-visa-exemption-list-57163-596.html",
+      "title": "Viet Nam's visa exemption list",
+      "publisher": "Ministry of Foreign Affairs of Viet Nam",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "baochinhphu-24-countries",
+      "url": "https://en.baochinhphu.vn/viet-nam-waives-visas-for-citizens-of-24-countries-from-mid-august-111250815144715035.htm",
+      "title": "Viet Nam waives visas for citizens of 24 countries from mid-August",
+      "publisher": "Vietnam Government News (baochinhphu.vn)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mofa-algiers-res229",
+      "url": "https://vnembassy-algiers.mofa.gov.vn/tin-chi-tiet/chi-tiet/viet-nam-exempts-visas-under-the-tourism-development-stimulus-program-61155-1377.html",
+      "title": "Viet Nam exempts visas under the Tourism Development Stimulus Program",
+      "publisher": "Embassy of Viet Nam in Algeria (mofa.gov.vn)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "vn-embassy-india-exemption",
+      "url": "https://vietnamembassydelhi.in/visa-exemption/",
+      "title": "Visa exemption",
+      "publisher": "Embassy of Viet Nam in India",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-portal",
+      "url": "https://evisa.gov.vn",
+      "title": "Vietnam National Electronic Visa system",
+      "publisher": "Immigration Department, Ministry of Public Security of Viet Nam",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "vn-embassy-india-evisa",
+      "url": "https://vietnamembassydelhi.in/e-visa-application/",
+      "title": "E-Visa application",
+      "publisher": "Embassy of Viet Nam in India",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "baochinhphu-evisa-ports",
+      "url": "https://en.baochinhphu.vn/viet-nam-expands-list-of-ports-for-e-visa-111251203153134777.htm",
+      "title": "Viet Nam expands list of ports for e-visa",
+      "publisher": "Vietnam Government News (baochinhphu.vn)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "vn-embassy-india-procedures",
+      "url": "https://vietnamembassydelhi.in/vietnam-visa-procedures/",
+      "title": "Vietnam visa procedures",
+      "publisher": "Embassy of Viet Nam in India",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  passwordHash String?
+  name         String
+  image        String?
+  nationality  String?
+  traveller    Json?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  sessions     Session[]
+  journeys     Journey[]
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  tokenHash String   @unique
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model Journey {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  nationality  String
+  destinations String[]
+  traveller    Json?
+  messages     Json     @default("[]")
+  progress     Json     @default("{}")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([userId, updatedAt])
+}
+
+model VisaPolicy {
+  id           String     @id
+  name         String
+  summary      String
+  destinations String[]
+  checkedAt    DateTime
+  confidence   String
+  visa         Json
+  sources      Json
+  caveats      String[]
+  applyFrom    Json?
+  countries    Json?
+  missions     Json?
+  importedAt   DateTime   @default(now())
+  rules        VisaRule[]
+}
+
+model VisaRule {
+  id             Int        @id @default(autoincrement())
+  policyId       String
+  policy         VisaPolicy @relation(fields: [policyId], references: [id], onDelete: Cascade)
+  destination    String
+  nationality    String
+  requirement    String
+  label          String
+  maxStayDays    Int
+  stayRule       String
+  feeUsd         Float
+  feeKnown       Boolean    @default(true)
+  processingDays Int
+  applyUrl       String
+  conditions     String
+  shortcut       String     @default("")
+  alternatives   Json       @default("[]")
+  sourceIds      String[]
+
+  @@unique([destination, nationality])
+  @@index([nationality])
+}
+
+model SourcePage {
+  id              Int              @id @default(autoincrement())
+  policyId        String
+  url             String
+  title           String           @default("")
+  publisher       String           @default("")
+  official        Boolean          @default(true)
+  destinations    String[]         @default([])
+  residents       String[]         @default([])
+  status          String
+  fetchedVia      String           @default("")
+  httpStatus      Int?
+  error           String           @default("")
+  text            String           @default("")
+  contentHash     String           @default("")
+  fetchedAt       DateTime         @default(now())
+  changedAt       DateTime         @default(now())
+  extractedHash   String           @default("")
+  indexedHash     String           @default("")
+  facts           Json?
+  picturesWaiting Int?
+  chunks          KnowledgeChunk[]
+
+  @@unique([policyId, url])
+}
+
+model KnowledgeChunk {
+  id             Int        @id @default(autoincrement())
+  pageId         Int
+  page           SourcePage @relation(fields: [pageId], references: [id], onDelete: Cascade)
+  policyId       String
+  destinations   String[]
+  residents      String[]   @default([])
+  topic          String
+  heading        String     @default("")
+  text           String
+  embedding      Float[]
+  embeddingModel String     @default("")
+
+  @@index([policyId])
+}
+
+model ImageReading {
+  hash   String
+  model  String
+  text   String?
+  readAt DateTime @default(now())
+
+  @@id([hash, model])
+}

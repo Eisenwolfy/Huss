@@ -1,0 +1,65 @@
+{
+  "id": "CA",
+  "name": "Canada visitor entry rules (visitor visa / eTA)",
+  "destinations": [
+    "CA"
+  ],
+  "pages": [
+    {
+      "id": "ircc-entry-reqs",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+      "title": "Entry requirements by country or territory",
+      "publisher": "Immigration, Refugees and Citizenship Canada (Government of Canada)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ircc-eta-apply",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html",
+      "title": "Electronic Travel Authorization (eTA): How to apply",
+      "publisher": "Immigration, Refugees and Citizenship Canada",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ircc-eta-manual",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/eta.html",
+      "title": "Electronic travel authorization (program delivery instructions)",
+      "publisher": "Immigration, Refugees and Citizenship Canada",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ircc-etax-2026",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/updates/2026-addition-countries-eta.html",
+      "title": "Program delivery update: Addition of countries to Electronic Travel Authorization Expansion (eTA-X) program",
+      "publisher": "Immigration, Refugees and Citizenship Canada",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ircc-apply-visa",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html",
+      "title": "Apply for a visitor visa",
+      "publisher": "Immigration, Refugees and Citizenship Canada",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ircc-about-visitor-visa",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/about-visitor-visa.html",
+      "title": "Who needs a visitor visa",
+      "publisher": "Immigration, Refugees and Citizenship Canada",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gazette-sor-2026-101",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-06-17/html/sor-dors101-eng.html",
+      "title": "SOR/2026-101: Regulations Amending the Immigration and Refugee Protection Regulations",
+      "publisher": "Canada Gazette Part II",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

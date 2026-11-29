@@ -1,0 +1,522 @@
+{
+  "id": "am-application-for-entry-visa-to-the-republic-of-armenia",
+  "policyId": "AM",
+  "title": "Application for entry visa to the Republic of Armenia",
+  "issuer": "Republic of Armenia",
+  "sourceUrl": "https://www.mfa.am/filemanager/consular/visa/VISA-APPLICATION-2024.pdf",
+  "foundOn": {
+    "title": "Visa (visa requirements for foreigners)",
+    "url": "https://www.mfa.am/en/visa/"
+  },
+  "fileSha256": "a49e36e0a9ca614bdec1f0a3fa6149191dfcd4038a61ff3d0a59fdf72deb390a",
+  "pages": 2,
+  "fillable": true,
+  "converted": false,
+  "draftedBy": "anthropic/claude-haiku-5-5",
+  "draftedAt": "2026-11-28",
+  "reviewedAt": "2026-11-28",
+  "fields": [
+    {
+      "id": "p1-1",
+      "label": "Surname (Family Name)",
+      "page": 1,
+      "box": {
+        "x": 0.1084,
+        "y": 0.2726,
+        "width": 0.4292000000000001,
+        "height": 0.02729999999999999
+      },
+      "instruction": "Write your family name exactly as it is in your passport.",
+      "example": "Petrosyan",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-2",
+      "label": "First Name (Given Name)",
+      "page": 1,
+      "box": {
+        "x": 0.1095,
+        "y": 0.3327,
+        "width": 0.42840000000000006,
+        "height": 0.02779999999999999
+      },
+      "instruction": "Write your first name exactly as it is in your passport.",
+      "example": "Anna",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-3",
+      "label": "Other Names",
+      "page": 1,
+      "box": {
+        "x": 0.1101,
+        "y": 0.3955,
+        "width": 0.4265,
+        "height": 0.02779999999999999
+      },
+      "instruction": "Write any other names you have, if you have them. Leave it empty if you have none.",
+      "example": "Maria",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-4",
+      "label": "Date of Birth",
+      "page": 1,
+      "box": {
+        "x": 0.1095,
+        "y": 0.4572,
+        "width": 0.24510000000000004,
+        "height": 0.02779999999999999
+      },
+      "instruction": "Write your date of birth as day/month/year, using two digits for day and month.",
+      "example": "14/03/1990",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-5",
+      "label": "Place of Birth",
+      "page": 1,
+      "box": {
+        "x": 0.11,
+        "y": 0.5156,
+        "width": 0.4252,
+        "height": 0.027800000000000047
+      },
+      "instruction": "Write the city or town and the country where you were born.",
+      "example": "Gyumri, Armenia",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-6",
+      "label": "Sex (Male or Female tick box)",
+      "page": 1,
+      "box": {
+        "x": 0.1293,
+        "y": 0.5815,
+        "width": 0.2084,
+        "height": 0.018199999999999994
+      },
+      "instruction": "Tick one box: Male or Female.",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-7",
+      "label": "Occupation",
+      "page": 1,
+      "box": {
+        "x": 0.1093,
+        "y": 0.6351,
+        "width": 0.4267,
+        "height": 0.027800000000000047
+      },
+      "instruction": "Write your job or main activity.",
+      "example": "Teacher",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-8",
+      "label": "Passport Number",
+      "page": 1,
+      "box": {
+        "x": 0.5421,
+        "y": 0.2737,
+        "width": 0.3687,
+        "height": 0.026100000000000012
+      },
+      "instruction": "Write the number of your passport exactly as it is printed on it.",
+      "example": "AB1234567",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-9",
+      "label": "Date of Issue",
+      "page": 1,
+      "box": {
+        "x": 0.543,
+        "y": 0.3324,
+        "width": 0.24509999999999998,
+        "height": 0.02779999999999999
+      },
+      "instruction": "Write the date your passport was issued as day/month/year.",
+      "example": "05/06/2020",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-10",
+      "label": "Valid Until",
+      "page": 1,
+      "box": {
+        "x": 0.544,
+        "y": 0.3956,
+        "width": 0.24509999999999998,
+        "height": 0.02779999999999999
+      },
+      "instruction": "Write the date your passport expires as day/month/year.",
+      "example": "04/06/2030",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-11",
+      "label": "Type of Passport: Ordinary or Service",
+      "page": 1,
+      "box": {
+        "x": 0.5624,
+        "y": 0.4646,
+        "width": 0.023499999999999965,
+        "height": 0.04800000000000004
+      },
+      "instruction": "Tick one box: Ordinary, or Service (Official, Special).",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-12",
+      "label": "Type of Passport: Diplomatic or Travel Document",
+      "page": 1,
+      "box": {
+        "x": 0.5624,
+        "y": 0.5242,
+        "width": 0.023499999999999965,
+        "height": 0.046699999999999964
+      },
+      "instruction": "Tick one box: Diplomatic, or Travel Document.",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-13",
+      "label": "Type of Passport: Other",
+      "page": 1,
+      "box": {
+        "x": 0.5624,
+        "y": 0.5826,
+        "width": 0.023499999999999965,
+        "height": 0.018199999999999994
+      },
+      "instruction": "Tick this box only if your passport is of another type, and then write the type in the next box.",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-14",
+      "label": "Type of Passport: Other (Specify)",
+      "page": 1,
+      "box": {
+        "x": 0.7122,
+        "y": 0.5849,
+        "width": 0.1997,
+        "height": 0.016599999999999948
+      },
+      "instruction": "If you ticked Other, write the type of your passport here. Leave it empty otherwise.",
+      "example": "Refugee travel document",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-15",
+      "label": "Nationality (Citizenship)",
+      "page": 1,
+      "box": {
+        "x": 0.5425,
+        "y": 0.6357,
+        "width": 0.3681,
+        "height": 0.027800000000000047
+      },
+      "instruction": "Write the country of which you are a citizen.",
+      "example": "Republic of India",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-16",
+      "label": "Address of Permanent Residence",
+      "page": 1,
+      "box": {
+        "x": 0.1106,
+        "y": 0.699,
+        "width": 0.42689999999999995,
+        "height": 0.028200000000000003
+      },
+      "instruction": "Write the full address where you permanently live, including city and country.",
+      "example": "12 Green Street, Apt 5, Delhi, India",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-17",
+      "label": "Telephone / Mobile",
+      "page": 1,
+      "box": {
+        "x": 0.5421,
+        "y": 0.6959,
+        "width": 0.3671,
+        "height": 0.014499999999999957
+      },
+      "instruction": "Write your phone number, with the country code if you can.",
+      "example": "+91 98765 43210",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-18",
+      "label": "E-Mail Address",
+      "page": 1,
+      "box": {
+        "x": 0.5421,
+        "y": 0.7105,
+        "width": 0.36650000000000005,
+        "height": 0.01770000000000005
+      },
+      "instruction": "Write your e-mail address clearly.",
+      "example": "anna.example@mail.com",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-19",
+      "label": "Address during your stay in Armenia",
+      "page": 1,
+      "box": {
+        "x": 0.1089,
+        "y": 0.7597,
+        "width": 0.8025,
+        "height": 0.04749999999999999
+      },
+      "instruction": "Write the full address where you will stay in Armenia.",
+      "example": "Hotel Ararat, 5 Abovyan Street, Yerevan",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-20",
+      "label": "Inviting person or organization",
+      "page": 1,
+      "box": {
+        "x": 0.1093,
+        "y": 0.8672,
+        "width": 0.8031,
+        "height": 0.06569999999999998
+      },
+      "instruction": "Write the name, telephone number and address of the person or organization that invites you to Armenia. Leave it empty if this does not apply to you.",
+      "example": "Armen Sargsyan, +374 77 123456, 10 Mashtots Avenue, Yerevan",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p2-21",
+      "label": "Purpose of visit",
+      "page": 2,
+      "box": {
+        "x": 0.1277,
+        "y": 0.0931,
+        "width": 0.7801999999999999,
+        "height": 0.11359999999999999
+      },
+      "instruction": "Tick one box to show why you are visiting Armenia. If none of the listed reasons fits, tick Other and write the reason on the line below.",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p2-22",
+      "label": "Other purpose (specify)",
+      "page": 2,
+      "box": {
+        "x": 0.2754,
+        "y": 0.1794,
+        "width": 0.6325,
+        "height": 0.02729999999999999
+      },
+      "instruction": "Write your reason for visiting only if you ticked Other. Write it on the dotted line.",
+      "example": "Attending a family wedding",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p2-23",
+      "label": "Number of entries",
+      "page": 2,
+      "box": {
+        "x": 0.3482,
+        "y": 0.2389,
+        "width": 0.1537,
+        "height": 0.018199999999999994
+      },
+      "instruction": "Tick Single if you will enter Armenia one time. Tick Multiple if you will enter more than once.",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p2-24",
+      "label": "Intended date of first entry to Armenia",
+      "page": 2,
+      "box": {
+        "x": 0.1109,
+        "y": 0.3216,
+        "width": 0.24509999999999998,
+        "height": 0.02779999999999999
+      },
+      "instruction": "Write the day you plan to first enter Armenia, in the format day/month/year.",
+      "example": "15/06/2025",
+      "tips": [
+        "Use the format dd/mm/yyyy."
+      ],
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p2-25",
+      "label": "Intended date of departure from Armenia after first entry",
+      "page": 2,
+      "box": {
+        "x": 0.4932,
+        "y": 0.3216,
+        "width": 0.24510000000000004,
+        "height": 0.02779999999999999
+      },
+      "instruction": "Write the day you plan to leave Armenia after your first entry, in the format day/month/year.",
+      "example": "30/06/2025",
+      "tips": [
+        "Use the format dd/mm/yyyy."
+      ],
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p2-26",
+      "label": "Countries visited in last 5 years",
+      "page": 2,
+      "box": {
+        "x": 0.1096,
+        "y": 0.4002,
+        "width": 0.8018,
+        "height": 0.028200000000000003
+      },
+      "instruction": "List the countries you have visited in the last five years.",
+      "example": "Georgia, Turkey, Germany",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p2-27",
+      "label": "Other citizenship or residence permit",
+      "page": 2,
+      "box": {
+        "x": 0.1092,
+        "y": 0.4696,
+        "width": 0.8013,
+        "height": 0.028200000000000003
+      },
+      "instruction": "Write any other citizenship you hold, or any residence permit you have, in other countries. If you have none, write none.",
+      "example": "None",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p2-28",
+      "label": "Date of application",
+      "page": 2,
+      "box": {
+        "x": 0.5408,
+        "y": 0.5634,
+        "width": 0.24509999999999998,
+        "height": 0.027800000000000047
+      },
+      "instruction": "Write today's date in the format day/month/year.",
+      "example": "01/06/2025",
+      "tips": [
+        "Use the format dd/mm/yyyy."
+      ],
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p2-29",
+      "label": "Certification tick box",
+      "page": 2,
+      "box": {
+        "x": 0.115,
+        "y": 0.5676,
+        "width": 0.029399999999999996,
+        "height": 0.022700000000000053
+      },
+      "instruction": "Tick this box to confirm that the information you gave on this form is correct.",
+      "sourceIds": [
+        "form"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "form",
+      "title": "Application for entry visa to the Republic of Armenia",
+      "publisher": "Republic of Armenia",
+      "url": "https://www.mfa.am/filemanager/consular/visa/VISA-APPLICATION-2024.pdf",
+      "checkedAt": "2026-11-28"
+    }
+  ],
+  "destinations": [
+    "AM"
+  ],
+  "generic": false,
+  "kind": "short_stay_application",
+  "languages": [
+    "en",
+    "hy"
+  ],
+  "publishedBy": "Ministry of Foreign Affairs and International Trade of the Republic of Armenia",
+  "scopeFrom": "policy",
+  "notes": [],
+  "copies": [
+    {
+      "url": "https://www.mfa.am/filemanager/consular/visa/2022/01-ARM-VISA-APPLICATION-2022.pdf",
+      "foundOn": {
+        "title": "Visa (visa requirements for foreigners)",
+        "url": "https://www.mfa.am/en/visa/"
+      },
+      "same": "form",
+      "languages": [
+        "en",
+        "hy"
+      ],
+      "draftId": "am-application-for-entry-visa-to-the-republic-of-armenia-2"
+    }
+  ]
+}

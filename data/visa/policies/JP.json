@@ -1,0 +1,460 @@
+{
+  "id": "JP",
+  "destinations": [
+    "JP"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "Japan temporary visitor (short-term stay) rules",
+  "summary": "Holders of ordinary passports from 74 countries and regions can visit Japan without a visa. Most get 90 days. Brunei and Qatar get 30 days, and Thailand and Indonesia get 15 days. Qatari and Indonesian nationals must register their ePassport before travelling, and several other countries are exempt only with an ePassport or a machine-readable passport. Everyone else needs a single-entry short-term stay visa from a Japanese embassy or consulate, or through the JAPAN eVISA system if they live in a country where it is offered. The fee for applications made from 1 July 2026 is about JPY 15,000.",
+  "visa": {
+    "name": "Short-term stay visa (temporary visitor, single entry, tourism)",
+    "feeAmount": 15000,
+    "feeCurrency": "JPY",
+    "feeUsd": 94,
+    "processingDays": 7,
+    "processingNote": "MOFA: 'The time required from visa application to visa issuance is 5 working days from the day following the date of receipt of the application', but it can take more than a month if the case is referred to MOFA in Tokyo, so apply well in advance. From 1 July 2026 the fee is about JPY 15,000 for a single entry and JPY 30,000 for multiple entries, paid in local currency. Some nationalities pay less or nothing, and nothing is charged if the visa is refused.",
+    "maxStayDays": 90,
+    "stayRule": "Up to 90 days per entry ('15 days', '30 days' or '90 days' is granted); no paid work",
+    "applyUrl": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+    "applyAt": "The consular section of the Japanese embassy or consulate with jurisdiction over the applicant's place of residence, or the accredited travel agency or Japan Visa Application Centre that mission designates. Online through the JAPAN eVISA system (evisa.mofa.go.jp) where it is available. Visas cannot be obtained on arrival or inside Japan.",
+    "documents": [
+      "Valid passport",
+      "One completed visa application form",
+      "One photo",
+      "Flight or ship itinerary showing arrival and departure dates and flight or ship numbers",
+      "Proof of funds for the trip, such as a bank statement or balance certificate, or an income certificate or tax return issued by a public agency",
+      "Itinerary in Japan, with accommodation and planned activities",
+      "If someone in Japan pays: an invitation letter, a letter of guarantee, the guarantor's proof of funds and a certificate of residence (juminhyo)",
+      "Some nationalities have extra requirements: China, Russia, the CIS countries, Ukraine, Georgia, the Philippines and Viet Nam have their own procedures"
+    ],
+    "passportValidity": "Japanese law sets no minimum validity. The passport must be valid for the whole stay in Japan, and Japanese missions do not require six months. Some airlines insist on six months, so six is recommended. One blank page is needed for the visa sticker; this is standard practice rather than a rule taken from an official page.",
+    "feeKnown": true
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (90 days)",
+      "nationalities": [
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "GR",
+        "HU",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "AD",
+        "IS",
+        "MC",
+        "MK",
+        "NO",
+        "SM",
+        "KR",
+        "SG",
+        "HK",
+        "MO",
+        "TW",
+        "CA",
+        "US",
+        "AR",
+        "BS",
+        "CL",
+        "CR",
+        "DO",
+        "SV",
+        "GT",
+        "HN",
+        "SR",
+        "UY",
+        "AU",
+        "NZ",
+        "IL",
+        "MU",
+        "TN"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days per entry; tourism, business meetings or family visits only, no paid work",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Hong Kong: Hong Kong SAR passports only. Macao: Macao SAR passports only. Taiwan: only passports that show a personal ID number. Uruguay: only the older Uruguayan passport model. The new model issued after 16 April 2025, which has no place of birth on the data page, is not recognised by Japan, and its holders need a visa.",
+      "sourceIds": [
+        "mofa-novisa"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (90 days, extendable to 6 months)",
+      "nationalities": [
+        "AT",
+        "DE",
+        "IE",
+        "LI",
+        "MX",
+        "CH",
+        "GB"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days granted on landing. Under bilateral arrangements, a stay of up to 6 months is possible by applying to the Immigration Services Agency (Regional Immigration Bureau) for an extension before the 90 days end.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Extension beyond 90 days must be applied for in Japan before the permitted stay expires. British nationals are covered (BN(O) passport holders with Hong Kong right of residence fall under Hong Kong).",
+      "sourceIds": [
+        "mofa-novisa"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (90 days, ePassport only)",
+      "nationalities": [
+        "BR",
+        "ME",
+        "PA",
+        "PY",
+        "PE",
+        "RS",
+        "AE",
+        "MY"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days per entry; no paid work",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Only for holders of an ICAO-compliant ePassport (chip symbol on the cover). Brazilian, Montenegrin, Panamanian, Paraguayan, Peruvian, Serbian and Emirati holders of non-ePassports must get a visa in advance or will be refused entry. Malaysian holders of non-ePassports are advised to get a visa and may be refused entry.",
+      "sourceIds": [
+        "mofa-novisa"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (90 days, machine-readable passport only)",
+      "nationalities": [
+        "BB",
+        "TR",
+        "LS"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days per entry; no paid work",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Only for holders of an ICAO-compliant machine-readable passport. Others are advised to get a visa in advance and may be refused entry.",
+      "sourceIds": [
+        "mofa-novisa"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (30 days)",
+      "nationalities": [
+        "BN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per entry",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "",
+      "sourceIds": [
+        "mofa-novisa"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (15 days, ePassport only)",
+      "nationalities": [
+        "TH"
+      ],
+      "maxStayDays": 15,
+      "stayRule": "Up to 15 days per entry",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Only for holders of an ICAO-compliant ePassport. Others must get a visa in advance or will be refused entry. Longer stays need a visa.",
+      "sourceIds": [
+        "mofa-novisa"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "eta",
+      "label": "Visa exemption with ePassport pre-registration (30 days)",
+      "nationalities": [
+        "QA"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per entry; registration valid 3 years or until the passport expires, whichever comes first",
+      "feeUsd": 0,
+      "processingDays": 2,
+      "applyUrl": "https://www.evisa.mofa.go.jp/personal/logintoko",
+      "conditions": "The ICAO-compliant ePassport must be registered at a Japanese embassy, consulate-general or consular office before departure, or landing is denied. A new passport or a change of name needs a new registration. Online registration through JAVES is described only by a secondary source for Qatar; the official route is registration at a Japanese mission. Stays over 30 days need a visa.",
+      "sourceIds": [
+        "mofa-novisa",
+        "mofa-qatar-press",
+        "emb-fi-qatar"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "eta",
+      "label": "Visa exemption with ePassport pre-registration (15 days, JAVES)",
+      "nationalities": [
+        "ID"
+      ],
+      "maxStayDays": 15,
+      "stayRule": "Up to 15 days per entry; registration valid 3 years or until the passport expires, whichever comes first",
+      "feeUsd": 0,
+      "processingDays": 2,
+      "applyUrl": "https://www.evisa.mofa.go.jp/personal/logintoko",
+      "conditions": "ICAO-compliant Indonesian ePassport only. Register before departure, either online through the Japan Visa Exemption System (JAVES) or on paper at a Japanese mission in Indonesia (in Jakarta, at the JVAC). The JAVES registration notice must be shown live on a phone or tablet; printouts and screenshots are not accepted. Holders of non-ePassports, and anyone staying more than 15 days, need a visa.",
+      "sourceIds": [
+        "mofa-novisa",
+        "emb-id-javes"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "JAPAN eVISA (tourism, single entry, direct online application)",
+      "nationalities": [
+        "KH",
+        "SA",
+        "ZA"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Single entry, up to 90 days, tourism only",
+      "feeUsd": 94,
+      "processingDays": 7,
+      "applyUrl": "https://www.evisa.mofa.go.jp/",
+      "conditions": "Eligibility depends on where the applicant lives: only for those living in Cambodia, Saudi Arabia or South Africa (any visa-required nationality living in Australia, Brazil, Canada, Taiwan, the UK or the USA is also eligible). Arrival must be by air, or by the scheduled ferry from Busan or Shanghai. The issuance notice must be shown online on a mobile device; PDFs, screenshots and printouts are not accepted. The applicant may be called for an interview. Ordinary passports only. The fee is the standard consular fee in local currency, about JPY 15,000 since 1 July 2026.",
+      "sourceIds": [
+        "mofa-evisa",
+        "mofa-visa-index",
+        "mofa-fees"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "residentsOf": [
+        "KH",
+        "SA",
+        "ZA"
+      ],
+      "entryBy": [
+        "air",
+        "sea"
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "JAPAN eVISA through an accredited agency (tourism, single entry)",
+      "nationalities": [
+        "IN",
+        "MN"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Single entry, up to 90 days, tourism only",
+      "feeUsd": 94,
+      "processingDays": 7,
+      "applyUrl": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+      "conditions": "Only for people living in India or Mongolia, applying through an agency accredited by the Japanese mission (agency handling fee extra). Any visa-required national living in Hong Kong, Indonesia, Macau, South Korea (except the Jeju consulate's area), Singapore or the UAE can use the same route. Arrival must be by air or the scheduled Busan or Shanghai ferry, and the notice must be shown online on a mobile device.",
+      "sourceIds": [
+        "mofa-evisa",
+        "mofa-fees"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "residentsOf": [
+        "IN",
+        "MN",
+        "HK",
+        "ID",
+        "MO",
+        "KR",
+        "SG",
+        "AE"
+      ],
+      "entryBy": [
+        "air",
+        "sea"
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "JAPAN eVISA through an accredited agency (Chinese nationals)",
+      "nationalities": [
+        "CN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry; the eVISA is issued for a stay of 15 days or 30 days",
+      "feeUsd": 94,
+      "processingDays": 7,
+      "applyUrl": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+      "conditions": "Only for nationals of China living in mainland China, applying through an accredited travel agency. Tourism only. Arrival must be by air or the scheduled Shanghai ferry, and the notice must be shown online on a mobile device. The fee is the consular fee in CNY plus the agency fee. A conventional visa sticker is still needed for other purposes or longer stays.",
+      "sourceIds": [
+        "mofa-evisa"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "residentsOf": [
+        "CN"
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "JAPAN eVISA for designated package tours (15 days)",
+      "nationalities": [
+        "PH",
+        "VN"
+      ],
+      "maxStayDays": 15,
+      "stayRule": "Single entry, up to 15 days, tourism on a package tour",
+      "feeUsd": 94,
+      "processingDays": 7,
+      "applyUrl": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+      "conditions": "Only for nationals of the Philippines or Viet Nam who live in their own country and join a package tour organised by a designated travel agency. Independent travellers need a conventional visa.",
+      "sourceIds": [
+        "mofa-evisa"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "residentsOf": [
+        "PH",
+        "VN"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mofa-novisa",
+      "title": "Exemption of Visa (Short-Term Stay)",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+      "excerpt": "Japan has reciprocal visa exemption arrangements with 74 countries and regions... The period of stay granted upon landing permission will be '15 days' for Indonesia and Thailand, '30 days' for Brunei and Qatar, and '90 days' for other countries and regions. (Page dated September 1, 2025; read from the Wayback Machine copy of 1 November 2026, web.archive.org/web/20261101071751/...)",
+      "official": true
+    },
+    {
+      "id": "mofa-evisa",
+      "title": "The JAPAN eVISA system (electronic visa)",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+      "excerpt": "As of May 15 2026, the JAPAN eVISA system is available for nationals/people residing in... Australia, Brazil, Cambodia, Canada, Saudi Arabia, South Africa, Taiwan, United Kingdom, U.S.A. ... Single-entry short-term stay visa for the purpose of Tourism (for a period of up to 90 days)... nationals of China residing in China, 15 days or 30 days... Viet Nam and Philippines... 15 days.",
+      "official": true
+    },
+    {
+      "id": "mofa-fees",
+      "title": "Visa Fees",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/procedure/pagewe_000001_00391.html",
+      "excerpt": "comes into effect on July 1, 2026... approximately 15,000 yen for a single-entry visa and approximately 30,000 yen for a multiple-entry visa... payment shall be made in the local currency... Depending on the purpose of your visit and your nationality, fees may not be required or the amount may differ.",
+      "official": true
+    },
+    {
+      "id": "mofa-visa-index",
+      "title": "VISA",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+      "excerpt": "Visas are issued at the Embassy, Consulate-General, Consular Office of Japan abroad. They cannot be obtained when you arrive in Japan... apply... at the consular section..., at an accredited agency, the Japan Visa Application Centre, or online.",
+      "official": true
+    },
+    {
+      "id": "mofa-processing",
+      "title": "Visa Processing Time",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/procedure/day.html",
+      "excerpt": "The time required from visa application to visa issuance is 5 working days from the day following the date of receipt of the application... may take more than a month.",
+      "official": true
+    },
+    {
+      "id": "mofa-single-checklist",
+      "title": "Checklist for Single-Entry Short-Term Stay Visa (April 2025)",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "url": "https://www.mofa.go.jp/files/000121327.pdf",
+      "excerpt": "Tourism: Valid Passport; 1 Visa application form; 1 Photo; Flight itinerary...; one of the documents to prove ability to pay travel expenses...; Itinerary in Japan.",
+      "official": true
+    },
+    {
+      "id": "emb-id-javes",
+      "title": "Bebas Visa dengan Registrasi E-Paspor bagi Warga Negara Indonesia (JAVES)",
+      "publisher": "Embassy of Japan in Indonesia",
+      "url": "https://www.id.emb-japan.go.jp/info23_03_updated.html",
+      "excerpt": "Since 27 March 2023, online pre-departure registration and electronic visa exemption registration notices are issued through the Japan Visa Exemption System (JAVES)... applicants may still register on paper at Japanese missions (Jakarta: JVAC).",
+      "official": true
+    },
+    {
+      "id": "mofa-qatar-press",
+      "title": "Visa waiver for nationals of Qatar (press release)",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "url": "https://www.mofa.go.jp/press/release/press3e_000572.html",
+      "excerpt": "Qatari nationals holding valid ordinary ICAO-compliant ePassports must register at a Japanese overseas establishment; registration valid three years or until passport expiry; stays limited to 30 days.",
+      "official": true
+    },
+    {
+      "id": "emb-fi-qatar",
+      "title": "Visa Waiver Arrangement for Qatari Nationals",
+      "publisher": "Embassy of Japan in Finland",
+      "url": "https://www.fi.emb-japan.go.jp/itpr_fi/11_000001_00478.html",
+      "excerpt": "Registration takes 2 working days and is free of charge.",
+      "official": true
+    },
+    {
+      "id": "emb-passport-faq",
+      "title": "Frequently Asked Questions (visa)",
+      "publisher": "Consulate-General of Japan in Sydney",
+      "url": "https://www.sydney.au.emb-japan.go.jp/itpr_en/visa_FAQ.html",
+      "excerpt": "Japan requires a passport to be valid for the duration of your stay until departure; some airlines may enforce their own 6-month validity rule.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy-japan",
+      "title": "Visa policy of Japan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Japan",
+      "excerpt": "Lists 90-day, 30-day (Brunei, Qatar) and 15-day (Indonesia, Thailand) visa-exempt nationalities and the eVISA residence countries; used for cross-checking only.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "The live mofa.go.jp, embassy and consulate sites returned HTTP 403 to automated access. The MOFA lists, fees and eVISA rules were read from Wayback Machine copies made between 27 October and 4 November 2026. The exemption page is dated 1 September 2025, and no change since then was found. Check it again before release.",
+    "Visa fees went up on 1 July 2026, from JPY 3,000 to about JPY 15,000 for a single entry and from JPY 6,000 to about JPY 30,000 for multiple entries. The fee is charged in local currency and may be lower or waived for some nationalities under reciprocity. The USD figure (about $94) uses roughly 159 JPY per USD, the rate in mid-November 2026.",
+    "JESTA, Japan's electronic travel authorisation for visa-exempt visitors, was enacted as Act No. 32 of 2026 (passed 29 May 2026, promulgated 5 June 2026). It is reported to start in fiscal year 2028. It is not in force on 2026-11-27, and no nationality needs an ETA yet.",
+    "Uruguay: the new passport model issued after 16 April 2025, with no place of birth on the data page, is not recognised by Japan. Its holders are not visa-exempt and in practice cannot use that passport to travel to Japan.",
+    "Colombia is not visa-exempt. MOFA says Colombian nationals are advised to get a visa in advance, otherwise they 'will be strictly examined and may be refused entry'.",
+    "JAPAN eVISA eligibility depends on country of residence, not nationality. Any visa-required national living in Australia, Brazil, Cambodia, Canada, Saudi Arabia, South Africa, Taiwan, the UK or the USA can apply online. Anyone living in Hong Kong, India, Indonesia, Macau, Mongolia, South Korea (except the Jeju consulate's area), Singapore or the UAE can apply through an accredited agency. The eVISA groups list only nationals who live in their own country.",
+    "The Indonesian ePassport registration (JAVES) is assumed to be free; this was not confirmed on an Indonesian official page. Free-of-charge registration was confirmed only for Qatar, by the Embassy of Japan in Finland. Online JAVES registration for Qatari nationals was described only by a secondary source.",
+    "Hong Kong group: BN(O) passport holders with the right of residence in Hong Kong are also exempt. Taiwan: the exemption applies only to passports with a personal ID number.",
+    "Under Note 8, nationals of Austria, Germany, Ireland, Liechtenstein, Mexico, Switzerland and the UK can extend their stay to 6 months by applying in Japan; 90 days is granted on landing.",
+    "The rule that a visa needs one blank passport page is standard practice and was not confirmed on an official MOFA page. Some airlines require six months of passport validity even though Japan does not."
+  ],
+  "confidence": "high"
+}

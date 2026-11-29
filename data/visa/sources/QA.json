@@ -1,0 +1,33 @@
+{
+  "id": "QA",
+  "name": "Qatar entry rules (visa-free entry and Hayya e-visa)",
+  "destinations": [
+    "QA"
+  ],
+  "pages": [
+    {
+      "id": "vq-api",
+      "url": "https://visitqatar.com/bin/api/visas.v1.json?code=gb",
+      "title": "Visit Qatar visa wizard data (visas.v1.json?code=<country>), queried for all 233 nationality options on 2026-11-28",
+      "publisher": "Qatar Tourism (visitqatar.com)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "vq-visas",
+      "url": "https://visitqatar.com/intl-en/practical-info/visas",
+      "title": "Visa-free entry or Hayya e-visa",
+      "publisher": "Qatar Tourism (Visit Qatar)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "hayya-home",
+      "url": "https://www.hayya.qa/en/how-to-guides",
+      "title": "Hayya portal (visa categories and application text)",
+      "publisher": "State of Qatar – Hayya platform",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

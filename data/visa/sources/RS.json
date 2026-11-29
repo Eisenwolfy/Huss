@@ -1,0 +1,80 @@
+{
+  "id": "RS",
+  "name": "Serbia entry and visa rules (short stay)",
+  "destinations": [
+    "RS"
+  ],
+  "pages": [
+    {
+      "id": "mfa-visa-regime",
+      "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime",
+      "title": "Visa regime (per-country pages, all 194 opened on 2026-11-27)",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Serbia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-china",
+      "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kina",
+      "title": "Visa regime for entering Serbia - China",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Serbia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-visa-reqs",
+      "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-requirements",
+      "title": "Visa Requirements",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Serbia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-faq",
+      "url": "https://mfa.gov.rs/en/citizens/frequently-asked-questions",
+      "title": "Frequently Asked Questions",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Serbia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "wts-visa-c-manual",
+      "url": "https://welcometoserbia.gov.rs/media/stranica-pomoc/visa-c-eng.pdf",
+      "title": "Instructions for Visa C application (PDF)",
+      "publisher": "Government of Serbia - Portal for Foreign Nationals (welcometoserbia.gov.rs)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "wts-tourist-c",
+      "url": "https://welcometoserbia.gov.rs/short-term-visa-c-visa-purpose-of-stay-travel-for-tourist-or-private-purposes",
+      "title": "Short-term visa (C visa), purpose of stay: Travel for tourist or private purposes",
+      "publisher": "Government of Serbia - Portal for Foreign Nationals",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-evisa-statement",
+      "url": "https://mfa.gov.rs/en/press-service/statements/djuric-serbia-has-made-quantum-leap-visa-policy-through-introduction-e-visas",
+      "title": "Đurić: Serbia has made a quantum leap in visa policy through the introduction of e-visas",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Serbia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-entry-reqs",
+      "url": "https://welcometoserbia.gov.rs/general-entry-requirements",
+      "title": "General Entry Requirements",
+      "publisher": "Government of Serbia - Portal for Foreign Nationals",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "RS",
+      "url": "https://www.mfa.gov.rs/en/diplomatic-missions/serbian-diplomatic-missions/embassies",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Serbia"
+    }
+  ]
+}

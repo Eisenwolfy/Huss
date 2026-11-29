@@ -1,0 +1,352 @@
+{
+  "id": "AE",
+  "destinations": [
+    "AE"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "UAE entry rules for visitors (visa exemption, visa on arrival and tourist visa)",
+  "summary": "GCC citizens enter freely on a national ID card. Ordinary-passport holders from about 90 countries get a free entry stamp on arrival: 90 days in any 180 days for EU (except Ireland), UK, US, China, Japan and others, and 30 days for Ireland, Malaysia, Hong Kong, Ukraine and a few more. Indian nationals, and nationals of Indonesia, Kenya, the Philippines, South Africa, Thailand and Vietnam, can get a paid visa on arrival only if they hold qualifying US/UK/EU and similar visas or residence permits. Everyone else needs a tourist visa issued in advance through a UAE sponsor (an airline, hotel or licensed tour operator).",
+  "visa": {
+    "name": "UAE tourist visa (single entry, 30 or 60 days)",
+    "feeAmount": 200,
+    "feeCurrency": "AED",
+    "feeUsd": 54,
+    "processingDays": 2,
+    "processingNote": "GDRFA Dubai gives an expected completion time of 48 hours. Only accredited tourism establishments in the emirate can issue this visa. The fee is AED 200 for 30 days or AED 300 for 60 days, plus 5% VAT; the total may vary with the sponsor.",
+    "maxStayDays": 60,
+    "stayRule": "Single entry; stay of 30 or 60 days from entry depending on the visa bought; extendable from inside the UAE through a separate service",
+    "applyUrl": "https://gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8",
+    "applyAt": "Online, through a UAE sponsor: a licensed tourism company or hotel, or an airline flying to the UAE (Emirates, Etihad, flydubai, Air Arabia and others). The sponsor files through the GDRFA Dubai or ICP smart-services portals. Travellers cannot apply alone without a sponsor.",
+    "documents": [
+      "One personal photo",
+      "Copy of the passport",
+      "National ID card of the country of origin for nationals of Iraq, Pakistan, Iran and Afghanistan",
+      "Onward or return ticket",
+      "Medical insurance valid in the UAE"
+    ],
+    "passportValidity": "Passport or travel document valid for at least 6 months, recognised by the UAE, and allowing return to the country of issue or residence. Blank-page requirements are not stated on the official page.",
+    "feeKnown": true
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "GCC freedom of movement",
+      "nationalities": [
+        "BH",
+        "KW",
+        "OM",
+        "QA",
+        "SA"
+      ],
+      "maxStayDays": 0,
+      "stayRule": "No fixed limit; GCC citizens may enter with a national ID card",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Entry on a GCC national ID card or passport. Kuwaiti biometric passports without an 'Article 17' stamp are reported as a special case (secondary source).",
+      "sourceIds": [
+        "mofa-visa-exemptions",
+        "wikipedia-uae-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption, 90 days",
+      "nationalities": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "AR",
+        "AM",
+        "AU",
+        "AZ",
+        "BS",
+        "BB",
+        "BY",
+        "BA",
+        "BR",
+        "CA",
+        "CL",
+        "CN",
+        "CO",
+        "CR",
+        "EC",
+        "SV",
+        "FJ",
+        "GE",
+        "GY",
+        "HN",
+        "IS",
+        "IL",
+        "JP",
+        "KI",
+        "XK",
+        "LI",
+        "MV",
+        "MD",
+        "ME",
+        "NR",
+        "NZ",
+        "NO",
+        "PY",
+        "PE",
+        "RU",
+        "VC",
+        "SM",
+        "KR",
+        "RS",
+        "SC",
+        "SG",
+        "SB",
+        "CH",
+        "GB",
+        "US",
+        "UY"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days within any 180-day period, free entry stamp on arrival",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport valid for at least 6 months. The GB entry applies to British citizens only. No work allowed.",
+      "sourceIds": [
+        "mofa-visa-exemptions",
+        "moldova-mfa-visa-regime",
+        "wikipedia-uae-visa-policy",
+        "khaleej-times-2026"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption, 30 days",
+      "nationalities": [
+        "AD",
+        "BN",
+        "HK",
+        "IE",
+        "KZ",
+        "MY",
+        "MU",
+        "MC",
+        "MN",
+        "UA",
+        "UZ",
+        "VA"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "30 days, free entry stamp on arrival; may be extended once by 30 days",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport valid for at least 6 months. HK means Hong Kong SAR passports.",
+      "sourceIds": [
+        "mofa-visa-exemptions",
+        "wikipedia-uae-visa-policy",
+        "khaleej-times-2026"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (bilateral agreement)",
+      "nationalities": [
+        "AL",
+        "MX"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "At least 90 days. Timatic, as cited by Wikipedia, gives 180 days for ordinary passports; 90 days is the conservative figure.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport valid for at least 6 months",
+      "sourceIds": [
+        "mofa-visa-exemptions",
+        "wikipedia-uae-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Conditional visa on arrival (residents of US, EU, UK and others)",
+      "nationalities": [
+        "ID",
+        "VN",
+        "TH",
+        "PH",
+        "KE",
+        "ZA"
+      ],
+      "maxStayDays": 60,
+      "stayRule": "Either 14 days (AED 100, extendable once) or 60 days (AED 250, not extendable). Overstay fine AED 50 per day.",
+      "feeUsd": 68,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport and a valid residence permit issued by the United States, an EU member state, the United Kingdom, Singapore, Japan, South Korea, Australia, New Zealand or Canada. Accompanying family members are also eligible. In force since 25 June 2026. The fee shown is for the 60-day visa; the 14-day visa costs AED 100 (USD 27).",
+      "sourceIds": [
+        "mofa-voa-six-countries-2026"
+      ],
+      "needsOtherVisa": true,
+      "feeKnown": true,
+      "requires": [
+        {
+          "issuers": [
+            "US",
+            "eu",
+            "GB",
+            "SG",
+            "JP",
+            "KR",
+            "AU",
+            "NZ",
+            "CA"
+          ],
+          "kinds": [
+            "residence_permit"
+          ]
+        }
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Conditional visa on arrival for Indian nationals",
+      "nationalities": [
+        "IN"
+      ],
+      "maxStayDays": 60,
+      "stayRule": "Either 14 days (AED 100, extendable once by 14 days) or 60 days (AED 250, not extendable)",
+      "feeUsd": 68,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport valid for at least 6 months, plus either a valid visa issued by the US, the UK, an EU member state or Canada, or a residence permit issued by the US, the UK, an EU member state, Canada, Australia, New Zealand, Japan, Singapore or South Korea. Without these, a tourist visa is needed in advance. The fee shown is for the 60-day visa; the 14-day visa costs AED 100 (USD 27).",
+      "sourceIds": [
+        "mofa-visa-exemptions",
+        "wikipedia-uae-visa-policy",
+        "khaleej-times-2026"
+      ],
+      "needsOtherVisa": true,
+      "feeKnown": true,
+      "requires": [
+        {
+          "issuers": [
+            "US",
+            "GB",
+            "eu",
+            "CA"
+          ],
+          "kinds": [
+            "visa"
+          ]
+        },
+        {
+          "issuers": [
+            "US",
+            "GB",
+            "eu",
+            "CA",
+            "AU",
+            "NZ",
+            "JP",
+            "SG",
+            "KR"
+          ],
+          "kinds": [
+            "residence_permit"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mofa-visa-exemptions",
+      "title": "Visa information to enter the country (Visa Exemptions For Non Citizen)",
+      "publisher": "UAE Ministry of Foreign Affairs",
+      "url": "https://www.mofa.gov.ae/en-US/Visa-Exemptions-For-Non-Citizen",
+      "excerpt": "Gives each country as 'Visa Free' or 'Visa Required', without stay lengths. Visa Free includes the GCC states, all EU states, United Kingdom, United States, China, Hong Kong, Ireland, Malaysia, Kazakhstan, Ukraine, Uzbekistan, Kosovo, Albania, Mexico and others. Visa Required includes India, Republic of Moldova, Republic of North Macedonia, Macao SAR, Papua New Guinea, Turkiye.",
+      "official": true
+    },
+    {
+      "id": "mofa-voa-six-countries-2026",
+      "title": "UAE Grants Visa on Arrival to Nationals of Six Countries Residing Outside Their Home Countries (25/6/2026)",
+      "publisher": "UAE Ministry of Foreign Affairs",
+      "url": "https://www.mofa.gov.ae/en/mediahub/news/2026/6/25/uae-grants-visa-on-arrival",
+      "excerpt": "Nationals of Indonesia, Viet Nam, Thailand, the Philippines, Kenya and South Africa holding ordinary passports, with accompanying family, may obtain a 14-day or 60-day visa on arrival if they hold a valid residence permit issued by the US, an EU member state, the UK, Singapore, Japan, Korea, Australia, New Zealand or Canada. 14-day visa AED 100 (extendable once); 60-day visa AED 250 (not extendable); overstay AED 50 per day.",
+      "official": true
+    },
+    {
+      "id": "gdrfa-tourist-visa",
+      "title": "Issuance of a single-entry tourist visa",
+      "publisher": "General Directorate of Residency and Foreigners Affairs Dubai (GDRFA)",
+      "url": "https://gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8",
+      "excerpt": "Entry visa for a single tourism visit of 30 or 60 days; sponsor must be a tourism establishment. Fees: 30-day AED 200, 60-day AED 300, plus 5% VAT. Requirements: photo, passport copy, national ID for Iraq, Pakistan, Iran and Afghanistan. Passport valid for at least 6 months, onward or return ticket, medical insurance. Expected completion 48 hours.",
+      "official": true
+    },
+    {
+      "id": "moldova-mfa-visa-regime",
+      "title": "Regimul de vize pentru cetatenii Republicii Moldova",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Moldova",
+      "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova",
+      "excerpt": "Emiratele Arabe Unite: Fără viză (până la 90 de zile), meaning visa-free for up to 90 days, for diplomatic, service and ordinary passports.",
+      "official": true
+    },
+    {
+      "id": "wikipedia-uae-visa-policy",
+      "title": "Visa policy of the United Arab Emirates",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_the_United_Arab_Emirates",
+      "excerpt": "Lists freedom of movement for GCC; 180 days for Albania and Mexico; 90 days in 180 for EU (except Ireland) and 47 other countries; 30 days for Andorra, Brunei, Hong Kong, Ireland, Kazakhstan, Macau, Malaysia, Mauritius, Monaco, Mongolia, Ukraine, Uzbekistan and Vatican City. India gets a conditional visa on arrival. Iranian citizens are refused entry and transit (2026).",
+      "official": false
+    },
+    {
+      "id": "khaleej-times-2026",
+      "title": "Visiting UAE? Full list of countries that can get visa-free entry, visa-on-arrival",
+      "publisher": "Khaleej Times (27 June 2026)",
+      "url": "https://www.khaleejtimes.com/life-and-living/uae-full-list-countries-visa-free-entry-visa-on-arrival",
+      "excerpt": "Lists 90-day visa-free countries (including Macedonia and Moldova), the 30-day group (including Macau and Republic of Ireland), and the 14- or 60-day visa on arrival for India, Indonesia, Kenya, the Philippines, South Africa, Thailand and Vietnam if they hold approved residence permits.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Stay lengths (90 days vs 30 days) for the exemption groups come from secondary sources (Wikipedia, Timatic-based, and Khaleej Times, 27 June 2026). The official MOFA list shown only says 'Visa Free' or 'Visa Required'. The official UAE government portal (u.ae), which normally publishes the 30-day and 90-day lists, could not be reached during this research (connection refused).",
+    "North Macedonia (MK) is left out of the visa-free groups. Wikipedia/Timatic and Khaleej Times (June 2026) say 90 days visa-free since about April or May 2025, but the official MOFA list still shows 'Visa Required'. Until this is officially confirmed, it is treated as needing the standard visa.",
+    "Macao SAR (MO) is left out. Secondary sources give 30 days visa-free, but the official MOFA list shows 'Visa Required'.",
+    "Papua New Guinea (PG) is left out. Wikipedia's UAE policy page lists it at 90 days, but the official MOFA list and the Timatic-based Wikipedia page for PNG citizens both say a visa is required.",
+    "Moldova (MD) is included at 90 days on the strength of the Moldovan MFA (official). The UAE MOFA list still shows 'Visa Required', so that list appears stale for at least some recent additions (Moldova reported from 5 Sep 2025).",
+    "Albania (AL) and Mexico (MX): Timatic-based sources say 180 days, while Khaleej Times puts Albania under 90 days. The dataset gives the conservative 90 days.",
+    "The Indian conditional visa on arrival conditions (which visas and residence permits qualify, and minimum validity) come only from secondary sources. Airlines may require the qualifying visa or permit to be valid for at least 6 months.",
+    "Iran: secondary reports (Iran International, 31 March 2026, cited by Wikipedia) say Iranian citizens are refused entry and even transit because of the 2026 Iran war. It is not confirmed whether this was still in force on 2026-11-27. Iranian travellers should check with the airline and UAE authorities.",
+    "Signed but not yet in force (Wikipedia): visa exemption for all passports of Ghana (signed 6 Aug 2021) and Burundi (signed 4 Jan 2019). These nationalities still need a visa.",
+    "Tourist visa fees vary by emirate and sponsor, and airlines and agents add service charges. GDRFA Dubai gives AED 200 (30 days) or AED 300 (60 days) plus 5% VAT. The USD figures use the fixed rate of 3.6725 AED per USD.",
+    "The web-search budget for this session ran out before every list could be cross-checked again. The final check against primary sources covered the MOFA exemption list (both large groups are all 'Visa Free' there, apart from the exclusions above) and the MOFA 25 June 2026 visa-on-arrival announcement."
+  ],
+  "confidence": "medium"
+}

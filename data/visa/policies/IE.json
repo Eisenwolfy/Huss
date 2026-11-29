@@ -1,0 +1,387 @@
+{
+  "id": "IE",
+  "destinations": [
+    "IE"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "Ireland short-stay visit rules (Immigration Service Delivery)",
+  "summary": "EU, EEA and Swiss citizens and British citizens can enter Ireland freely, with no fixed time limit. Citizens of 44 other countries and territories, including the US, Canada, Australia, Japan, Brazil, Mexico, Hong Kong, Macao, Taiwan and Ukraine, need no visa for visits of up to 90 days. Ireland has no e-visa, no visa on arrival and no electronic travel authorisation. Everyone else must get a Short Stay 'C' visit visa in advance through the online AVATS system, unless they qualify for the Short-Stay Visa Waiver Programme with a UK visit visa (ends 31 December 2026) or the British-Irish Visa Scheme (Chinese and Indian nationals).",
+  "visa": {
+    "name": "Short Stay 'C' Visit (Tourist) Visa",
+    "feeAmount": 60,
+    "feeCurrency": "EUR",
+    "feeUsd": 70,
+    "processingDays": 56,
+    "processingNote": "Official guidance: 'applicants can expect a decision within approximately 8 weeks from the date their application was received'. It recommends applying three months before travel and not buying tickets before a decision. Fees: €60 single entry, €100 (about USD 116) multiple entry. 16 nationalities do not pay the fee: BA, CI, EC, ID, JM, XK, KG, ME, MA, MK, PE, RS, LK, TN, UG and ZM. Since 1 June 2026, a refused short-stay applicant cannot appeal and must apply again.",
+    "maxStayDays": 90,
+    "stayRule": "Up to 90 days per visit; the immigration officer at the border sets the actual period on the landing stamp",
+    "applyUrl": "https://www.irishimmigration.ie/how-to-apply-for-a-short-stay-c-visit-tourist-visa/",
+    "applyAt": "Apply online on AVATS (Automated Visa Application and Tracking System) from your home country or country of legal residence. Then send the signed summary form, the fee and original documents to the visa office, embassy, consulate or visa application centre named on the summary form, or to the Dublin Visa Office. Ireland does not issue e-visas; the visa is a sticker placed in the passport.",
+    "documents": [
+      "Signed and dated AVATS application summary form",
+      "Visa fee payment (or proof of fee exemption)",
+      "Current passport plus photocopies of every page of all previous passports",
+      "2 colour passport photographs, signed on the back with the transaction number",
+      "Signed application letter giving the reason for the trip, dates, accommodation and who pays",
+      "Accommodation bookings or holiday plan",
+      "Invitation letter from host with a copy of their ID or passport (if visiting friends or family)",
+      "Bank statement covering the last 6 months on bank letterhead (and sponsor's finances if someone else pays)",
+      "Evidence of ties to home country (employer letter and 3 payslips, college letter, property, family)",
+      "Details and original letters of any previous visa refusals, deportations or entry refusals",
+      "Proof of legal residence with at least 3 months remaining after leaving Ireland, if applying outside the country of nationality",
+      "Certified English or Irish translations of documents in other languages",
+      "Travel or medical insurance: not required with the application, but must be held on arrival"
+    ],
+    "passportValidity": "Passport must be valid for at least 6 months after the date you plan to leave Ireland. The visa is placed on a blank page, so at least one blank page is needed.",
+    "feeKnown": true
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "EU/EEA/Swiss free movement",
+      "nationalities": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "IS",
+        "LI",
+        "NO",
+        "CH"
+      ],
+      "maxStayDays": 0,
+      "stayRule": "No fixed limit for a visit. EU free movement rights apply: 3 months without conditions, longer stays subject to EU-law conditions.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Valid passport or national ID card. Ireland is not in Schengen, so passport or ID checks still apply on arrival.",
+      "sourceIds": [
+        "isd-nationalities",
+        "dfa-list-2025"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Common Travel Area (British citizens)",
+      "nationalities": [
+        "GB"
+      ],
+      "maxStayDays": 0,
+      "stayRule": "No time limit for British citizens under the Common Travel Area.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Unlimited stay applies to British citizens only. Other British nationality categories are also visa-free (British Overseas Territories citizens, BN(O), British Overseas citizens, British subjects, Crown Dependencies) but are treated as ordinary visitors with up to 90 days. British Protected Persons need a visa.",
+      "sourceIds": [
+        "isd-nationalities",
+        "isd-ssvwp"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (short visit)",
+      "nationalities": [
+        "AD",
+        "AG",
+        "AR",
+        "AU",
+        "BS",
+        "BB",
+        "BZ",
+        "BR",
+        "BN",
+        "CA",
+        "CL",
+        "CR",
+        "SV",
+        "FJ",
+        "GD",
+        "GT",
+        "GY",
+        "HK",
+        "IL",
+        "JP",
+        "KI",
+        "KR",
+        "MO",
+        "MY",
+        "MV",
+        "MX",
+        "MC",
+        "NZ",
+        "PA",
+        "PY",
+        "VC",
+        "WS",
+        "SM",
+        "SC",
+        "SG",
+        "SB",
+        "TW",
+        "TO",
+        "TV",
+        "UA",
+        "AE",
+        "US",
+        "UY",
+        "VA"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days per visit; the immigration officer sets the period on the landing stamp. No work allowed.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Hong Kong only with an HKSAR passport; holders of a Hong Kong Document of Identity need a visa. Ukraine's visa exemption has been a temporary measure since 25 February 2022. Be ready to show the purpose of the trip, funds and onward or return travel at the border.",
+      "sourceIds": [
+        "isd-nationalities",
+        "isd-visit",
+        "dfa-list-2025"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Short-Stay Visa Waiver Programme (with UK visit visa)",
+      "nationalities": [
+        "BA",
+        "XK",
+        "ME",
+        "MK",
+        "RS",
+        "TR",
+        "CO",
+        "IN",
+        "ID",
+        "KZ",
+        "CN",
+        "PH",
+        "TH",
+        "UZ",
+        "VN"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days, or until the UK leave to remain ends, whichever is shorter",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/",
+      "conditions": "Requires a valid UK short-stay visit visa, not a UK ETA, and not transit or marriage visas. You must first have entered the UK on that visa and been granted leave of up to 180 days, and the Irish visit must end before the UK leave ends. Not available to people living in the UK long term. Programme due to end 31 December 2026; without it, a standard Irish visa is needed.",
+      "sourceIds": [
+        "isd-ssvwp",
+        "isd-ssvwp-pdf-2026"
+      ],
+      "needsOtherVisa": true,
+      "feeKnown": true,
+      "requires": [
+        {
+          "issuers": [
+            "GB"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "usedBefore": true
+        }
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Short-Stay Visa Waiver Programme (pre-ETA UK visa only)",
+      "nationalities": [
+        "BH",
+        "KW",
+        "OM",
+        "QA",
+        "SA",
+        "PE"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days, or until the UK leave to remain ends, whichever is shorter",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/",
+      "conditions": "A UK ETA cannot be used. Only works with a valid UK short-stay visa issued before 1 February 2024 (including multi-entry visas), after entering the UK on it. Same other conditions as the main programme. Ends 31 December 2026.",
+      "sourceIds": [
+        "isd-ssvwp",
+        "isd-ssvwp-pdf-2026"
+      ],
+      "needsOtherVisa": true,
+      "feeKnown": true,
+      "requires": [
+        {
+          "issuers": [
+            "GB"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "usedBefore": true
+        }
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "British-Irish Visa Scheme (UK visa endorsed BIVS)",
+      "nationalities": [
+        "CN",
+        "IN"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days, or until the UK permission ends, whichever is shorter",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "https://www.irishimmigration.ie/coming-to-visit-ireland/british-irish-visa-scheme/",
+      "conditions": "Only for Chinese nationals living in China (including Hong Kong and Macao) and Indian nationals living in India when they applied. The UK visitor visa must be endorsed 'BIVS', and you must enter the UK first. Arrivals via Northern Ireland must report to Irish immigration within 30 days.",
+      "sourceIds": [
+        "isd-bivs"
+      ],
+      "needsOtherVisa": true,
+      "feeKnown": true,
+      "residentsOf": [
+        "CN",
+        "IN"
+      ],
+      "requires": [
+        {
+          "issuers": [
+            "GB"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "usedBefore": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "isd-nationalities",
+      "title": "Visa & Non-Visa Required Nationalities (interactive table, 206 rows)",
+      "publisher": "Immigration Service Delivery, Department of Justice, Home Affairs and Migration (Ireland)",
+      "url": "https://www.irishimmigration.ie/visa-non-visa-required-nationalities/",
+      "excerpt": "Table 'Do you require a visa?': 80 entries marked 'No', including Andorra … Ukraine, United Arab Emirates, United States of America, Uruguay, Vatican City. Nicaragua, Saint Kitts and Nevis, Saint Lucia, Trinidad and Tobago, South Africa, Botswana and Bolivia are marked 'Yes'. Read 2026-11-27.",
+      "official": true
+    },
+    {
+      "id": "isd-visit",
+      "title": "Coming to visit Ireland",
+      "publisher": "Immigration Service Delivery (Ireland)",
+      "url": "https://www.irishimmigration.ie/coming-to-visit-ireland/",
+      "excerpt": "If you would like to take a holiday or a short break in Ireland you can visit for less than 90 days. If you are from a visa required country you will have to apply for a Short Stay 'C' Tourist Visa.",
+      "official": true
+    },
+    {
+      "id": "isd-c-visa",
+      "title": "How to apply for a short stay 'C' visit (tourist) visa",
+      "publisher": "Immigration Service Delivery (Ireland)",
+      "url": "https://www.irishimmigration.ie/how-to-apply-for-a-short-stay-c-visit-tourist-visa/",
+      "excerpt": "A short stay or 'C' visa allows you travel to Ireland for up to 90 days … Ireland do not issue Family visas or E-visas … passport must be valid for at least 6 months after the date you plan to leave Ireland … applicants can expect a decision within approximately 8 weeks … There is no appeal mechanism for short stay visa refusals.",
+      "official": true
+    },
+    {
+      "id": "isd-fees",
+      "title": "Preclearance and entry visas fees",
+      "publisher": "Immigration Service Delivery (Ireland)",
+      "url": "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/",
+      "excerpt": "Single entry: €60 Multi entry: €100 Transit: €25 … Nationalities Exempt from Visa Fees: Bosnia, Cote d'Ivoire, Ecuador, Indonesia, Jamaica, Kosovo, Kyrgyzstan, Montenegro, Morocco, North Macedonia, Peru, Serbia, Sri Lanka, Tunisia, Uganda, Zambia.",
+      "official": true
+    },
+    {
+      "id": "isd-ssvwp",
+      "title": "Short stay visa waiver programme",
+      "publisher": "Immigration Service Delivery (Ireland)",
+      "url": "https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/",
+      "excerpt": "…is due to conclude on 31 December 2026 … an ETA cannot be used to avail of the SSVWP … Eligible countries: Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia, Serbia, Türkiye, Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, India, Indonesia, Kazakhstan, China, Philippines, Thailand, Ukraine, Uzbekistan, Vietnam, Colombia, Peru … Saudi Arabia, Bahrain, Kuwait, Oman, Qatar and Peru: only UK visas issued before 1 February 2024. You do not need a visa if you are a British citizen.",
+      "official": true
+    },
+    {
+      "id": "isd-ssvwp-pdf-2026",
+      "title": "Irish Short-Stay Visa Waiver Programme (October 2026)",
+      "publisher": "Immigration Service Delivery (Ireland)",
+      "url": "https://www.irishimmigration.ie/wp-content/uploads/2026/10/Irish-Short-Stay-Visa-Waiver-Programme-October-2026.pdf",
+      "excerpt": "The Short-stay Visa Waiver Programme is to continue until 31 December 2026 … The maximum stay in Ireland will be the shorter of the end of your UK leave to remain or up to 90 days.",
+      "official": true
+    },
+    {
+      "id": "isd-bivs",
+      "title": "British Irish Visa Scheme",
+      "publisher": "Immigration Service Delivery (Ireland)",
+      "url": "https://www.irishimmigration.ie/coming-to-visit-ireland/british-irish-visa-scheme/",
+      "excerpt": "Chinese nationals who are living in China (including Hong Kong and Macau) … Indian nationals who are living in India … your visa must be endorsed with the letters 'BIVS' … up to 90 days or to the end of the UK permission, whichever is the shorter.",
+      "official": true
+    },
+    {
+      "id": "dfa-list-2025",
+      "title": "List of Visa Required / Non Visa Required Nationalities (May 2025)",
+      "publisher": "Embassy of Ireland, Belgium (ireland.ie)",
+      "url": "https://assets.ireland.ie/documents/List_of_Visa_Required_Non_Visa_Required_Nationalities_-_May_2025.pdf",
+      "excerpt": "Last updated 12 May 2025. Same non-visa list as the current ISD table, except that it still shows Nicaragua, Saint Kitts and Nevis and Saint Lucia as visa-free (they became visa-required on 15 June 2026).",
+      "official": true
+    },
+    {
+      "id": "ireland-london-updates",
+      "title": "Latest visa updates – Embassy of Ireland, London",
+      "publisher": "Department of Foreign Affairs (ireland.ie)",
+      "url": "https://www.ireland.ie/en/greatbritain/london/services/visas/latest-visa-updates/",
+      "excerpt": "Multiple Entry Visa: €100, Single Entry Visa: €60, Transit Visa: €25 … If you are resident in the UK, you cannot avail of either scheme. Last updated 27 October 2026.",
+      "official": true
+    },
+    {
+      "id": "ey-2026-1292",
+      "title": "Ireland introduces new visa requirements for nationals of Nicaragua, Saint Kitts and Nevis, and Saint Lucia",
+      "publisher": "EY Global Tax News",
+      "url": "https://globaltaxnews.ey.com/news/2026-1292-ireland-introduces-new-visa-requirements-for-nationals-of-nicaragua-saint-kitts-and-nevis-and-saint-lucia",
+      "excerpt": "Effective 15 June 2026 (announced by the Minister of State for Migration on 11 June 2026), nationals of these countries must obtain a visa before travel to Ireland, including for transit.",
+      "official": false
+    },
+    {
+      "id": "wiki-visa-policy-ie",
+      "title": "Visa policy of Ireland",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Ireland",
+      "excerpt": "Visa-free list of 44 countries and territories matches the ISD table. Removals: Bolivia (2023), Dominica, Honduras, Vanuatu (2024), Botswana, South Africa (2024), Eswatini, Lesotho, Nauru (Mar 2025), Trinidad and Tobago (May 2025), Nicaragua, Saint Kitts and Nevis, Saint Lucia (15 Jun 2026).",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "The Short-Stay Visa Waiver Programme was extended from 31 October 2026 and is now due to end on 31 December 2026. No extension beyond that date had been announced by 27 November 2026. Unless it is extended, from 1 January 2027 nationals in both SSVWP groups will need a standard Irish visa.",
+    "Since 15 June 2026, nationals of Nicaragua (NI), Saint Kitts and Nevis (KN) and Saint Lucia (LC) need a visa, including for transit. The transitional window for trips booked earlier closed on 14 July 2026. The official ISD table confirms they are now visa-required; the May 2025 embassy PDF is out of date on these three.",
+    "Ukraine's visa exemption has been a temporary measure since 25 February 2022. Check for any announced end date before relying on it.",
+    "Ireland has no e-visa, no visa on arrival and no ETA, and EU ETIAS does not apply to Ireland. An Irish visa does not cover Northern Ireland: travellers going there need UK permission (UK ETA or UK visa).",
+    "A UK ETA cannot be used for the Short-Stay Visa Waiver Programme. Nationals who travel to the UK with an ETA need a separate Irish visa.",
+    "GB covers several British nationality categories. Only British citizens have unlimited Common Travel Area rights. BN(O), British Overseas Territories citizens, British Overseas citizens and British subjects are visa-free but treated as ordinary visitors with up to 90 days. British Protected Persons need a visa.",
+    "Hong Kong is visa-free only with an HKSAR passport; Hong Kong Document of Identity holders need a visa. Refugee (1951 Convention) and most stateless (1954 Convention) travel document holders need a visa: Ireland suspended the European Agreement on the Abolition of Visas for Refugees from 19 July 2022.",
+    "Visa-free stays are described officially as visits of 'less than 90 days'. The immigration officer decides the period stamped on entry, and entry can be refused even with a visa.",
+    "Since 1 June 2026 there is no appeal against a short-stay visa refusal (except EU Free Movement Directive family members); a new application is required. Source: ireland.ie embassy pages and the ISD how-to-apply page.",
+    "USD amounts are approximate, converted at about 1.16 USD per EUR: €60 single entry ≈ USD 70, €100 multiple entry ≈ USD 116. Embassies or visa centres may add local service or consular charges.",
+    "Libyan nationals: visa applications are only considered in limited categories (restrictions in place since 2014)."
+  ],
+  "confidence": "high"
+}

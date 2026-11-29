@@ -1,0 +1,516 @@
+{
+  "id": "RU",
+  "destinations": [
+    "RU"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "Russia entry rules for foreign visitors (visa-free regimes, unified e-visa, consular tourist visa)",
+  "summary": "Citizens of about 60 countries can visit Russia without a visa, under bilateral agreements or temporary unilateral regimes. Stays range from 14 to 90 days, and most CIS states, Georgia and Belarus have open-ended access. Citizens of 64 states (all EU members, Switzerland, Norway, Japan, China including Taiwan, India, Turkey, Malaysia, Mexico and others) can get a single-entry unified e-visa online: up to 30 days within 120 days of issue, processed in 4 days. Everyone else, including US, UK, Canadian and Australian citizens, must apply for a consular tourist visa at a Russian embassy or consulate, backed by a tour-operator confirmation or, for some nationalities, a hotel booking.",
+  "visa": {
+    "name": "Tourist visa (туристическая виза), consular",
+    "feeAmount": 0,
+    "feeCurrency": "USD",
+    "feeUsd": 0,
+    "processingDays": 20,
+    "processingNote": "The consular fee depends on reciprocity: the official consular site says a fee is charged on reciprocal terms and current rates are on each Russian consulate's site. Secondary reports put the base ordinary single-entry fee at about USD 50, and expedited fees doubled from 14 October 2026. Processing time is set by each consulate. Ordinary processing commonly takes up to about 20 working days, so apply well in advance.",
+    "maxStayDays": 90,
+    "stayRule": "Single- or double-entry tourist visa valid up to 3 months; multiple-entry up to 6 months; total stay may not exceed 90 days in each 180-day period",
+    "applyUrl": "https://www.kdmid.ru/cons/visas/",
+    "applyAt": "Russian embassy or consulate (or its authorised visa centre) in the applicant's country of permanent residence; online application form at visa.kdmid.ru, printed and signed",
+    "documents": [
+      "Valid passport with at least two blank visa pages",
+      "Visa application form completed online at visa.kdmid.ru, printed and signed",
+      "One photo, 3.5 x 4.5 cm",
+      "Confirmation of acceptance of a foreign tourist from a Russian tour operator (tourist voucher); for citizens of countries on the government list, a hotel booking is accepted instead",
+      "Medical insurance valid in Russia for the whole stay (unless exempt by reciprocity)",
+      "Consular fee payment"
+    ],
+    "passportValidity": "Passport must remain valid for at least 6 months after the visa expires and must have at least two blank visa pages",
+    "feeKnown": false
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (bilateral, 90 days)",
+      "nationalities": [
+        "AD",
+        "AG",
+        "AR",
+        "BZ",
+        "BO",
+        "BR",
+        "CL",
+        "CO",
+        "CR",
+        "CU",
+        "DM",
+        "EC",
+        "SV",
+        "FJ",
+        "GD",
+        "GY",
+        "GT",
+        "HN",
+        "IL",
+        "JM",
+        "MV",
+        "NA",
+        "NI",
+        "PA",
+        "PY",
+        "PE",
+        "QA",
+        "KN",
+        "VC",
+        "SA",
+        "ZA",
+        "SR",
+        "AE",
+        "UY",
+        "VU",
+        "VE"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days per stay; total visa-free stay is capped at 90 days (90 days in any 180-day period under the agreements; Russian domestic law amended from 2025 counts it per calendar year)",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport. Saudi Arabia only since 11 May 2026. No paid work.",
+      "sourceIds": [
+        "kdmid-conditions",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (CIS states, Georgia, Ukraine)",
+      "nationalities": [
+        "AM",
+        "AZ",
+        "GE",
+        "KZ",
+        "KG",
+        "MD",
+        "TJ",
+        "UZ",
+        "UA"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "No visa needed for any passport type. The general visa-free limit of 90 days applies to visitors (90 days per calendar year since 2025 per secondary sources). Migration registration is required after arrival.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "International passport; the MFA lists internal passports or ID cards as also accepted for Kazakhstan, Kyrgyzstan and Ukraine. Ukrainian citizens face additional entry screening and limited entry points (see caveats).",
+      "sourceIds": [
+        "kdmid-conditions",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Union State, Belarus)",
+      "nationalities": [
+        "BY"
+      ],
+      "maxStayDays": 0,
+      "stayRule": "No fixed stay limit under the Union State arrangements; registration rules apply for longer stays",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Any passport, including internal ID documents",
+      "sourceIds": [
+        "kdmid-conditions"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (60 days)",
+      "nationalities": [
+        "CV",
+        "DO",
+        "KR",
+        "MU",
+        "WS"
+      ],
+      "maxStayDays": 60,
+      "stayRule": "Up to 60 days per stay (Dominican Republic: 60 days within any 180-day period; South Korea: 60 days per stay, up to 90 days in 180)",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport; tourism and private visits, no work",
+      "sourceIds": [
+        "kdmid-conditions",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (30 days)",
+      "nationalities": [
+        "BW",
+        "JO",
+        "LA",
+        "MN",
+        "MM",
+        "PW",
+        "SC",
+        "TH"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per stay",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport. Jordan only since 13 December 2025, Myanmar only since 27 January 2026.",
+      "sourceIds": [
+        "kdmid-conditions",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption, Macao SAR (30 days)",
+      "nationalities": [
+        "MO"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per stay",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Macao SAR passport held by a permanent resident only",
+      "sourceIds": [
+        "kdmid-conditions"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "residentsOf": [
+        "MO"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption, Oman (30 days)",
+      "nationalities": [
+        "OM"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per stay, no more than 90 days in total per calendar year",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport; in force since 18 July 2025",
+      "sourceIds": [
+        "kdmid-conditions"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption, Serbia (30 days, biometric passport)",
+      "nationalities": [
+        "RS"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per stay",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Biometric ordinary passport only",
+      "sourceIds": [
+        "kdmid-conditions"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption, Bosnia and Herzegovina (30 days in 60)",
+      "nationalities": [
+        "BA"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "30 days within any 60-day period",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport",
+      "sourceIds": [
+        "kdmid-conditions"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption, Montenegro (ends 30 December 2026)",
+      "nationalities": [
+        "ME"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per stay",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport. The Russian embassy in Podgorica says the 2008 visa-free agreement stops applying on 30 December 2026, after which a visa is required.",
+      "sourceIds": [
+        "kdmid-conditions",
+        "zona-montenegro"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Temporary visa exemption, China (until 31 Dec 2027)",
+      "nationalities": [
+        "CN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per stay",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary PRC passport. Temporary unilateral regime from 1 December 2025 to 31 December 2027. Does not cover Taiwan, Hong Kong or Macao documents.",
+      "sourceIds": [
+        "kdmid-conditions",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Temporary visa exemption, Vietnam (until 15 Oct 2027)",
+      "nationalities": [
+        "VN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per stay",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport; temporary regime valid until 15 October 2027 inclusive",
+      "sourceIds": [
+        "kdmid-conditions"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (14 days)",
+      "nationalities": [
+        "BN",
+        "NR"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days per stay",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport",
+      "sourceIds": [
+        "kdmid-conditions"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption, Hong Kong SAR (14 days)",
+      "nationalities": [
+        "HK"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days per stay",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "HKSAR passport held by a permanent resident only",
+      "sourceIds": [
+        "kdmid-conditions"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "residentsOf": [
+        "HK"
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "Unified electronic visa (единая электронная виза)",
+      "nationalities": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "IS",
+        "LI",
+        "NO",
+        "CH",
+        "MC",
+        "SM",
+        "VA",
+        "BB",
+        "BH",
+        "BT",
+        "VN",
+        "ZW",
+        "IN",
+        "ID",
+        "JO",
+        "IR",
+        "KH",
+        "KE",
+        "CN",
+        "TW",
+        "KP",
+        "KW",
+        "MY",
+        "MX",
+        "MM",
+        "OM",
+        "PG",
+        "SA",
+        "MK",
+        "LC",
+        "SG",
+        "TO",
+        "TT",
+        "TM",
+        "TR",
+        "PH",
+        "SZ",
+        "JP"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry; valid 120 days from issue; stay up to 30 days from entry (arrival and departure days count as full days)",
+      "feeUsd": 65,
+      "processingDays": 4,
+      "applyUrl": "https://evisa.kdmid.ru/",
+      "conditions": "For tourism, business, guest visits, humanitarian purposes and events. Apply no earlier than 86 and no later than 4 days before entry. Machine-readable passport issued by the country of nationality, valid at least 6 months from the date of application. Medical insurance valid in Russia is required. Entry only through designated border checkpoints. Not available to people who also hold Russian citizenship. Each child needs a separate application. Portal list says 'China (including Taiwan)'.",
+      "sourceIds": [
+        "evisa-portal-countries",
+        "evisa-portal-rules",
+        "evisa-portal-home"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "kdmid-conditions",
+      "title": "Условия въезда иностранных граждан в Российскую Федерацию (as of November 2026)",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of the Russian Federation (kdmid.ru)",
+      "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+      "excerpt": "Data as of November 2026, listed per country. For example: Andorra visa-free up to 90 days; Bosnia and Herzegovina 30 days out of 60; Vietnam up to 30 days until 15.10.2027; China up to 30 days until 31.12.2027; Hong Kong SAR up to 14 days, permanent residents with an SAR passport only; Serbia up to 30 days, biometric ordinary passports only; Oman up to 30 days, 90 days in total; Saudi Arabia up to 90 days from 11.05.26; North Macedonia and Malaysia need a visa for all passport types.",
+      "official": true
+    },
+    {
+      "id": "evisa-portal-countries",
+      "title": "Unified e-visa: list of eligible countries",
+      "publisher": "Ministry of Foreign Affairs of the Russian Federation (electronic-visa.kdmid.ru)",
+      "url": "https://electronic-visa.kdmid.ru/country.html",
+      "excerpt": "Citizens of the following 64 states can obtain an e-visa: Austria, Barbados, Bahrain, Belgium, ... China (including Taiwan), DPRK, ... Sweden, Eswatini, Estonia, Japan.",
+      "official": true
+    },
+    {
+      "id": "evisa-portal-rules",
+      "title": "Unified electronic visa portal",
+      "publisher": "Ministry of Foreign Affairs of the Russian Federation (evisa.kdmid.ru)",
+      "url": "https://evisa.kdmid.ru/",
+      "excerpt": "The validity period of a unified electronic visa is 120 days from the date of issue; single entry; stay up to 30 days; processed within 4 calendar days; apply no earlier than 86 and no later than 4 days before entry; passport valid at least 6 months from the application date; medical insurance required; fee charged and non-refundable.",
+      "official": true
+    },
+    {
+      "id": "evisa-portal-home",
+      "title": "Unified electronic visa: information page",
+      "publisher": "Ministry of Foreign Affairs of the Russian Federation (electronic-visa.kdmid.ru)",
+      "url": "https://electronic-visa.kdmid.ru/index_en.html",
+      "excerpt": "An e-visa is issued within 4 calendar days, including weekends and bank holidays. There is no need for any invitations or confirmations. Nationals of 64 foreign states may apply.",
+      "official": true
+    },
+    {
+      "id": "kdmid-visas",
+      "title": "Визы: general visa rules for foreign citizens",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of the Russian Federation (kdmid.ru)",
+      "url": "https://www.kdmid.ru/cons/visas/",
+      "excerpt": "Tourist visa: single or double entry up to 3 months, multiple entry up to 6 months. Stay may not exceed 90 days in each 180-day period. Passport valid at least 6 months after the visa expires, with two blank pages. Requires confirmation of acceptance of a foreign tourist, or a hotel booking for listed countries. A fee is charged on a reciprocal basis.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Russia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Russia",
+      "excerpt": "Visa-exempt lists by stay length (90, 60, 30, 14 days) and recent changes: Oman 18 July 2025, China 1 December 2025, Jordan 13 December 2025, Myanmar 27 January 2026, Saudi Arabia 11 May 2026, Vietnam 15 October 2026. San Marino and Micronesia agreements signed but not yet in force.",
+      "official": false
+    },
+    {
+      "id": "zona-montenegro",
+      "title": "Россия планирует ввести визы для граждан Черногории с 30 декабря",
+      "publisher": "Zona.media (citing the Russian embassy in Podgorica)",
+      "url": "https://zona.media/news/2026/11/01/montenegro",
+      "excerpt": "According to the Russian embassy, the 2008 visa-free agreement will stop applying on 30 December, after Montenegro introduced visas for Russians from 1 November 2026.",
+      "official": false
+    },
+    {
+      "id": "visasnews-fee",
+      "title": "Russia e-visa and consular fee changes from 14 October 2026",
+      "publisher": "VisasNews",
+      "url": "https://visasnews.com/?p=40709",
+      "excerpt": "The e-visa fee rose from 202 AED (about USD 55) to 238 AED (about USD 65), confirmed through applications on evisa.kdmid.ru. Expedited consular visa fees doubled under a government decree of 2 October 2026.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Montenegro: the Russian embassy in Podgorica says the visa-free agreement stops applying on 30 December 2026. From that date Montenegrin citizens need a visa. Reported via Zona.media (1 Nov 2026); not seen on an MFA page.",
+    "China's visa exemption is temporary and runs until 31 December 2027. Vietnam's runs until 15 October 2027. China, Vietnam, Jordan, Myanmar, Oman and Saudi Arabia are also on the e-visa list. They need the e-visa only for stays longer than their visa-free limit, and then only up to 30 days.",
+    "E-visa fee: the official portal does not publish the amount. Secondary reports say it rose from about USD 52-55 to about USD 65 (238 AED) on 14 October 2026. The exact charge varies with the payment currency.",
+    "Consular tourist visa fees depend on reciprocity and vary by nationality and consulate. Expedited fees reportedly doubled under a government decree of 2 October 2026. feeAmount is set to 0 for that reason.",
+    "Visa-free stay limit: kdmid.ru still states 90 days in each 180-day period. Secondary legal sources say Federal Law 115-FZ was amended from 1 January 2025 to cap visa-free stays at 90 days per calendar year. Not confirmed from the official legal text.",
+    "Tourist visa length: kdmid.ru says single- or double-entry tourist visas run up to 3 months, and multiple-entry up to 6 months. Some embassy and VFS pages still say 30 days. Processing time (about 20 days) is not stated on an official page; it varies by consulate.",
+    "North Macedonia: the MFA table lists 'visas for all passport types', but an older note mentions visa-free entry on a tourist voucher (30 days) or an invitation (90 days). It is treated here as e-visa or consular visa only. Travellers should confirm.",
+    "Ukraine: the MFA lists Ukrainian citizens as visa-free with any passport, including internal ones. In practice, Ukrainian citizens without Russian residence are reportedly allowed in only through limited checkpoints, notably Moscow Sheremetyevo airport, with additional screening. Not confirmed from an official page.",
+    "Not included: Abkhazia and South Ossetia (no ISO codes; visa-free with internal passports); Estonian and Latvian non-citizen passport holders; Iranian organised tour groups (visa-free up to 15 days); APEC Business Travel Card holders.",
+    "Signed but not yet in force as of 2026-11-27: visa-free agreements with San Marino (90 days in 180) and Micronesia (30 days), per Wikipedia. Until they take effect, San Marino citizens can use the e-visa.",
+    "Kazakhstan: a 2026 report says Russia changed stay terms for some Kazakh citizens. Details not confirmed. CIS stay rules also differ for working migrants."
+  ],
+  "confidence": "medium"
+}

@@ -1,0 +1,332 @@
+{
+  "id": "BA",
+  "destinations": [
+    "BA"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "Bosnia and Herzegovina visa regime (Odluka o vizama)",
+  "summary": "Ordinary-passport holders from about 95 countries can enter Bosnia and Herzegovina without a visa. That covers all EU and Schengen states, the UK, the US, Canada, Australia, Japan, China, Turkey, the Gulf states Qatar, Kuwait and the UAE, and many Latin American and Pacific states, mostly for up to 90 days in a 6-month or 180-day period. Russian and Ukrainian citizens get only 30 days in any 60. Bosnia has no e-visa, no online travel authorisation and no general visa on arrival. Everyone else must get a short-stay visa (Visa C) in person at a Bosnian embassy or consulate before travelling. The exception is a visa-free entry for holders of certain valid foreign visas or residence permits (see caveats).",
+  "visa": {
+    "name": "Short-stay visa (Visa C, viza za kratkoročni boravak)",
+    "feeAmount": 60,
+    "feeCurrency": "EUR",
+    "feeUsd": 70,
+    "processingDays": 7,
+    "processingNote": "The Ministry of Foreign Affairs says the application must be filed no earlier than 90 days and no later than 7 days before the planned trip, and supporting documents may be at most 3 months old. No official decision time is published, so 7 days is the stated minimum lead time, not a guaranteed processing time.",
+    "maxStayDays": 90,
+    "stayRule": "90 days in any 180-day period, counting single and repeated stays together; the visa is valid for at most 1 year and can be single or multiple entry",
+    "applyUrl": "https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_639131368292498394",
+    "applyAt": "In person at a Bosnia and Herzegovina embassy or consulate (DKP BiH). The fee is set in law as 60 EUR and charged in local currency, for example USD 72 plus USD 20 delivery at the Chicago consulate, or NOK 679 in Oslo. It cannot be paid in cash.",
+    "documents": [
+      "Valid passport, valid at least 3 months beyond the visa requested",
+      "Visa application form, legibly completed and signed",
+      "Bosnian-side document: original invitation letter certified in BiH, tourist voucher, or other document required by the rulebook",
+      "Colour photo 35 x 45 mm",
+      "Travel health insurance",
+      "Proof of means of travel and intent (return ticket, vehicle registration and driving licence, proof of employment or study)",
+      "Medical certificate, only if arriving from an area with an epidemic of infectious disease",
+      "Proof of payment of the administrative fee",
+      "For minors: birth certificate or guardianship decision, plus certified consent if travelling unaccompanied",
+      "At the border: proof of 150 KM per day of stay may be requested"
+    ],
+    "passportValidity": "Passport must be valid at least 3 months beyond the validity of the visa. No blank-page rule is published.",
+    "feeKnown": true
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (90 days in 6 months)",
+      "nationalities": [
+        "AD",
+        "AG",
+        "AR",
+        "AU",
+        "AT",
+        "AZ",
+        "BB",
+        "BE",
+        "BN",
+        "BG",
+        "CZ",
+        "CL",
+        "ME",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "GR",
+        "GT",
+        "HN",
+        "HR",
+        "IS",
+        "IT",
+        "IL",
+        "JP",
+        "CA",
+        "QA",
+        "CY",
+        "KR",
+        "CR",
+        "KW",
+        "LV",
+        "LI",
+        "LT",
+        "LU",
+        "HU",
+        "MT",
+        "MU",
+        "MX",
+        "MC",
+        "NI",
+        "NL",
+        "DE",
+        "NO",
+        "NZ",
+        "PA",
+        "PY",
+        "PL",
+        "PT",
+        "RO",
+        "SV",
+        "SM",
+        "SC",
+        "SG",
+        "US",
+        "SK",
+        "SI",
+        "ES",
+        "RS",
+        "CH",
+        "SE",
+        "KN",
+        "GB",
+        "UY",
+        "VE",
+        "AL"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days within a 6-month period counted from the date of first entry (Albania: 90 days in 180 days from first entry)",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport. Citizens of EU and Schengen states, Andorra, Montenegro, Liechtenstein, Monaco, San Marino, Serbia, Switzerland and Albania may also enter with a valid national ID card. Proof of 150 KM per day of stay may be requested at the border.",
+      "sourceIds": [
+        "mvp-country-pages",
+        "mvp-vize",
+        "sps-entry"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (90 days in any 180)",
+      "nationalities": [
+        "DM",
+        "GD",
+        "GE",
+        "KI",
+        "CO",
+        "CN",
+        "MH",
+        "FM",
+        "MD",
+        "PW",
+        "PE",
+        "WS",
+        "MK",
+        "LC",
+        "VA",
+        "VC",
+        "TL",
+        "TO",
+        "TT",
+        "TV",
+        "AE",
+        "IE",
+        "SB",
+        "VU",
+        "TR"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days in any 180-day period (rolling)",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport. China: People's Republic of China ordinary passports only. UAE: passport must be valid at least 6 months. North Macedonia and Vatican City citizens may also use a national ID card.",
+      "sourceIds": [
+        "mvp-country-pages",
+        "mvp-vize",
+        "tr-mfa"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (90 days, bilateral)",
+      "nationalities": [
+        "BR",
+        "MY",
+        "HK",
+        "MO"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days. Brazil: no more than 180 days in total per year from first entry.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport. Hong Kong SAR and Macao SAR passports only.",
+      "sourceIds": [
+        "mvp-country-pages",
+        "hk-gov-2009",
+        "mo-gov"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (30 days in 60)",
+      "nationalities": [
+        "RU",
+        "UA"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days in total within each 60-day period from first entry",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport. Bilateral agreements with Russia (in force since 20 October 2013) and Ukraine.",
+      "sourceIds": [
+        "mvp-country-pages"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Taiwan, 90 days)",
+      "nationalities": [
+        "TW"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days within 6 months (secondary source)",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "No official Bosnian or Taiwanese page could be opened to confirm this. See caveats.",
+      "sourceIds": [
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "mvp-vize",
+      "title": "Vize",
+      "publisher": "Ministry of Foreign Affairs of Bosnia and Herzegovina",
+      "url": "https://www.mvp.gov.ba/bs/vize",
+      "excerpt": "Citizens of EU member states, Schengen states, Andorra, Montenegro, Liechtenstein, Monaco, San Marino, Serbia, the Holy See, Switzerland, North Macedonia and Albania may enter with a passport or a valid ID card. Minimum funds are 150.00 KM per day of intended stay.",
+      "official": true
+    },
+    {
+      "id": "mvp-country-pages",
+      "title": "Vize: per-country pages (193 countries, e.g. Afganistan, Ruska Federacija, Ukrajina, Kina)",
+      "publisher": "Ministry of Foreign Affairs of Bosnia and Herzegovina",
+      "url": "https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_639082935039597309",
+      "excerpt": "Each country page states either 'Državljani X izuzeti su od viznog režima ... do 90 dana, u periodu od šest mjeseci', or '... do 90 dana u bilo kojem periodu od 180 dana', or 'potrebna je viza'. Russia: 30 days within every 60 days. Ukraine: 30 days within two months. Bahrain, Oman and Saudi Arabia: visa-free only from 01.06.2026 to 30.09.2026 (Council of Ministers decision of 15.04.2026).",
+      "official": true
+    },
+    {
+      "id": "mvp-visa-c",
+      "title": "Viza C (kratkoročna viza)",
+      "publisher": "Ministry of Foreign Affairs of Bosnia and Herzegovina",
+      "url": "https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_639131368292498394",
+      "excerpt": "Allows stays of up to 90 days in any 180-day period. Documents must be submitted in person: passport valid 3 months beyond the visa, application form, invitation letter or tourist voucher, photo 35x45, travel health insurance, proof of means of travel, fee. Apply no earlier than 90 and no later than 7 days before travel. The fee cannot be paid in cash.",
+      "official": true
+    },
+    {
+      "id": "sps-entry",
+      "title": "Ulazak stranaca u BiH",
+      "publisher": "Service for Foreigners' Affairs (Služba za poslove sa strancima)",
+      "url": "https://sps.gov.ba/informacije-za-strance/ulazak-stranaca-u-bih/",
+      "excerpt": "A foreigner must obtain a visa before arriving at the border, and the passport must be valid 3 months beyond the visa. Exceptionally, a border visa (Visa C, single entry, up to 15 days) can be issued at the Sarajevo, Banja Luka, Tuzla and Mostar airports and at listed land crossings, for an administrative fee of 100.00 KM.",
+      "official": true
+    },
+    {
+      "id": "zakon-takse",
+      "title": "Zakon o administrativnim taksama, Tarifni broj 31",
+      "publisher": "Paragraf (legal text of the BiH Law on Administrative Fees)",
+      "url": "https://www.paragraf.ba/propisi/bih/zakon-o-administrativnim-taksama.html",
+      "excerpt": "Issuing a short-stay visa (Visa C) or an airport transit visa (Visa A) costs 60 EUR. A long-stay visa (Visa D) costs 95 EUR.",
+      "official": false
+    },
+    {
+      "id": "dkp-chicago-fees",
+      "title": "Cjenovnik usluga u DKP, February 2026",
+      "publisher": "Consulate General of Bosnia and Herzegovina in Chicago (MVP BiH)",
+      "url": "https://cgbhchicago.com/wp-content/uploads/2026/02/Cjenovnik-usluga-u-DKP-FEBRUAR-2026.pdf",
+      "excerpt": "Short-stay visa up to 90 days (Visa C) or Visa A: USD 72.00 plus USD 20.00 delivery, USD 92.00 in total. Price list in force from 11.02.2026.",
+      "official": true
+    },
+    {
+      "id": "tr-mfa",
+      "title": "Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "publisher": "Ministry of Foreign Affairs of Türkiye",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "excerpt": "Bosnia-Herzegovina: ordinary passport holders are visa-exempt as long as they do not exceed 90 days within 180 days.",
+      "official": true
+    },
+    {
+      "id": "hk-gov-2009",
+      "title": "Bosnia and Herzegovina grants visa-free access to HKSAR passport holders",
+      "publisher": "Hong Kong SAR Government (info.gov.hk)",
+      "url": "https://www.info.gov.hk/gia/general/200901/22/P200901220220.htm",
+      "excerpt": "Bosnia and Herzegovina has agreed to grant visa-free access to HKSAR passport holders for a stay of up to 90 days (22 January 2009).",
+      "official": true
+    },
+    {
+      "id": "mo-gov",
+      "title": "Macao SAR passport visa exemption, Bosnia and Herzegovina",
+      "publisher": "Macao SAR Government (gov.mo)",
+      "url": "https://www.gov.mo/en/?p=46220",
+      "excerpt": "Macao SAR passport holders are exempted from visa requirements when entering Bosnia and Herzegovina for a stay of maximum 90 days. The Macao Yearbook 2025 also lists BiH at 90 days.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Bosnia and Herzegovina",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Bosnia_and_Herzegovina",
+      "excerpt": "Lists Taiwan, Hong Kong and Macau as visa-free for 90 days within 6 months, and Russia and Ukraine for 30 days within 60. Holders of a valid multiple-entry visa or residence permit from Schengen states, Cyprus, Ireland and the US (and others) may enter without a visa for up to 30 days. This does not apply to Kosovo passports.",
+      "official": false
+    },
+    {
+      "id": "rfe-2026-01",
+      "title": "BiH će do kraja godine uvesti vize jednoj zemlji (26 January 2026)",
+      "publisher": "Radio Slobodna Evropa",
+      "url": "https://www.slobodnaevropa.org/a/33659617.html",
+      "excerpt": "Foreign Minister Konaković said BiH will introduce visas for one country by the end of 2026. Visa-free entry currently applies to Azerbaijan, China, Qatar, Russia, Turkey, Kuwait and Vanuatu, which need a visa for the EU. The EC warned that Growth Plan funds are at risk if no visa-free regime is ended by December 2026.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Announced but not yet in force: BiH has committed to the EU to end visa-free entry for at least one third country per year in 2025-2027, with a December 2026 deadline. The candidates are Azerbaijan, China, Qatar, Kuwait, Russia, Turkey and Vanuatu. Foreign Minister Konaković said on 26 January 2026 that visas would be introduced for one country by the end of 2026. No Council of Ministers decision doing this was found as of 27 November 2026, and an Avaz report from early November 2026 says Vanuatu is still visa-free. Re-check AZ, CN, QA, KW, RU, TR and VU in December 2026.",
+    "Seasonal exemption not in force on 2026-11-27: under a Council of Ministers decision of 15 April 2026, citizens of Saudi Arabia (SA), Bahrain (BH) and Oman (OM) with ordinary passports were visa-free from 1 June to 30 September 2026, for up to 30 days per news reports. Outside that window they need a visa. The rule is reported to recur every summer until amended.",
+    "Visa holders: per Wikipedia and a 2017 amendment to the Decision on Visas reported by secondary sources, nationals who would otherwise need a visa can enter without one if they hold a valid multiple-entry visa or residence permit from a Schengen or EU state or the US (Wikipedia also lists Cyprus, Ireland, Monaco and some neighbours' residence permits). Stays are limited to 30 days per entry and 90 days in 180, and the rule excludes Kosovo passports. The current official wording could not be opened, so this route is not included as a group.",
+    "Border visa: in exceptional cases only, the border police can issue a single-entry Visa C for up to 15 days, for a 100 KM (about 60 USD) fee, at the Sarajevo, Banja Luka, Tuzla and Mostar airports and listed land crossings. This is not a routine visa-on-arrival route, so travellers should not rely on it.",
+    "Bahamas (BS): Wikipedia lists Bahamas as visa-free, but the official MFA country page says Bahamian citizens need a visa. The official page was followed, so BS is not in any visa-free group.",
+    "Taiwan (TW): visa-free for 90 days per Wikipedia and third-party sites only. No official Bosnian or Taiwanese page could be opened to confirm it.",
+    "Turkey (TR), Hong Kong (HK) and Macao (MO) have no Bosnian MFA country page. They are confirmed through the Turkish MFA and the Hong Kong and Macao governments (reciprocal-arrangement statements), and the Hong Kong statement dates from 2009.",
+    "Stay-rule wording differs between MFA country pages: some say '90 days within 6 months from first entry' and others '90 days in any 180-day period'. The groups follow each page's wording. The Visa C page uses the rolling 90/180 rule.",
+    "Kosovo (XK) passport holders need a visa under a special procedure (the Uputstvo for Kosovo citizens). The MFA page for Albania notes that the BiH embassy in Tirana issues visas to holders of Kosovo/UNMIK travel documents.",
+    "Visa issuance was delayed by a biometric system failure in June 2026. The Ministry of Security reported it back in operation on 12 June 2026.",
+    "The Visa C fee is fixed in law at 60 EUR but charged in local currency by each mission, sometimes with a delivery charge (e.g. USD 72 + USD 20 in Chicago). The USD figure is approximate.",
+    "Diplomatic and official passports have separate exemptions (e.g. Iran, Cuba, Indonesia, Algeria). This dataset covers ordinary passports only.",
+    "Gibraltar's MFA page has no content."
+  ],
+  "confidence": "medium"
+}

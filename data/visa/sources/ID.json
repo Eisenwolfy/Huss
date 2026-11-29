@@ -1,0 +1,49 @@
+{
+  "id": "ID",
+  "name": "Indonesia visit visa rules (visa exemption, Visa on Arrival / e-VOA, C1 visit visa)",
+  "destinations": [
+    "ID"
+  ],
+  "pages": [
+    {
+      "id": "imigrasi-subject-lists",
+      "url": "https://www.imigrasi.go.id/wna/daftar-negara-voa-bvk-calling-visa",
+      "title": "Daftar Subjek VoA, BVK & Calling Visa",
+      "publisher": "Directorate General of Immigration, Republic of Indonesia (imigrasi.go.id)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "imigrasi-visa-index",
+      "url": "https://www.imigrasi.go.id/wna/daftar-negara-visa-on-arrival",
+      "title": "Daftar Negara Visa on Arrival / Daftar Visa Indonesia (visa index descriptions and fees)",
+      "publisher": "Directorate General of Immigration, Republic of Indonesia (imigrasi.go.id)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "imigrasi-b1",
+      "url": "https://imigrasi.go.id/wna/daftar-visa-indonesia/B1?lang=en-US",
+      "title": "B1 Visa on Arrival (Tourism)",
+      "publisher": "Directorate General of Immigration, Republic of Indonesia (imigrasi.go.id)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "imigrasi-c1",
+      "url": "https://imigrasi.go.id/wna/daftar-visa-indonesia/C1?lang=en-US",
+      "title": "C1 Tourism Visitor Visa",
+      "publisher": "Directorate General of Immigration, Republic of Indonesia (imigrasi.go.id)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "permen-10-2026",
+      "url": "https://peraturan.bpk.go.id/Download/416328/Permen_Nomor10_Tahun2026.pdf",
+      "title": "Peraturan Menteri Imigrasi dan Pemasyarakatan Nomor 10 Tahun 2026 tentang Penambahan Daftar Negara ... yang Diberikan Bebas Visa Kunjungan",
+      "publisher": "Ministry of Immigration and Corrections, via BPK JDIH (peraturan.bpk.go.id)",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

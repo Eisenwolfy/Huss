@@ -1,0 +1,65 @@
+{
+  "id": "KH",
+  "name": "Cambodia visitor visa rules (visa exemption, e-Visa and visa on arrival)",
+  "destinations": [
+    "KH"
+  ],
+  "pages": [
+    {
+      "id": "evisa-tourist-visa",
+      "url": "https://www.evisa.gov.kh/information/tourist_visa/4",
+      "title": "Visa Type Information (Visa T / Visa E) - eVisa Kingdom of Cambodia",
+      "publisher": "Ministry of Foreign Affairs and International Cooperation, Cambodia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-home",
+      "url": "https://www.evisa.gov.kh/",
+      "title": "eVisa Kingdom of Cambodia (Official Government Website) - home",
+      "publisher": "Ministry of Foreign Affairs and International Cooperation, Cambodia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-news-fee",
+      "url": "https://www.evisa.gov.kh/news",
+      "title": "Latest News - Official price update for Cambodia e-Visa; Type E now available for all countries",
+      "publisher": "Ministry of Foreign Affairs and International Cooperation, Cambodia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-faq",
+      "url": "https://www.evisa.gov.kh/FAQ",
+      "title": "Frequently Asked Questions - eVisa Kingdom of Cambodia",
+      "publisher": "Ministry of Foreign Affairs and International Cooperation, Cambodia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "embassy-paris",
+      "url": "http://www.ambcambodgeparis.info/visas-cambodia-english-version",
+      "title": "Visas Cambodia (English version)",
+      "publisher": "Royal Embassy of Cambodia in France",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "embassy-uk-faq",
+      "url": "https://www.cambodiaembassyuk.org/faq/",
+      "title": "Frequently Asked Questions (visa exemption agreements table, updated 2019)",
+      "publisher": "Royal Embassy of Cambodia, London",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "maldives-mfa",
+      "url": "https://foreign.gov.mv/index.php/en/media-center/news/visa-exemption-for-maldivians-travelling-to-cambodia",
+      "title": "Visa exemption for Maldivians travelling to Cambodia",
+      "publisher": "Ministry of Foreign Affairs, Republic of Maldives",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

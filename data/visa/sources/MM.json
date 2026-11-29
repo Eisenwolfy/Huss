@@ -1,0 +1,145 @@
+{
+  "id": "MM",
+  "name": "Myanmar visitor entry rules",
+  "destinations": [
+    "MM"
+  ],
+  "pages": [
+    {
+      "id": "moht-evisa-notice",
+      "url": "https://tourism.gov.mm/en/e-visa",
+      "title": "eVisa Application / Notice to Tourist",
+      "publisher": "Ministry of Hotels and Tourism, Myanmar",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "moht-voa",
+      "url": "https://tourism.gov.mm/de/information-pages/visa-on-arrival",
+      "title": "Visa on Arrival",
+      "publisher": "Ministry of Hotels and Tourism, Myanmar",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "embassy-bsb-voa-jp-kr-mo",
+      "url": "https://myanmarbsb.org/_site/wp-content/uploads/2026/10/Visa-on-Arrival.pdf",
+      "title": "Visa on Arrival for Japan, Republic of Korea, Macau (SAR of China) Nationals (Effective 21-10-2026)",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Brasilia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "embassy-bsb-voa-hk",
+      "url": "https://myanmarbsb.org/_site/announcement-of-visa-on-arrival-for-tourists-from-hong-kong/",
+      "title": "Announcement of Visa on Arrival for Tourists From Hong Kong",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Brasilia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "embassy-bsb-voa-cn-in",
+      "url": "https://myanmarbsb.org/_site/wp-content/uploads/2026/09/Visa-on-Arrival-for-Chinese-and-Indian-Nationals.pdf",
+      "title": "Visa on Arrival for Chinese and Indian Nationals",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Brasilia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "embassy-bsb-belarus",
+      "url": "https://myanmarbsb.org/_site/announcement-on-visa-exemption-for-holders-of-valid-passports-from-myanmar-and-belarus/",
+      "title": "Announcement on visa exemption for holders of valid passports from Myanmar and Belarus",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Brasilia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-by-belarus",
+      "url": "https://vietnam.mfa.gov.by/en/embassy/news/c06c43f26a7f0237.html",
+      "title": "Belarus-Myanmar visa-free agreement",
+      "publisher": "Embassy of Belarus in Vietnam (Ministry of Foreign Affairs of Belarus)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "kdmid-russia",
+      "url": "https://www.kdmid.ru/docs/myanmar/information-about-the-country/",
+      "title": "Myanmar: information about the country",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of Russia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "embassy-bsb-malaysia",
+      "url": "https://myanmarbsb.org/_site/wp-content/uploads/2025/10/NV-54_46-11-4-2025.pdf",
+      "title": "Note No. 54/4611(4)(2025) on visa exemption for Malaysia",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Brasilia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "embassy-kuwait-evisa",
+      "url": "https://mekuwait.org/e-visa",
+      "title": "e-Visa",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Kuwait",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "embassy-ottawa-tourist",
+      "url": "https://meottawa.org/?p=367",
+      "title": "Tourist Visa",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Ottawa",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "MM",
+      "url": "http://{name}/",
+      "publisher": "Ministry of Foreign Affairs, Republic of the Union of Myanmar",
+      "template": {
+        "names": {
+          "AT": "www.myanmarembvienna.at",
+          "AU": "www.mecanberra.org",
+          "BD": "myanmarembassybd.blogspot.com",
+          "BE": "www.embassyofmyanmar.be",
+          "BN": "www.mebandarseribegawan.org",
+          "BR": "www.myanmarbsb.org",
+          "CA": "www.meottawa.org",
+          "CN": "www.myanmarembassy.com",
+          "CZ": "www.meprague.org",
+          "DE": "www.meberlin.com",
+          "EG": "www.mecairo.org",
+          "FR": "www.meparis.org",
+          "GB": "www.londonmyanmarembassy.com",
+          "HK": "www.myanmarconsulatehk.org",
+          "IL": "www.metelaviv.org",
+          "IN": "www.myanmedelhi.com",
+          "IT": "merome.org",
+          "JP": "www.myanmar-embassy-tokyo.net",
+          "KH": "www.mephnompenh.org",
+          "KR": "www.meseoul.org",
+          "KW": "www.mekuwait.org",
+          "LA": "myanmarembassy-vte.org",
+          "MY": "www.myanmarembassykl.org",
+          "NO": "meoslo.org",
+          "NP": "www.mekathmandu.org",
+          "PH": "www.memanila.org",
+          "PK": "www.me-islamabad.org",
+          "RS": "www.mebelgrade.org",
+          "RU": "www.memoscow.org",
+          "SA": "www.meriyadh.org",
+          "SG": "www.myanmarembassy.sg",
+          "TH": "mebangkok.org",
+          "US": "www.mewashingtondc.org",
+          "VN": "www.me-hanoi.org",
+          "ZA": "www.myanmarembassypretoria.com"
+        },
+        "gives": "site"
+      },
+      "note": "Every Myanmar embassy has its own unrelated domain, so each is written out; the source is the 'Myanmar Embassy Websites' <select> on https://www.mofa.gov.mm/ (option values are the sites, labels are 'ME, <CITY>'), the only place the ministry lists them."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "LA",
+  "name": "Laos entry and visa rules for tourists",
+  "destinations": [
+    "LA"
+  ],
+  "pages": [
+    {
+      "id": "lao-evisa-fee-api",
+      "url": "https://laoevisa.gov.la/fee-calculator",
+      "title": "Lao eVisa fee calculator (country list with stay days and visa-exempt flags; price for each country)",
+      "publisher": "Ministry of Foreign Affairs of Lao PDR, Consular Department (laoevisa.gov.la)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "lao-evisa-faq",
+      "url": "https://laoevisa.gov.la/faq",
+      "title": "Lao eVisa FAQ",
+      "publisher": "Ministry of Foreign Affairs of Lao PDR (laoevisa.gov.la)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "lao-evisa-info",
+      "url": "https://laoevisa.gov.la/info",
+      "title": "Lao eVisa Information",
+      "publisher": "Ministry of Foreign Affairs of Lao PDR (laoevisa.gov.la)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "lao-immigration-exemption-list",
+      "url": "https://immigration.gov.la/en/visas",
+      "title": "List of countries having reached unilateral and bilateral visa exemption agreement with Laos (Exemption Visa page)",
+      "publisher": "Department of Immigration, Lao PDR (immigration.gov.la)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "lao-immigration-checkpoints",
+      "url": "https://immigration.gov.la/en/checkpoints/country",
+      "title": "Lao international checkpoints (visa and e-visa availability)",
+      "publisher": "Department of Immigration, Lao PDR (api.immigration.gov.la)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "belarus-mfa-laos",
+      "url": "https://vietnam.mfa.gov.by/en/embassy/news/aa17eb4f70c33738.html",
+      "title": "Agreement on visa exemption between Belarus and Laos",
+      "publisher": "Embassy of the Republic of Belarus in Vietnam (Belarus MFA)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "tourismlaos-timor-leste",
+      "url": "https://www.tourismlaos.org/2025/09/24/laos-timor-leste-implement-30-day-visa-free-travel/",
+      "title": "Laos, Timor-Leste Implement 30-Day Visa-Free Travel",
+      "publisher": "Lao Ministry of Information, Culture and Tourism (tourismlaos.org)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "tourismlaos-voa-fees",
+      "url": "https://www.tourismlaos.org/2022/06/16/laos-announces-updated-tourist-visa-fees/",
+      "title": "Laos Announces Updated Tourist Visa Fees",
+      "publisher": "Lao Ministry of Information, Culture and Tourism (tourismlaos.org)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "lao-embassy-us-visa",
+      "url": "https://www.laoembassy.com/visa/",
+      "title": "Lao Visa",
+      "publisher": "Embassy of the Lao PDR, Washington DC",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

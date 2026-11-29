@@ -1,0 +1,223 @@
+{
+  "id": "BD",
+  "destinations": [
+    "BD"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Bangladesh visa and visa-on-arrival rules",
+  "summary": "Bangladesh requires a visa from almost all foreign visitors. Citizens of the UK, EU/EFTA countries, the US, Canada, Australia, New Zealand, Russia, China, Japan, Singapore, Malaysia, South Korea, the Gulf states, Egypt, Turkey, Brunei and Indonesia can get a 30-day single-entry visa on arrival, mainly at Dhaka airport. It costs about USD 50–51 in cash, is issued at the immigration officer's discretion, and the online pre-application should be filed at least 72 hours ahead. Everyone else applies in advance for a tourist visa at a Bangladesh embassy or high commission, starting with the online form at visa.gov.bd. The fee depends on nationality (reciprocity).",
+  "visa": {
+    "name": "Tourist visa (applied for at a Bangladesh mission)",
+    "feeAmount": 0,
+    "feeCurrency": "USD",
+    "feeUsd": 0,
+    "feeKnown": false,
+    "processingDays": 10,
+    "processingNote": "Visa fees are set by reciprocity with the applicant's country, so there is no single fee. For example, the London High Commission lists GBP 146 for US citizens, GBP 105 for UK citizens and GBP 60 for German citizens, while Indian and Japanese citizens pay nothing. London says standard processing takes at least 7 working days and advises not to buy tickets before the visa is issued.",
+    "maxStayDays": 90,
+    "stayRule": "Up to 3 months, single entry; validity counts from the date of issue. An extension of up to 1 month is possible from the Department of Immigration and Passports in Dhaka.",
+    "applyUrl": "https://www.visa.gov.bd/",
+    "applyAt": "The Bangladesh embassy, high commission or consulate for the applicant's place of residence, after filling in the online visa application form on visa.gov.bd (handwritten forms are not accepted).",
+    "documents": [
+      "Printed, signed online visa application form (visa.gov.bd)",
+      "Two recent colour passport photos with white background",
+      "Original passport valid at least 6 months, plus copy of photo page",
+      "Proof of legal residence in the country of application if not a citizen of it (residence permit or visa)",
+      "Invitation letter from a Bangladeshi citizen or organisation (with their passport/NID copy) or hotel booking confirmation",
+      "Proof of funds, e.g. last three months' bank statements or payslips",
+      "Flight reservation (if possible)"
+    ],
+    "passportValidity": "At least 6 months' validity when applying, with at least two blank pages; passport must not be damaged or tampered with."
+  },
+  "groups": [
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visa on arrival",
+      "nationalities": [
+        "GB",
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "IS",
+        "LI",
+        "NO",
+        "CH",
+        "US",
+        "CA",
+        "AU",
+        "NZ",
+        "RU",
+        "CN",
+        "JP",
+        "SG",
+        "MY",
+        "KR",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM",
+        "BH",
+        "EG",
+        "TR",
+        "BN",
+        "ID"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Maximum 30 days, single entry; enter and leave through the same port. An extension can be requested from the Department of Immigration and Passports in Dhaka.",
+      "feeUsd": 51,
+      "feeKnown": true,
+      "processingDays": 3,
+      "applyUrl": "https://voa.specialbranch.gov.bd/",
+      "needsOtherVisa": false,
+      "conditions": "Only for tourism, business, investment or government work. Issued at the immigration officer's discretion, mainly at Hazrat Shahjalal International Airport, Dhaka. The Special Branch portal says the online VOA application must be submitted at least 72 hours before arrival; print the acknowledgement. Fee is USD 50 plus processing (about USD 51 in total), cash only (USD, EUR or GBP), paid at the Sonali Bank counter. Bring a return or onward ticket, a hotel booking or host details, and at least USD 500 in cash or a credit card. Passport must be valid 6 months.",
+      "sourceIds": [
+        "sb-voa-info",
+        "sb-voa-instructions",
+        "bhc-london-voa",
+        "wiki-bd"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visa on arrival (reciprocal, Bhutan and Maldives)",
+      "nationalities": [
+        "BT",
+        "MV"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Normally up to 30 days, at the immigration officer's discretion (Maldivian guidance mentions 30–90 days).",
+      "feeUsd": 0,
+      "feeKnown": false,
+      "processingDays": 0,
+      "applyUrl": "https://voa.specialbranch.gov.bd/",
+      "needsOtherVisa": false,
+      "conditions": "Bangladesh grants VOA to nationals of countries that give VOA or landing permits to Bangladeshis. Bhutan's foreign ministry confirmed in January 2026 that Bhutanese passport holders may continue to use VOA, carrying accommodation details and a return air ticket. Issued at the immigration officer's discretion. Secondary sources list these two nationalities as visa-free for 90 days instead.",
+      "sourceIds": [
+        "sb-voa-info",
+        "bt-mfa-advisory",
+        "mv-mfa-visa",
+        "unb-bhutan-voa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sb-voa-info",
+      "title": "Visa on Arrival (VOA) in Bangladesh",
+      "publisher": "Special Branch, Bangladesh Police (Ministry of Home Affairs)",
+      "url": "https://voa.specialbranch.gov.bd/public/voa-info.html",
+      "excerpt": "Visitors from countries where Bangladesh does not have an Embassy or Mission, and from nations that issue Landing Permits (LP) or Visa on Arrival (VOA) to Bangladeshi travelers, are eligible... Maximum 30 days, single entry... citizens of the above-mentioned European countries and United States, Canada, Australia, New Zealand, the Russian Federation, China, Japan, Singapore, Malaysia, South Korea, the United Arab Emirates, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, Egypt, Turkey, Brunei, Indonesia... Minimum USD 500 in cash or a credit card... Return ticket.",
+      "official": true
+    },
+    {
+      "id": "sb-voa-instructions",
+      "title": "Visa on Arrival (VOA) General Instructions and application portal",
+      "publisher": "Special Branch, Bangladesh Police",
+      "url": "https://voa.specialbranch.gov.bd/public/voa-instructions.html",
+      "excerpt": "Citizens coming from The US, Canada, Australia, New Zealand, Russian Federation, China, Japan, Singapore, Malaysia, South Korea, UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, Egypt, Turkey, Brunei, Indonesia, and European countries ... for tourism, trade, investment, or a government job may get a visa on arrival... valid for a stay of a maximum of 30 days... Pay a visa fee USD 50 (excluding processing fees) ... SONALI BANK. Portal home: 'For Visa on Arrival, application must be submitted at least 72 hours in advance.'",
+      "official": true
+    },
+    {
+      "id": "bhc-london-voa",
+      "title": "Visa on Arrival (VOA) & Transit Visa",
+      "publisher": "Bangladesh High Commission, London",
+      "url": "https://bhclondon.org.uk/visa-on-arrival",
+      "excerpt": "Visa on arrival is for maximum 30 days... available ... if the person is from the following country group: UK and Any country from Europe, USA, Canada, Australia, New Zealand, Russia, China, Japan, Singapore, Malaysia, South Korea, UAE, KSA, Qatar, Kuwait, Oman, Bahrain, Egypt, Turkey, And Brunei... Visa fee is 50 Dollar... in cash... minimum US$ 500.00... return ticket.",
+      "official": true
+    },
+    {
+      "id": "bhc-london-tourist",
+      "title": "Tourist Visa",
+      "publisher": "Bangladesh High Commission, London",
+      "url": "https://bhclondon.org.uk/tourist-visa",
+      "excerpt": "A tourist visa may be issued for maximum three (03) months duration with single entry... Extension up to one (01) months could be obtained from DIP in Dhaka... Visa fees are determined on the basis of reciprocity... Original Passport (valid at least for six months)... Standard time to process ... at least seven (07) working days.",
+      "official": true
+    },
+    {
+      "id": "bhc-london-visa",
+      "title": "Visa (general information)",
+      "publisher": "Bangladesh High Commission, London",
+      "url": "https://bhclondon.org.uk/visa",
+      "excerpt": "Foreign nationals require a valid visa to enter Bangladesh... the validity of Passport should be at least 6 months. The passport must have at least two blank pages.",
+      "official": true
+    },
+    {
+      "id": "bt-mfa-advisory",
+      "title": "Travel Advisory (14 January 2026) and follow-up on Bangladesh visa on arrival",
+      "publisher": "Ministry of Foreign Affairs and External Trade, Bhutan",
+      "url": "https://www.mfa.gov.bt/travel-advisory-17/",
+      "excerpt": "Bangladesh has suspended its 'Visa on Arrival' facility for all eligible countries, including Bhutan, with effect from 15 January 2026 to 15 February 2026. A later notice (reported by UNB) said Bhutanese passport holders may continue to avail the Visa-on-arrival facility, carrying accommodation details and a return air ticket.",
+      "official": true
+    },
+    {
+      "id": "mv-mfa-visa",
+      "title": "Visa Information – Bangladesh (for Maldivians)",
+      "publisher": "Ministry of Foreign Affairs, Maldives",
+      "url": "https://foreign.gov.mv/index.php/en/consular/for-maldivian/visa-information/visa/bangladesh",
+      "excerpt": "(Seen only as a search snippet; the page blocked direct access.) On-arrival visas are given at Hazrat Shahjalal International Airport, usually valid 30 to 90 days at immigration's discretion.",
+      "official": true
+    },
+    {
+      "id": "unb-bhutan-voa",
+      "title": "Bhutan among eligible countries as Bangladesh continues visa-on-arrival facility",
+      "publisher": "United News of Bangladesh",
+      "url": "https://unb.com.bd/category/Bangladesh/bhutan-among-eligible-countries-as-bangladesh-continues-visa-on-arrival-facility/177814",
+      "excerpt": "Bangladesh will continue offering visa-on-arrival to all eligible countries, including Bhutan... travellers must carry proof of accommodation and a return air ticket.",
+      "official": false
+    },
+    {
+      "id": "wiki-bd",
+      "title": "Visa policy of Bangladesh",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Bangladesh",
+      "excerpt": "VOA (per Timatic): all EU member states, Australia, Bahrain, Brunei, Canada, China, Iceland, Indonesia, Japan, Kuwait, Liechtenstein, Malaysia, New Zealand, Norway, Oman, Qatar, Russia, Saudi Arabia, Singapore, South Korea, Switzerland, Turkey, UAE, UK, US; 51 USD or EUR 51, cash; 30 days single entry, extendable 30 days. Visa-exempt 90 days (ordinary passports): Barbados, Bhutan, Botswana, Burkina Faso, Fiji, Gabon, Gambia, Ghana, Grenada, Guinea, Guinea-Bissau, Jamaica, Lesotho, Malawi, Maldives, Papua New Guinea, Saint Kitts and Nevis, Samoa, Seychelles, Sierra Leone, Tanzania, Tonga, Zambia.",
+      "official": false
+    },
+    {
+      "id": "fe-voa-suspension",
+      "title": "Bangladesh suspends visa on arrival for all countries until Feb 15",
+      "publisher": "The Financial Express (Bangladesh)",
+      "url": "https://thefinancialexpress.com.bd/national/bangladesh-suspends-visa-on-arrival-for-all-countries-until-feb-15",
+      "excerpt": "On-arrival visas suspended for all eligible countries from 15 January to 15 February 2026 around the 12 February national election.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Wikipedia, citing IATA Timatic, lists 23 nationalities as visa-free for 90 days with ordinary passports: Barbados, Bhutan, Botswana, Burkina Faso, Fiji, Gabon, Gambia, Ghana, Grenada, Guinea, Guinea-Bissau, Jamaica, Lesotho, Malawi, Maldives, Papua New Guinea, Saint Kitts and Nevis, Samoa, Seychelles, Sierra Leone, Tanzania, Tonga and Zambia. No Bangladeshi government source confirming this list could be found. The official foreign-ministry pages of Bhutan and the Maldives describe a visa on arrival rather than visa-free entry, and the visa-exemption agreements found (Gambia 2025, Botswana and others) cover only diplomatic and official passports. So no visa-free group is reported. These nationals are shown as needing a visa, apart from Bhutan and the Maldives, which are in the visa-on-arrival group. Confirm with a Bangladesh mission before relying on visa-free entry.",
+    "Visa-on-arrival eligibility for 'European countries' is not spelled out in official sources. The group lists the EU-27, Iceland, Liechtenstein, Norway, Switzerland and the UK, matching Timatic. Other European passports (for example Andorra, Monaco, San Marino, Ukraine, Serbia, Albania, Bosnia, North Macedonia, Montenegro, Moldova, Belarus, Kosovo) may also qualify under the 'any country from Europe' wording but were left out because this could not be confirmed.",
+    "Indonesia appears on the Special Branch VOA list but not on the London High Commission list. One secondary source says Indonesians get the VOA free of charge; this could not be confirmed.",
+    "The visa-on-arrival fee is given as USD 50 (Special Branch: 'excluding processing fees' or 'as decided by the authority'; London High Commission: 50 dollars). Wikipedia and Timatic give USD/EUR 51 including taxes. USD 51 is used here.",
+    "The Special Branch portal says an online visa-on-arrival application must be submitted at least 72 hours before arrival (the online service was launched 13 February 2025). Whether travellers without a pre-application are turned away at the counter was not confirmed.",
+    "Bangladesh suspended visa on arrival for all countries from 15 January to 15 February 2026 for the national election. Later reports say the facility continued or resumed. A Home Ministry circular of 12 January 2026 told officers to check purpose, sponsor, accommodation and return ticket strictly. VOA has been suspended or restricted before (COVID era, 2022), so its status can change at short notice.",
+    "Visa on arrival is always at the immigration officer's discretion. Travellers who also need to visit by land, or by train (which Wikipedia says is excluded), should get a visa in advance.",
+    "Israeli passport holders are refused entry and transit (Wikipedia/Timatic); not confirmed from an official Bangladeshi page.",
+    "Foreign nationals of Bangladeshi origin, their spouses and children can get a 'No Visa Required' (NVR) endorsement instead of a visa. This is not a nationality-based route and is not modelled as a group.",
+    "Tourist visa fees differ by nationality (reciprocity), so no single fee is given. The processing time of at least 7 working days is from the London High Commission and differs between missions."
+  ],
+  "confidence": "low"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "AE",
+  "name": "UAE entry rules for visitors (visa exemption, visa on arrival and tourist visa)",
+  "destinations": [
+    "AE"
+  ],
+  "pages": [
+    {
+      "id": "mofa-visa-exemptions",
+      "url": "https://www.mofa.gov.ae/en-US/Visa-Exemptions-For-Non-Citizen",
+      "title": "Visa information to enter the country (Visa Exemptions For Non Citizen)",
+      "publisher": "UAE Ministry of Foreign Affairs",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mofa-voa-six-countries-2026",
+      "url": "https://www.mofa.gov.ae/en/mediahub/news/2026/6/25/uae-grants-visa-on-arrival",
+      "title": "UAE Grants Visa on Arrival to Nationals of Six Countries Residing Outside Their Home Countries (25/6/2026)",
+      "publisher": "UAE Ministry of Foreign Affairs",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gdrfa-tourist-visa",
+      "url": "https://gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8",
+      "title": "Issuance of a single-entry tourist visa",
+      "publisher": "General Directorate of Residency and Foreigners Affairs Dubai (GDRFA)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "moldova-mfa-visa-regime",
+      "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova",
+      "title": "Regimul de vize pentru cetatenii Republicii Moldova",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Moldova",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

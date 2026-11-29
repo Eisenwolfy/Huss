@@ -1,0 +1,243 @@
+{
+  "id": "MX",
+  "destinations": [
+    "MX"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "Mexico visitor entry rules (visitante sin permiso para realizar actividades remuneradas)",
+  "summary": "Ordinary-passport holders of 63 countries and regions do not need a visa, including the EU and EFTA states, the UK, the US, Canada, Japan, South Korea, Australia, Hong Kong, Macao and several Latin American countries. They can visit for up to 180 days, and the immigration officer sets the actual number of days on arrival. Russian, Turkish and Ukrainian citizens flying in can use the free INM electronic authorisation (SAE), and Brazilians flying in can buy a single-entry SRE e-visa for USD 10. Everyone else needs a consular visitor visa unless they hold a valid US, Canadian, UK, Japanese or Schengen visa, or permanent residence in one of those countries or in Chile, Colombia or Peru.",
+  "visa": {
+    "name": "Visa de visitante sin permiso para realizar actividades remuneradas (visitor visa without permission to work)",
+    "feeAmount": 56,
+    "feeCurrency": "USD",
+    "feeUsd": 56,
+    "processingDays": 14,
+    "processingNote": "The 25 July 2025 visa guidelines (DOF) give a decision time of up to 10 business days. Consulates usually take the fee in cash at the interview and do not refund it if the visa is refused. The long-duration visitor visa costs USD 54.",
+    "maxStayDays": 180,
+    "stayRule": "Up to 180 days per entry. The officer at the port of entry sets the stay, which cannot exceed 180 days and cannot be extended inside Mexico. The visa is multiple-entry for its validity.",
+    "applyUrl": "https://citas.sre.gob.mx/",
+    "applyAt": "In person at a Mexican embassy or consulate, after booking through the SRE appointment system (MiConsulado / citas.sre.gob.mx). Fingerprints, photo and an interview are taken there.",
+    "documents": [
+      "Original passport or travel document that is valid and current",
+      "Visa application form, completed",
+      "Digital or printed face photograph as specified by the consulate",
+      "Proof of legal stay in the country of application, if the applicant is not a national of that country",
+      "Economic solvency, one of: income or pension above 220 UMA-days per month for the last 3 months plus at least 1 year of stable employment; or an average monthly bank or investment balance of 680 UMA-days over the last 3 months",
+      "Alternatively, property deeds held for at least 2 years plus employment or business documents, or an invitation letter from an organisation or institution (private inviters must prove solvency)",
+      "Payment of the consular fee",
+      "Applicants over 65 travelling as tourists, and immediate family of a person already holding a valid Mexican visa, are exempt from proving solvency"
+    ],
+    "passportValidity": "The passport must be valid and current for the whole stay. The 2025 visa guidelines set no fixed minimum of extra months and no blank-page rule. Airlines and consulates commonly ask for validity covering the entire trip.",
+    "feeKnown": true
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption",
+      "nationalities": [
+        "DE",
+        "AD",
+        "AR",
+        "AU",
+        "AT",
+        "BS",
+        "BB",
+        "BE",
+        "BZ",
+        "BO",
+        "BG",
+        "CA",
+        "CL",
+        "CY",
+        "CO",
+        "CR",
+        "HR",
+        "DK",
+        "AE",
+        "SK",
+        "SI",
+        "ES",
+        "US",
+        "EE",
+        "FI",
+        "FR",
+        "GR",
+        "HU",
+        "IE",
+        "IS",
+        "MH",
+        "IL",
+        "IT",
+        "JM",
+        "JP",
+        "LV",
+        "LI",
+        "LT",
+        "LU",
+        "MY",
+        "MT",
+        "FM",
+        "MC",
+        "NO",
+        "NZ",
+        "NL",
+        "PW",
+        "PA",
+        "PY",
+        "PL",
+        "PT",
+        "HK",
+        "MO",
+        "GB",
+        "CZ",
+        "KR",
+        "RO",
+        "SM",
+        "SG",
+        "SE",
+        "CH",
+        "TT",
+        "UY"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "Up to 180 days per visit for tourism, business, transit or other unpaid activities. The immigration officer sets the actual number of days, which is often fewer than 180.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport. No paid activity in Mexico. Entry is still at the immigration officer's discretion. Air arrivals pay the non-resident entry fee (DNR, MXN 983 in 2026), which is usually included in the airline ticket.",
+      "sourceIds": [
+        "inm-no-visa",
+        "inm-visa-required",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "eta",
+      "label": "Electronic Authorisation System (SAE / visa electrónica)",
+      "nationalities": [
+        "RU",
+        "TR",
+        "UA"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "Single entry by air. The officer sets the stay on arrival, up to 180 days.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "https://www.inm.gob.mx/sae/publico/solicitud.html",
+      "conditions": "Air arrivals only, on an airline that takes part in the SAE scheme. The authorisation is single-entry and must be printed and shown at check-in. INM says it is valid for 30 days from issue, while Ventanilla Única says 180. Land and sea arrivals need a consular visa.",
+      "sourceIds": [
+        "inm-sae",
+        "vu-evisa",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "entryBy": [
+        "air"
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "Electronic visa (visa electrónica) for Brazilian nationals",
+      "nationalities": [
+        "BR"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "One entry within 180 days of issue. Stays are up to 180 days without paid activity.",
+      "feeUsd": 10,
+      "processingDays": 0,
+      "applyUrl": "https://visaelectronica.sre.gob.mx/ingresar",
+      "conditions": "Air arrivals only, single entry. Each entry, including an airport transit, needs a new e-visa. In force since 5 February 2026. It does not replace the consular visa, which is still needed for land or sea arrival, multiple entries or a refused e-visa.",
+      "sourceIds": [
+        "sre-brazil-brochure",
+        "dof-lineamientos-2025",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "entryBy": [
+        "air"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "inm-no-visa",
+      "title": "Países y regiones que no requieren visa para viajar a México",
+      "publisher": "Instituto Nacional de Migración (INM)",
+      "url": "https://www.inm.gob.mx/gobmx/word/index.php/paises-no-requieren-visa-para-mexico/",
+      "excerpt": "The list is published as an infographic, 'PAÍSES Y REGIONES QUE NO REQUIEREN VISA' (page dated 1 March 2024). It names 63 countries and regions, from Alemania to Uruguay, including Hong Kong and Macao SAR, the United Kingdom, the Republic of Korea, Israel and the UAE.",
+      "official": true
+    },
+    {
+      "id": "inm-visa-required",
+      "title": "Países y regiones que requieren visa para viajar a México",
+      "publisher": "Instituto Nacional de Migración (INM)",
+      "url": "https://www.inm.gob.mx/gobmx/word/index.php/paises-requieren-visa-para-mexico/",
+      "excerpt": "Nationals of the listed countries need a visa for any entry. They may enter instead with a valid visa, or permanent residence, from Canada, the US, Japan, the UK or a Schengen state, or with permanent residence in a Pacific Alliance country (Chile, Colombia, Peru). The infographic lists Brazil, Ecuador, Peru, Venezuela, Russia, Turkey, Ukraine, China, India, Taiwan and others.",
+      "official": true
+    },
+    {
+      "id": "inm-sae",
+      "title": "Sistema de Autorización Electrónica (SAE)",
+      "publisher": "Instituto Nacional de Migración (INM), gob.mx",
+      "url": "https://www.gob.mx/inm/acciones-y-programas/sistema-de-autorizacion-electronica-sae",
+      "excerpt": "'Si eres ruso, turco o ucraniano y planeas viajar a México por avión'. The authorisation 'tiene una vigencia de 30 días a partir de su emisión y es válida por una sola entrada'. Land or sea entry needs a visa.",
+      "official": true
+    },
+    {
+      "id": "vu-evisa",
+      "title": "Obtener visa electrónica (Realizar visita temporal de negocios – Extranjero que requiere visa)",
+      "publisher": "Ventanilla Única, Gobierno de México",
+      "url": "https://ventanillaunica.economia.gob.mx/procedure/336/step/479?l=en",
+      "excerpt": "The electronic visa is available to nationals of Russia, Ukraine and Turkey. It is free, valid for 180 days from issue, single-entry and for air travel only. Processing is immediate, and applications go through inm.gob.mx/sae.",
+      "official": true
+    },
+    {
+      "id": "sre-brazil-brochure",
+      "title": "Visa electrónica para nacionales de Brasil (folleto)",
+      "publisher": "Embajada de México en Suiza, SRE",
+      "url": "https://embamex.sre.gob.mx/suiza/images/pdf/Formatos_Consulares/Folleto_Visa_Electronica_brasileos_ES_EN_FR_DE.pdf",
+      "excerpt": "Available exclusively to Brazilian nationals travelling by air for stays under 180 days, single entry. Done fully online, including payment, at https://visaelectronica.sre.gob.mx/ingresar. Valid up to 180 days, and each entry needs a new e-visa.",
+      "official": true
+    },
+    {
+      "id": "dof-lineamientos-2025",
+      "title": "Lineamientos generales para la expedición de visas (DOF 25/07/2025)",
+      "publisher": "Diario Oficial de la Federación",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5763837&fecha=25/07/2025",
+      "excerpt": "Visitor visa: stay set at entry, 'no podrá ser mayor a 180 días'. Processing up to 10 business days. Solvency is shown by income of 220 UMA-days per month or a balance of 680 UMA-days. Electronic visa: valid 180 days, single entry, 'No es válida para viajar vía terrestre o marítima', immediate processing.",
+      "official": true
+    },
+    {
+      "id": "lfd-2026-fees",
+      "title": "Tabla actualización derechos en dólares LFD 2026 (Anexo 1)",
+      "publisher": "Consulado General de México en San Diego, SRE",
+      "url": "https://consulmex.sre.gob.mx/sandiego/images/DSC25878-_Anexo_1_Tabla_actualizacin_derechos_dlares_LFD_2026.pdf",
+      "excerpt": "Art. 22 III d) 'recepción, estudio de la solicitud y, en su caso, la autorización y expedición de las visas ordinarias en pasaportes extranjeros' costs $56.00. Section f) visitor visa of long duration costs $54.00.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Mexico",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Mexico",
+      "excerpt": "Visa-free list matches the INM list for 180 days. SAE for Russia, Turkey and Ukraine is free, valid 30 days, air only. The Brazil e-visa costs USD 10, is valid 180 days, single entry. Peru's exemption was suspended 20 April 2024.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "The official INM country lists are infographic images on pages dated 1 March 2024. No newer official list was found. The two lists together cover all UN member states, and news searches turned up no new visa requirement imposed by Mexico between 2024 and November 2026.",
+    "Visa-required travellers do not need a Mexican visa if they hold a valid, original US, Canadian, UK, Japanese or Schengen visa (multiple-entry per most consulates), or permanent residence in those countries or in Chile, Colombia or Peru. This applies to stays under 180 days without paid work. It depends on the documents a person holds, not their nationality, so it is not modelled as a group. Temporary residence permits do not qualify.",
+    "Since 22 October 2023, nationals who need a visa for Mexico also need one to transit a Mexican airport.",
+    "For Russia, Turkey and Ukraine, official sources describe the free electronic authorisation in different ways. INM's SAE page says it is valid 30 days from issue, single entry, on participating airlines. Ventanilla Única calls it a 'visa electrónica', valid 180 days, through inm.gob.mx/sae. Some news reports from August 2025 describe a new SRE e-visa for these nationalities from 9 August 2025, possibly with a fee. The INM SAE route above is the one confirmed officially.",
+    "The Brazil e-visa fee of USD 10 comes from SRE consulate pages (Rio de Janeiro consulate, Embassy in Paraguay), seen only in search snippets because the SRE sites blocked automated access. Some media report it as free. The e-visa has been in force since 5 February 2026 under a DOF agreement published 11 September 2025.",
+    "Standard visa fee: USD 56 under LFD 2026 Art. 22 III d. Consulates may charge an equivalent in local currency. Some consulates (for example Atlanta) say nationals of El Salvador, Guatemala, Haiti, Honduras, Nicaragua, the Dominican Republic, Serbia and South Africa pay no visa fee under reciprocity. This was not confirmed on a central official page.",
+    "Kosovo (XK) is on neither INM list, and Mexico does not recognise Kosovo. Kosovo passport holders should check with a Mexican consulate. Taiwan (TW) and Palestine are on the visa-required list.",
+    "Peru's visa exemption was suspended on 20 April 2024 and Peru is on the visa-required list. Peruvian permanent residents of the countries listed above can still use the document-based exemption.",
+    "Air arrivals pay the non-resident entry fee (DNR, MXN 983 in 2026), usually included in the airline ticket. Land arrivals staying beyond the border zone pay it at the port of entry."
+  ],
+  "confidence": "medium"
+}

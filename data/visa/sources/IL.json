@@ -1,0 +1,60 @@
+{
+  "id": "IL",
+  "name": "Israel entry rules (ETA-IL and B/2 visitor visa)",
+  "destinations": [
+    "IL"
+  ],
+  "pages": [
+    {
+      "id": "piba-eta-data",
+      "url": "https://israel-entry.piba.gov.il/api/getalldata",
+      "title": "ETA-IL portal country data (api/getalldata, allcountry list)",
+      "publisher": "Population and Immigration Authority (PIBA), Israel",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "piba-eta-site",
+      "url": "https://israel-entry.piba.gov.il/",
+      "title": "Israel Entry - Official Visa Information & ETA-IL Application",
+      "publisher": "Population and Immigration Authority (PIBA), Israel",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "piba-faq",
+      "url": "https://israel-entry.piba.gov.il/api/getStaticData?type=faq",
+      "title": "ETA-IL and eVisa-B2 FAQ (api/getStaticData?type=faq)",
+      "publisher": "Population and Immigration Authority (PIBA), Israel",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "piba-form",
+      "url": "https://israel-entry.piba.gov.il/form/#/eligibilitynational",
+      "title": "ETA-IL / eVisa-B2 application form (validation messages)",
+      "publisher": "Population and Immigration Authority (PIBA), Israel",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "IL",
+      "url": "https://embassies.gov.il/{name}/en/services/foreign-citizens/entry-visa-visiting-or-touring-israel",
+      "publisher": "Ministry of Foreign Affairs of Israel",
+      "template": {
+        "names": {
+          "CN": "beijing",
+          "TR": "ankara",
+          "GB": "england",
+          "US": "usa",
+          "KR": "seoul",
+          "ZA": "southafrica"
+        },
+        "gives": "site"
+      },
+      "note": "Each mission is a section of embassies.gov.il keyed mostly by English country name, sometimes by city (beijing, ankara, seoul) or other words (england, usa); the visit-visa page has the same slug everywhere except where Drupal appended -0 (India)."
+    }
+  ]
+}

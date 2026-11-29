@@ -1,0 +1,153 @@
+{
+  "id": "PK",
+  "name": "Pakistan visitor visa rules (Pakistan Online Visa System)",
+  "destinations": [
+    "PK"
+  ],
+  "pages": [
+    {
+      "id": "moi-abolition-list",
+      "url": "https://mofa.gov.pk/tabs/higher-education-commission",
+      "title": "Travel Information: List of countries with whom Pakistan has visa abolition / exemption agreements (as on 02-02-2026)",
+      "publisher": "Ministry of Foreign Affairs / Ministry of Interior, Government of Pakistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mofa-gcc",
+      "url": "https://mofa.gov.pk/press-releases/gcc-citizens-now-enjoy-visa-free-travel-to-pakistan-for-business-and-tourism",
+      "title": "Exemption of Visa for GCC citizens",
+      "publisher": "Ministry of Foreign Affairs, Government of Pakistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mofa-washington-visa",
+      "url": "https://mofa.gov.pk/washington-visa",
+      "title": "Visa for Pakistan",
+      "publisher": "Embassy of Pakistan, Washington D.C.",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mofa-ankara-visa",
+      "url": "https://mofa.gov.pk/ankara-visa",
+      "title": "Pakistan Visa Services",
+      "publisher": "Embassy of Pakistan, Ankara",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mofa-fee-schedule",
+      "url": "https://mofa.gov.pk/visa-fee-schedule",
+      "title": "Visa Fee Schedule",
+      "publisher": "Ministry of Foreign Affairs, Government of Pakistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mofa-kabul-faq",
+      "url": "https://www.mofa.gov.pk/kabul-faqs",
+      "title": "Kabul FAQs",
+      "publisher": "Embassy of Pakistan, Kabul",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "fcdo-pakistan",
+      "url": "https://www.gov.uk/foreign-travel-advice/pakistan/entry-requirements",
+      "title": "Pakistan travel advice: Entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "PK",
+      "url": "https://mofa.gov.pk/{iso2}",
+      "publisher": "Ministry of Foreign Affairs, Government of Pakistan",
+      "template": {
+        "names": {
+          "CI": "abidjan",
+          "AE": "abu-dhabi",
+          "GH": "accra",
+          "DZ": "algiers",
+          "JO": "amman",
+          "TR": "ankara",
+          "TM": "ashgabat",
+          "GR": "athens",
+          "KZ": "astana",
+          "IQ": "baghdad",
+          "AZ": "baku",
+          "TH": "bangkok",
+          "LB": "beirut",
+          "RS": "belgrade-serbia",
+          "DE": "berlin",
+          "CH": "bern",
+          "KG": "bishkek",
+          "BR": "brasilia",
+          "BN": "brunei",
+          "BE": "brussels",
+          "HU": "budapest-hungary",
+          "AR": "buenos-aires",
+          "RO": "bucharest",
+          "EG": "cairo",
+          "DK": "copenhagen",
+          "SY": "damascus",
+          "SN": "dakar",
+          "TZ": "dar-es-salam",
+          "BD": "dhaka",
+          "DJ": "djibouti",
+          "QA": "doha",
+          "TJ": "dushanbe",
+          "VN": "hanoi",
+          "ZW": "harare",
+          "CU": "havana",
+          "AF": "kabul",
+          "UG": "kampala",
+          "RW": "kigali",
+          "MY": "kuala-lumpur",
+          "KW": "kuwait",
+          "UA": "kyiv",
+          "PT": "lisbon",
+          "ES": "madrid",
+          "BH": "manama",
+          "PH": "manila",
+          "MV": "male",
+          "MX": "mexico",
+          "BY": "minsk",
+          "RU": "moscow",
+          "OM": "muscat",
+          "KE": "nairobi",
+          "IN": "new-delhi",
+          "NE": "niamey",
+          "CA": "ottawa",
+          "FR": "paris",
+          "MU": "port-louis",
+          "KH": "phnom-penh",
+          "ZA": "pretoria",
+          "CZ": "prague",
+          "MA": "rabat",
+          "IT": "rome",
+          "BA": "sarajevo",
+          "KR": "seoul",
+          "SG": "singapore",
+          "BG": "sofia",
+          "SE": "stockholm",
+          "IR": "tehran",
+          "NL": "the-hague",
+          "JP": "tokyo",
+          "LY": "tripoli",
+          "TN": "tunis",
+          "US": "washington",
+          "AT": "vienna",
+          "PL": "warsaw",
+          "MM": "yangon"
+        },
+        "gives": "site"
+      },
+      "note": "City-keyed: names map a country to its embassy's slug on mofa.gov.pk (taken from https://mofa.gov.pk/overseas-missions); missions with their own website (NG, CN-Beijing, GB, SA, AU, ID, LK, NP, UZ, ET, IE, NO, NZ ...) are not covered."
+    }
+  ]
+}

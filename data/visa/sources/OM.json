@@ -1,0 +1,97 @@
+{
+  "id": "OM",
+  "name": "Oman short-stay entry rules (visa exemption and ROP eVisa)",
+  "destinations": [
+    "OM"
+  ],
+  "pages": [
+    {
+      "id": "mfa-entry-visas",
+      "url": "https://fm.gov.om/visitors/entry-visas/",
+      "title": "Entry Visas",
+      "publisher": "Ministry of Foreign Affairs, Sultanate of Oman",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-belarus",
+      "url": "https://fm.gov.om/en/39389/",
+      "title": "Mutual Visa Exemption between Oman and Belarus",
+      "publisher": "Ministry of Foreign Affairs, Sultanate of Oman",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-103-countries-2020",
+      "url": "https://archive.fm.gov.om/en/469/",
+      "title": "Oman to give visa-free 10-day entry to 103 countries",
+      "publisher": "Ministry of Foreign Affairs, Sultanate of Oman (archive)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-entry-visas-2",
+      "url": "https://www.fm.gov.om/en/visitors/entry-visas/",
+      "title": "Entry visas",
+      "publisher": "Ministry of Foreign Affairs, Sultanate of Oman",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-belarus-2",
+      "url": "https://www.fm.gov.om/en/39389/",
+      "title": "Mutual Visa Exemption between Oman and Belarus",
+      "publisher": "Ministry of Foreign Affairs, Sultanate of Oman",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-turkiye",
+      "url": "https://www.fm.gov.om/en/33835/",
+      "title": "Mutual visa exemption between Oman and Türkiye",
+      "publisher": "Ministry of Foreign Affairs, Sultanate of Oman",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-russia-notice",
+      "url": "https://www.fm.gov.om/en/24628/",
+      "title": "Notice on mutual visa-exemption agreement with Russian Federation",
+      "publisher": "Ministry of Foreign Affairs, Sultanate of Oman",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-russia-2026",
+      "url": "https://www.fm.gov.om/en/43732/",
+      "title": "Growth of economic relations between Oman and Russia",
+      "publisher": "Ministry of Foreign Affairs, Sultanate of Oman",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "govom-sponsored",
+      "url": "https://gov.om/en/w/get-sponsored-tourist-visa",
+      "title": "Get Sponsored Tourist Visa",
+      "publisher": "Gov.om (Royal Oman Police service)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "govom-one-year",
+      "url": "https://gov.om/en/w/get-one-year-tourist-visit-visa",
+      "title": "Get One Year Tourist Visit Visa",
+      "publisher": "Gov.om (Royal Oman Police service)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-free-14day-visa",
+      "url": "https://www.fm.gov.om/en/52262/",
+      "title": "Oman introduces free 14-day tourist visa",
+      "publisher": "Ministry of Foreign Affairs, Sultanate of Oman",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

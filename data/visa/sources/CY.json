@@ -1,0 +1,41 @@
+{
+  "id": "CY",
+  "name": "Cyprus national short-stay entry rules (EU member, outside Schengen)",
+  "destinations": [
+    "CY"
+  ],
+  "pages": [
+    {
+      "id": "cy-mfa-visas",
+      "url": "https://www.gov.cy/en/information/visas/",
+      "title": "Visas",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Cyprus (gov.cy)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "cy-mfa-annex1",
+      "url": "https://www.gov.cy/media/sites/19/2026/01/Annex-1_en.pdf",
+      "title": "Lists of third countries whose nationals must be in possession of a visa when crossing the external borders and of those whose nationals are exempt (Annex 1, uploaded January 2026)",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Cyprus (gov.cy)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "eu-etias",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en",
+      "title": "European Travel Information and Authorisation System (ETIAS)",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "CY",
+      "url": "https://www.gov.cy/mfa/en/diplomatic-missions-of-cyprus-abroad/embassies-and-consulates-by-country/",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Cyprus",
+      "note": "The list links each country to a ministry page that names the missions accredited there; missions' sites are on the same host under /mfa-embassy<city>/, /mfa-highcom<city>/ and /mfa-consgen<city>/."
+    }
+  ]
+}

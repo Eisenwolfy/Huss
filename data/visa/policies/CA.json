@@ -1,0 +1,249 @@
+{
+  "id": "CA",
+  "destinations": [
+    "CA"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "Canada visitor entry rules (visitor visa / eTA)",
+  "summary": "US citizens can visit Canada with no visa and no eTA. Citizens of about 53 visa-exempt countries and territories, including the EU, the UK, Australia and Japan, need a CAN$7 Electronic Travel Authorization (eTA) when they fly in. They need nothing extra when they arrive by land or sea, except by boat straight from Saint-Pierre-et-Miquelon. Citizens of 17 visa-required countries can use an eTA instead of a visa when flying, but only if they held a Canadian visa in the past 10 years or hold a valid US nonimmigrant visa. Everyone else, and all visa-required travellers arriving by land or sea, needs a visitor visa (temporary resident visa) in advance.",
+  "visa": {
+    "name": "Visitor visa (temporary resident visa, TRV)",
+    "feeAmount": 100,
+    "feeCurrency": "CAD",
+    "feeUsd": 72,
+    "processingDays": 30,
+    "processingNote": "IRCC does not publish one processing time. It depends on the country you apply from and is shown in IRCC's online processing-times tool. The 30 days given here is only a rough placeholder. A biometrics fee of CAN$85 per person (CAN$170 maximum per family) usually applies on top of the CAN$100 visa fee. You cannot travel until the visa has been placed in your passport.",
+    "maxStayDays": 180,
+    "stayRule": "Most visitors can stay up to 6 months per entry. The border officer may set a shorter or longer date in the passport. With no stamp, the limit is 6 months from entry or passport expiry, whichever comes first. The visa itself can be valid for up to 10 years, or until the passport or biometrics expire.",
+    "applyUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html",
+    "applyAt": "Online through the IRCC Portal or an IRCC secure account. Biometrics are given at a visa application centre. Paper applications are allowed only for people who cannot apply online, such as for a disability, or who travel on refugee, stateless or non-citizen travel documents.",
+    "documents": [
+      "Digital copy of a valid passport: biographical page and any pages with stamps or visas",
+      "Completed online application form, with the CAN$100 visa fee and CAN$85 biometrics fee paid",
+      "Biometrics (fingerprints and photo) at a visa application centre, if required",
+      "Proof of financial support (for example, 6 months of bank statements)",
+      "Travel history and travel itinerary (recommended)",
+      "Employment letter or other proof of ties to the home country (recommended)",
+      "Letter of invitation from a person or business in Canada and proof of relationship, if applicable",
+      "Letter authorizing a minor child to travel, if applicable",
+      "Any other documents on the personalized portal checklist or required by the local visa office"
+    ],
+    "passportValidity": "The passport should be valid for at least 6 months from the planned travel date. The visa will not be valid beyond the passport's expiry. IRCC states no blank-page rule.",
+    "feeKnown": true
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "No visa or eTA (US citizens)",
+      "nationalities": [
+        "US"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "Usually up to 6 months per entry, as decided by the border officer",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "A valid US passport is recommended. When not flying, other ID showing full name, date of birth and citizenship may be accepted.",
+      "sourceIds": [
+        "ircc-entry-reqs",
+        "ircc-eta-manual",
+        "ircc-about-visitor-visa"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "eta",
+      "label": "eTA (visa-exempt nationalities)",
+      "nationalities": [
+        "AD",
+        "AU",
+        "AT",
+        "BS",
+        "BB",
+        "BE",
+        "GB",
+        "BN",
+        "BG",
+        "CL",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HK",
+        "HU",
+        "IS",
+        "IE",
+        "IL",
+        "IT",
+        "JP",
+        "LV",
+        "LI",
+        "LT",
+        "LU",
+        "MT",
+        "MC",
+        "NL",
+        "NZ",
+        "NO",
+        "PG",
+        "PL",
+        "PT",
+        "QA",
+        "KR",
+        "RO",
+        "WS",
+        "SM",
+        "SG",
+        "SK",
+        "SI",
+        "SB",
+        "ES",
+        "SE",
+        "CH",
+        "TW",
+        "AE",
+        "VA"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "Usually up to 6 months per entry, as decided by the border officer. The eTA is valid for 5 years or until the passport expires, whichever comes first.",
+      "feeUsd": 5,
+      "processingDays": 0,
+      "applyUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html",
+      "conditions": "The eTA is needed only for arrival by air, or by boat directly from Saint-Pierre-et-Miquelon (cruise ships excepted). Arrival by car, bus, train or other boat needs no eTA. The fee is CAN$7. Most eTAs are approved within minutes, but some take up to 72 hours. Passport conditions: Romania, electronic passports only (other Romanian passports need a visa). Israel, national Israeli passport only (the Travel Document in Lieu of National Passport needs a visa). Taiwan, ordinary passport issued by the Ministry of Foreign Affairs that includes the personal identification number. Hong Kong, HKSAR passport. Vatican, a passport issued by the Vatican. GB covers British citizens, British Nationals (Overseas), British overseas citizens re-admissible to the UK, British subjects with right of abode in the UK, and British overseas territory citizens from Anguilla, Bermuda, BVI, Cayman Islands, Falklands, Gibraltar, Montserrat, Pitcairn, Saint Helena and Turks and Caicos. US lawful permanent residents are exempt from the eTA.",
+      "sourceIds": [
+        "ircc-entry-reqs",
+        "ircc-eta-apply",
+        "ircc-eta-manual"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "entryBy": [
+        "air",
+        "sea"
+      ]
+    },
+    {
+      "requirement": "eta",
+      "label": "eTA instead of a visa (conditional, eTA expansion)",
+      "nationalities": [
+        "AG",
+        "AR",
+        "BR",
+        "CR",
+        "ID",
+        "MY",
+        "MX",
+        "MA",
+        "PA",
+        "PH",
+        "KN",
+        "LC",
+        "VC",
+        "SC",
+        "TH",
+        "TT",
+        "UY"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "Usually up to 6 months per entry, as decided by the border officer. The eTA is valid for 5 years or until the passport expires, whichever comes first.",
+      "feeUsd": 5,
+      "processingDays": 0,
+      "applyUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html",
+      "conditions": "Air travel only. When applying, the traveller must either have held a Canadian temporary resident visa in the past 10 years or hold a valid US nonimmigrant visa. Travellers who meet neither condition, and anyone arriving by car, bus, train or boat (including cruise ships), need a visitor visa. The fee is CAN$7. Indonesia and Malaysia were added on 26 May 2026.",
+      "sourceIds": [
+        "ircc-entry-reqs",
+        "ircc-eta-manual",
+        "ircc-etax-2026"
+      ],
+      "needsOtherVisa": true,
+      "feeKnown": true,
+      "entryBy": [
+        "air"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ircc-entry-reqs",
+      "title": "Entry requirements by country or territory",
+      "publisher": "Immigration, Refugees and Citizenship Canada (Government of Canada)",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+      "excerpt": "Lists the visa-exempt countries that need an eTA to fly (from Andorra to Vatican City State, with passport notes for Israel, Romania, Taiwan and Vatican) and the 17 visa-required countries whose citizens may get an eTA if they fly and meet certain requirements. It says US citizens need neither a visa nor an eTA. Page modified 2026-11-23.",
+      "official": true
+    },
+    {
+      "id": "ircc-eta-apply",
+      "title": "Electronic Travel Authorization (eTA): How to apply",
+      "publisher": "Immigration, Refugees and Citizenship Canada",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html",
+      "excerpt": "It only costs CAN$7. Most applications are approved within minutes. If documents are needed, an email with instructions follows within 72 hours.",
+      "official": true
+    },
+    {
+      "id": "ircc-eta-manual",
+      "title": "Electronic travel authorization (program delivery instructions)",
+      "publisher": "Immigration, Refugees and Citizenship Canada",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/eta.html",
+      "excerpt": "Expansion-eligible nationals may apply for an eTA only when travelling by air, and only if they have held a Canadian TRV in the past 10 years or hold a valid US nonimmigrant visa. An eTA is valid for 5 years or until the passport expires. US citizens do not need an eTA. Page modified 2026-11-09.",
+      "official": true
+    },
+    {
+      "id": "ircc-etax-2026",
+      "title": "Program delivery update: Addition of countries to Electronic Travel Authorization Expansion (eTA-X) program",
+      "publisher": "Immigration, Refugees and Citizenship Canada",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/updates/2026-addition-countries-eta.html",
+      "excerpt": "Dated 26 May 2026. Canada has partially lifted the visa requirement for Indonesia and Malaysia. Their citizens can get an eTA for air travel if they held a Canadian TRV in the past 10 years or hold a valid US nonimmigrant visa.",
+      "official": true
+    },
+    {
+      "id": "ircc-apply-visa",
+      "title": "Apply for a visitor visa",
+      "publisher": "Immigration, Refugees and Citizenship Canada",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html",
+      "excerpt": "Visitor visa fee: $100 per person ($500 for a family of 5 or more). Biometrics: $85 per person. Apply online through the IRCC Portal. The passport should be valid for at least 6 months from the travel date. Page modified 2026-11-16.",
+      "official": true
+    },
+    {
+      "id": "ircc-about-visitor-visa",
+      "title": "Who needs a visitor visa",
+      "publisher": "Immigration, Refugees and Citizenship Canada",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/about-visitor-visa.html",
+      "excerpt": "Most visitors can stay for up to 6 months in Canada. If the passport is not stamped, the stay is 6 months from the day of entry.",
+      "official": true
+    },
+    {
+      "id": "gazette-sor-2026-101",
+      "title": "SOR/2026-101: Regulations Amending the Immigration and Refugee Protection Regulations",
+      "publisher": "Canada Gazette Part II",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-06-17/html/sor-dors101-eng.html",
+      "excerpt": "From 5 June 2026, visa-exempt foreign nationals arriving by boat directly from St. Pierre and Miquelon need an eTA. Cruise ships, crew, and US citizens and permanent residents are exempt.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Canada",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Canada",
+      "excerpt": "Gives the same visa-exempt list (all EU and EFTA states, the UK, Qatar since 25 November 2025, and others) and the same 17 conditional-eTA countries. Used only for cross-checking.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "The visitor visa processingDays of 30 is a placeholder. IRCC publishes processing times by country of application in a dynamic tool that varies widely, and I did not read a figure from it.",
+    "The visitor visa fee is CAN$100, about US$72. Most applicants also pay a CAN$85 biometrics fee, so the usual total is CAN$185 (about US$133). The eTA fee of CAN$7 is about US$5.",
+    "The 6-month stay is a typical maximum, not a fixed one. The border officer can set a shorter or longer stay.",
+    "All nationalities in the two eTA groups and all visa-required nationalities arriving by land or sea need a visitor visa. Stateless people and refugee travel document holders also need a visa.",
+    "Some passports need a visa even though their country is on the eTA list. Romanian non-electronic passports, the Israeli Travel Document in Lieu of National Passport, Taiwan passports without the personal identification number, and Macao SAR passports all need a visa. Macao (MO) is not in any group, so it falls under the visa.",
+    "On 5 June 2026, Canada added an eTA requirement for visa-exempt travellers arriving by boat directly from Saint-Pierre-et-Miquelon (SOR/2026-101).",
+    "Indonesia and Malaysia joined the conditional eTA on 26 May 2026, and Qatar became visa-exempt on 25 November 2025. The Wikipedia cross-check did not yet show the Indonesia and Malaysia change, but the official IRCC list does.",
+    "Canada's 2026 budget (5 November 2026) proposed collecting facial images from eTA applicants. No start date has been announced.",
+    "US lawful permanent residents of any nationality are exempt from the eTA but must carry a valid passport and green card. Dual Canadian citizens must use a Canadian passport to fly."
+  ],
+  "confidence": "high"
+}

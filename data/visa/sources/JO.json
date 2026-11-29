@@ -1,0 +1,150 @@
+{
+  "id": "JO",
+  "name": "Jordan entry visa rules (visa on arrival, e-visa and prior-approval nationalities)",
+  "destinations": [
+    "JO"
+  ],
+  "pages": [
+    {
+      "id": "moi-restricted",
+      "url": "https://moi.gov.jo/En/Pages/Restricted_and_Non_Restricted_Countries_Nationalities",
+      "title": "Restricted and Non-Restricted Countries (Nationalities)",
+      "publisher": "Ministry of Interior, Hashemite Kingdom of Jordan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "moi-tourist-visa",
+      "url": "https://moi.gov.jo/En/List/Service_Guide",
+      "title": "Service card: Tourist visa / Visit visa",
+      "publisher": "Ministry of Interior, Jordan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "moi-eapps",
+      "url": "https://moi.gov.jo/En/Pages/E_Applications_for_Visa_and_Residence_Permits",
+      "title": "E-Applications for Visa and Residence Permits",
+      "publisher": "Ministry of Interior, Jordan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gov-uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements",
+      "title": "Jordan travel advice: Entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "jordan-pass-faq",
+      "url": "https://www.jordanpass.jo/Contents/FAQs.aspx",
+      "title": "Jordan Pass FAQs",
+      "publisher": "Jordan Tourism Board / Ministry of Tourism (Jordan Pass)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "jordan-pass-restricted",
+      "url": "https://www.jordanpass.jo/Contents/Restricted_Nationalities.aspx",
+      "title": "Jordan Pass restricted nationalities",
+      "publisher": "Jordan Pass",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "hk-immd",
+      "url": "https://www.immd.gov.hk/eng/service/travel_document/visa_free_access.html",
+      "title": "Visa-free access or visa-on-arrival for HKSAR passport holders",
+      "publisher": "Hong Kong Immigration Department",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-nonrestricted",
+      "url": "https://mfa.gov.jo/embassy/ar/pdf/visa-for-non-restricted1_arabic.pdf",
+      "title": "Travel visa for non-restricted countries (Arabic)",
+      "publisher": "Ministry of Foreign Affairs and Expatriates of Jordan (embassy notice)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-restricted",
+      "url": "https://mfa.gov.jo/embassy/ar/pdf/visa-for-restricted2-arabic.pdf",
+      "title": "Travel visa for restricted countries (Arabic)",
+      "publisher": "Ministry of Foreign Affairs and Expatriates of Jordan (embassy notice)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-evisa-all",
+      "url": "https://mfa.gov.jo/documents/180925Visa Applications for all Nationals.pdf",
+      "title": "E-Visa Application (Visa Applications for all Nationals)",
+      "publisher": "Ministry of Foreign Affairs and Expatriates of Jordan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "moi-eapps-2",
+      "url": "https://moi.gov.jo/EN/Pages/E_Applications_for_Visa_and_Residence_Permits",
+      "title": "E-Applications for Visa and Residence Permits",
+      "publisher": "Ministry of Interior, Jordan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "moi-faq",
+      "url": "https://moi.gov.jo/EN/Modules/FAQ",
+      "title": "FAQ",
+      "publisher": "Ministry of Interior, Jordan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "visitjordan-border",
+      "url": "https://international.visitjordan.com/page/21/border",
+      "title": "Border crossings and visas",
+      "publisher": "Jordan Tourism Board",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "tr-mfa-visa",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "title": "Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "publisher": "Ministry of Foreign Affairs of Türkiye",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "JO",
+      "url": "https://www.mfa.gov.jo/en/embassy/{name}",
+      "publisher": "Ministry of Foreign Affairs and Expatriates of Jordan",
+      "template": {
+        "names": {
+          "RU": "Moscow",
+          "IN": "New-Delhi",
+          "CN": "Beijing",
+          "TR": "Ankara",
+          "GB": "London",
+          "US": "Washington",
+          "AE": "Abu-Dhabi",
+          "SA": "Riyadh",
+          "EG": "Cairo",
+          "PK": "Islamabad",
+          "ID": "Jakarta",
+          "KZ": "Astana",
+          "UZ": "Tashkent",
+          "KR": "Seoul",
+          "ZA": "Pretoria",
+          "BR": "Brasilia"
+        },
+        "gives": "site"
+      },
+      "note": "Embassy sections are keyed by capital city and the path is case-sensitive for the stage's scope check: use the casing the section's own links use (Cairo, Riyadh, Seoul, Abu-Dhabi)."
+    }
+  ]
+}

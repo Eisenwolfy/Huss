@@ -1,0 +1,385 @@
+{
+  "id": "KG",
+  "destinations": [
+    "KG"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Kyrgyzstan entry and stay rules for foreign citizens",
+  "summary": "Citizens of 55 countries, including the EU states, the UK, the US, Canada, Australia, Japan and South Korea, can stay in Kyrgyzstan without a visa for up to 30 days in each 60-day period. Gulf states, CIS/EAEU neighbours, Serbia, Turkey, Ukraine, Mongolia, Malaysia and the Maldives have their own visa-free allowances. Holders of all other passports need a visa arranged in advance, normally a Tourist (TS) e-visa from the MFA portal evisa.e-gov.kg.",
+  "visa": {
+    "name": "Tourist visa (type TS), usually issued as an e-visa",
+    "feeAmount": 0,
+    "feeCurrency": "USD",
+    "feeUsd": 0,
+    "feeKnown": false,
+    "processingDays": 7,
+    "processingNote": "The official portal says an application is reviewed in 5 working days, counted from the point where all required information and documents have been corrected or submitted. It advises applicants not to buy air tickets until the visa is approved. The fee depends on visa category, type and period. The portal publishes no figure, and the fee is not refunded if the application is refused.",
+    "maxStayDays": 30,
+    "stayRule": "Tourist visa valid for up to 30 calendar days",
+    "applyUrl": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+    "applyAt": "Online at the MFA e-visa portal (evisa.e-gov.kg), or at a Kyrgyz embassy or consulate",
+    "documents": [
+      "Passport or travel document meeting the validity rule",
+      "Scanned copy of the passport data page",
+      "Digital photo",
+      "Written statement for a tourist visa (type TS), using the portal's sample form",
+      "Credit or debit card open to international payments (it does not need to be in the applicant's name)",
+      "Supporting documents in Kyrgyz or Russian, or translated into one of them. The application form itself is completed in English"
+    ],
+    "passportValidity": "Valid for at least 6 months after the requested visa expires, with at least 2 blank pages, undamaged and with no unofficial marks"
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Resolution 855 list)",
+      "nationalities": [
+        "AL",
+        "AD",
+        "AR",
+        "AU",
+        "AT",
+        "BE",
+        "BA",
+        "BR",
+        "BN",
+        "BG",
+        "CA",
+        "CL",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "VA",
+        "HU",
+        "IS",
+        "IE",
+        "IL",
+        "IT",
+        "JP",
+        "KR",
+        "LV",
+        "LI",
+        "LT",
+        "LU",
+        "MK",
+        "MT",
+        "MX",
+        "MC",
+        "ME",
+        "NL",
+        "NZ",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SM",
+        "SG",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "CH",
+        "TH",
+        "GB",
+        "US",
+        "VN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days in total in each 60-day period, counted from entry",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Ordinary passports",
+      "sourceIds": [
+        "evisa-eligibility",
+        "evisa-info",
+        "kaktus-855"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Gulf states)",
+      "nationalities": [
+        "BH",
+        "KW",
+        "OM",
+        "QA",
+        "SA",
+        "AE"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "Up to 180 days in each 360-day period",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "",
+      "sourceIds": [
+        "evisa-eligibility",
+        "24kg-rules"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (EAEU)",
+      "nationalities": [
+        "AM",
+        "BY",
+        "KZ",
+        "RU"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days in each 180-day period",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Kazakhstan and Russia citizens may also enter with a national ID / internal passport (secondary source)",
+      "sourceIds": [
+        "evisa-eligibility",
+        "24kg-rules"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Serbia, Turkey, Ukraine, Mongolia)",
+      "nationalities": [
+        "RS",
+        "TR",
+        "UA",
+        "MN"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days in each 180-day period",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "",
+      "sourceIds": [
+        "evisa-eligibility",
+        "24kg-rules"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Uzbekistan)",
+      "nationalities": [
+        "UZ"
+      ],
+      "maxStayDays": 60,
+      "stayRule": "Up to 60 days in each 120-day period",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "",
+      "sourceIds": [
+        "evisa-eligibility",
+        "24kg-rules"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (CIS agreements)",
+      "nationalities": [
+        "AZ",
+        "GE",
+        "MD",
+        "TJ"
+      ],
+      "maxStayDays": 60,
+      "stayRule": "Up to 60 days in each 120-day period (stay length from a secondary source only)",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "The official portal confirms visa-free status but does not state the stay length",
+      "sourceIds": [
+        "evisa-eligibility",
+        "wiki-visa-policy"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Malaysia, Maldives)",
+      "nationalities": [
+        "MY",
+        "MV"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "",
+      "sourceIds": [
+        "evisa-eligibility",
+        "evisa-info"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Hong Kong and Macao permanent residents)",
+      "nationalities": [
+        "HK",
+        "MO"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Permanent residents of the Hong Kong and Macao SARs, with any type of travel document",
+      "sourceIds": [
+        "evisa-info"
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "Facilitated tourist visa",
+      "nationalities": [
+        "ID",
+        "IR",
+        "PH",
+        "ZA",
+        "VE"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Tourist visa for up to 30 days",
+      "feeUsd": 0,
+      "feeKnown": false,
+      "processingDays": 7,
+      "applyUrl": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+      "needsOtherVisa": false,
+      "conditions": "The official portal lists these nationalities under 'Facilitated visa regime'. Wikipedia says they can also get a visa on arrival at Manas airport, but no official source confirmed this.",
+      "sourceIds": [
+        "evisa-eligibility",
+        "wiki-visa-policy"
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "Simplified tourist visa for holders of a Gulf or Brunei residence card",
+      "nationalities": [
+        "DZ",
+        "BD",
+        "EG",
+        "IN",
+        "JO",
+        "LB",
+        "MA",
+        "NP",
+        "PK",
+        "LK",
+        "TN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Tourist visa for up to 1 month",
+      "feeUsd": 0,
+      "feeKnown": false,
+      "processingDays": 7,
+      "applyUrl": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+      "needsOtherVisa": true,
+      "conditions": "Only for holders of a resident card of the UAE, Kuwait, Qatar, Brunei, Oman, Bahrain or Saudi Arabia. Wikipedia says the visa is issued on arrival at Manas airport, but no official source confirmed this.",
+      "sourceIds": [
+        "evisa-eligibility",
+        "wiki-visa-policy"
+      ],
+      "requires": [
+        {
+          "issuers": [
+            "AE",
+            "KW",
+            "QA",
+            "BN",
+            "OM",
+            "BH",
+            "SA"
+          ],
+          "kinds": [
+            "residence_permit"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "evisa-eligibility",
+      "title": "e-Visa portal 'Do I need visa?' eligibility tool (api.php?method=getVisaTypeInfo), queried for all 196 listed nationalities on 2026-11-28",
+      "publisher": "Ministry of Foreign Affairs of the Kyrgyz Republic",
+      "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+      "excerpt": "Ordinary passport: 'Visa free regime: up to 30 days' for the 55 listed countries; 'up to 180 days' for Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, UAE; 'up to 90 days' for Mongolia, Serbia, Turkey, Ukraine; 'up to 60 days' for Uzbekistan; 'up to 30 days' for Malaysia; 'yes' for Armenia, Azerbaijan, Belarus, Georgia, Kazakhstan, Russia, Tajikistan; 'Facilitated visa regime: yes' for Indonesia, Iran, Philippines, South Africa, Venezuela. India, Pakistan and others: 'simplified procedure and the opportunity to obtain a tourist visa for up to 1 month, if you have a resident card of ... UAE, Kuwait, Qatar, Brunei Darussalam, Oman, Bahrain, KSA'.",
+      "official": true
+    },
+    {
+      "id": "evisa-info",
+      "title": "Get information: e-Visa FAQ and visa types",
+      "publisher": "Ministry of Foreign Affairs of the Kyrgyz Republic",
+      "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+      "excerpt": "Permanent residents of Hong Kong SAR and Macau SAR have a 30-day visa-free regime... Citizens of the Maldives have a 30-day visa-free regime. Tourist Visa (type 'TS') ... validity of up to 30 calendar days. Passport validity at least 6 months after the visa, not less than 2 free pages. Review period 5 working days. Visa fee depends on visa category, type and period.",
+      "official": true
+    },
+    {
+      "id": "kaktus-855",
+      "title": "В Кыргызстане изменен порядок безвизового пребывания для граждан 55 стран",
+      "publisher": "Kaktus.media (reporting an MFA announcement)",
+      "url": "https://kaktus.media/doc/538103_v_kyrgyzstane_izmenen_poriadok_bezvizovogo_prebyvaniia_dlia_grajdan_55_stran.html",
+      "excerpt": "Under Cabinet Resolution No. 855 of 31 Dec 2025, citizens of 55 listed states may stay visa-free up to 30 calendar days in each 60-day period from entry (list of 55 states given).",
+      "official": false
+    },
+    {
+      "id": "24kg-rules",
+      "title": "Longer stays and visa-free entry: Kyrgyzstan updates rules for foreigners",
+      "publisher": "24.kg",
+      "url": "https://24.kg/english/357656__Longer_stays_and_visa-free_entry_Kyrgyzstan_updates_rules_for_foreigners",
+      "excerpt": "EAEU citizens up to 90 days per 180; annex countries 30 per 60; Uzbekistan 60 per 120; Serbia, Turkey, Ukraine, Mongolia 90 per 180; Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain 180 per 360.",
+      "official": false
+    },
+    {
+      "id": "economist-18",
+      "title": "Kyrgyzstan proposes visa-free regime for 18 more countries",
+      "publisher": "Economist.kg",
+      "url": "https://economist.kg/society/2026/11/18/kyrgyzstan-bezviz-18-stran.md",
+      "excerpt": "Draft resolution (public discussion, 18 Nov 2026) would add 18 countries and raise the stay to 60 days per 120-day period; not adopted.",
+      "official": false
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Kyrgyzstan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Kyrgyzstan",
+      "excerpt": "Azerbaijan, Georgia, Moldova, Tajikistan 60 days in 120; visa on arrival at Manas for Indonesia, Philippines, South Africa, Venezuela, Iran and for some nationalities holding GCC or Brunei residence permits; Kosovo citizens refused entry; Taiwan passport holders select China on the e-visa form.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "The official tourist visa / e-visa fee could not be confirmed. The portal says only that the fee 'depends on visa category, type and period' (set in Annex 5 of the visa regulation), and third-party sites quote between about USD 30 and 82. The web search budget ran out before an official fee schedule was found, and the MFA site (mfa.gov.kg) returned HTTP 502.",
+    "Draft resolution published for public discussion on 18 Nov 2026, not in force on 2026-11-28. It would add visa-free entry for Indonesia, Philippines, Jordan, Morocco, South Africa, Venezuela, Nepal, Tunisia, Colombia, Dominican Republic, Costa Rica, Ecuador, Peru, Panama, Seychelles, Guatemala, Trinidad and Tobago and Jamaica, and raise the main list's stay from 30-in-60 to 60-in-120 days. No adoption date has been announced.",
+    "The 30-days-in-60 rule for the 55-country list has applied since Resolution 855 of 31 Dec 2025. Before that it was 60 days in 120.",
+    "The official portal confirms visa-free status for Azerbaijan, Georgia, Moldova and Tajikistan but gives no stay length. The 60-in-120-day figure comes only from Wikipedia. For Moldova the portal's 'visa free' column says 'no' but the next column says 'free visa regime', so that row is inconsistent.",
+    "The Maldives is in the portal's free text as visa-free for 30 days, but its row in the eligibility tool says 'no'. The free-text statement was used.",
+    "Visa on arrival at Manas airport is reported only by Wikipedia (for ID, IR, PH, ZA, VE, and for some nationalities with a GCC or Brunei residence card). The official portal calls these routes 'facilitated' or 'simplified' visas and does not mention arrival, so they are reported as visas to obtain in advance.",
+    "Wikipedia reports a 7-day visa-free stay at Manas for Chinese and Indian citizens with a USD 500 tour voucher or a long-term Schengen, UK or US visa. The official portal shows Chinese and Indian ordinary passports as not visa-free, so this route was not included.",
+    "Wikipedia says Kosovo passport holders are refused entry. Kosovo does not appear in the portal's country list, and this could not be confirmed officially. Taiwan passport holders reportedly select China on the e-visa form (also not confirmed).",
+    "Foreigners must register their place of stay within 5 working days of entry, unless their country is on the exemption list."
+  ],
+  "confidence": "medium"
+}

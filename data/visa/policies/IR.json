@@ -1,0 +1,574 @@
+{
+  "id": "IR",
+  "destinations": [
+    "IR"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Iran entry rules for visitors",
+  "summary": "About 40 nationalities can visit Iran without a visa. The largest group is Iran's own 2024 waiver: 15 days, once every six months, for tourism only. Others come from two-country agreements and allow 14 to 90 days. Most other nationalities can get a 30-day tourist visa on arrival at Iran's international airports, ideally after applying online first. Citizens of the United States, the United Kingdom, Canada, Colombia, India, Afghanistan, Bangladesh, Jordan, Pakistan and Somalia must get a visa from an Iranian embassy or consulate before travelling.",
+  "visa": {
+    "name": "Tourist visa (Type B), applied for through the MFA e-visa portal",
+    "feeAmount": 0,
+    "feeCurrency": "EUR",
+    "feeUsd": 0,
+    "feeKnown": false,
+    "processingDays": 14,
+    "processingNote": "The MFA portal says applicants 'should wait your application pass all required process within 10 business days'; an interview at the consulate may be required. The fee depends on nationality (reciprocity) and is paid at the mission, so no single official fee is published. US, UK and Canadian applicants should expect about 8 weeks and must apply through a licensed Iranian travel agency (secondary source).",
+    "maxStayDays": 30,
+    "stayRule": "Up to 30 days per visit; it can usually be extended inside Iran, twice by 30 days each, to 90 days in total (secondary source).",
+    "applyUrl": "https://evisatraveller.mfa.ir/en/request/",
+    "applyAt": "Apply online on the Iranian MFA e-visa portal. When the application is approved you receive a grant notice / reference number, and the visa sticker is issued at the Iranian embassy or consulate chosen in the application (or at the airport visa counter for nationalities eligible for a visa on arrival).",
+    "documents": [
+      "Online visa application form on the MFA e-visa portal, with email verification",
+      "Passport valid at least 6 months beyond the travel date",
+      "Digital passport photo meeting the portal's photo standard",
+      "Digital scan of the passport data page",
+      "Travel itinerary, if travel has been arranged",
+      "CV / education and work history if requested",
+      "Printed grant notice or application reference when collecting the visa",
+      "Visa fee, paid at the mission"
+    ],
+    "passportValidity": "At least 6 months beyond the travel date (MFA e-visa portal); the visa-on-arrival page says the passport must be valid for 6 months at the time of departure."
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Unilateral tourist visa waiver (2024)",
+      "nationalities": [
+        "BH",
+        "BY",
+        "BA",
+        "BR",
+        "BN",
+        "KH",
+        "HR",
+        "CU",
+        "ID",
+        "JP",
+        "KW",
+        "KG",
+        "MR",
+        "MU",
+        "MX",
+        "PE",
+        "QA",
+        "SA",
+        "RS",
+        "SC",
+        "SG",
+        "TZ",
+        "TN",
+        "AE",
+        "UZ",
+        "VN",
+        "ZW"
+      ],
+      "maxStayDays": 15,
+      "stayRule": "15 days per entry, one entry every six months; cannot be extended",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Ordinary passports only, tourism only. Business or other purposes, longer stays or more frequent visits need a visa. In force since 4 February 2024. India was removed from the list on 22 November 2025.",
+      "sourceIds": [
+        "mfa-hk-waiver",
+        "mfa-brussels-waiver",
+        "mfa-karachi-waiver"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption for Lebanese tourists and pilgrims",
+      "nationalities": [
+        "LB"
+      ],
+      "maxStayDays": 15,
+      "stayRule": "15 days per entry, once every six months",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Ordinary passports, tourism or religious visits only, in force since 22 May 2026. Other purposes or longer stays need a visa, from a mission or on arrival at an international airport.",
+      "sourceIds": [
+        "lbci-lebanon",
+        "evisa-home"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Bilateral visa exemption (Turkey)",
+      "nationalities": [
+        "TR"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "",
+      "sourceIds": [
+        "evisa-home",
+        "wiki-visa-policy-iran"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Bilateral visa exemption (90 days in 6 months)",
+      "nationalities": [
+        "AM",
+        "OM"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days within any 6 months",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "The official MFA page lists Armenia; Oman's exemption is confirmed only by a secondary source.",
+      "sourceIds": [
+        "evisa-home",
+        "wiki-visa-policy-iran"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Bilateral visa exemption (Syria, by air)",
+      "nationalities": [
+        "SY"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "90 days within any 6 months",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Arrival by air only. Status unconfirmed since relations broke down after December 2024; see caveats.",
+      "sourceIds": [
+        "evisa-home",
+        "wiki-visa-policy-iran"
+      ],
+      "entryBy": [
+        "air"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Bilateral visa exemption (Georgia)",
+      "nationalities": [
+        "GE"
+      ],
+      "maxStayDays": 45,
+      "stayRule": "45 days",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "",
+      "sourceIds": [
+        "evisa-home",
+        "wiki-visa-policy-iran"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Iraq)",
+      "nationalities": [
+        "IQ"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "30 days",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "In place since 2021; the Iranian representation in Sulaimani says no visa is needed by land, air, rail or sea.",
+      "sourceIds": [
+        "wiki-visa-policy-iran",
+        "kurdsat-iraq"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Bilateral visa exemption (Tajikistan)",
+      "nationalities": [
+        "TJ"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "30 days within any 90 days",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "In force since 10 August 2024.",
+      "sourceIds": [
+        "wiki-visa-policy-iran"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Bilateral visa exemption (China, Hong Kong, Macao)",
+      "nationalities": [
+        "CN",
+        "HK",
+        "MO"
+      ],
+      "maxStayDays": 21,
+      "stayRule": "21 days",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "PRC, Hong Kong SAR and Macao SAR passports.",
+      "sourceIds": [
+        "evisa-home",
+        "wiki-visa-policy-iran"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Bilateral visa exemption (Egypt)",
+      "nationalities": [
+        "EG"
+      ],
+      "maxStayDays": 20,
+      "stayRule": "20 days",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "",
+      "sourceIds": [
+        "evisa-home",
+        "wiki-visa-policy-iran"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Bilateral visa exemption (15 days)",
+      "nationalities": [
+        "AZ",
+        "VE"
+      ],
+      "maxStayDays": 15,
+      "stayRule": "15 days",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Azerbaijan's government lists 15 days for ordinary passports. Venezuela's length comes from a secondary source.",
+      "sourceIds": [
+        "evisa-home",
+        "az-mfa-tabriz",
+        "wiki-visa-policy-iran"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Bilateral visa exemption (14 days)",
+      "nationalities": [
+        "KZ",
+        "MY"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "14 days",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Kazakhstan since 11 November 2022. Malaysia is listed as exempt on the official MFA page, but the 14-day length comes from secondary sources.",
+      "sourceIds": [
+        "evisa-home",
+        "wiki-visa-policy-iran"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Tourist visa on arrival at international airports",
+      "nationalities": [
+        "AD",
+        "AG",
+        "AL",
+        "AO",
+        "AR",
+        "AT",
+        "AU",
+        "BB",
+        "BE",
+        "BF",
+        "BG",
+        "BI",
+        "BJ",
+        "BO",
+        "BS",
+        "BT",
+        "BW",
+        "BZ",
+        "CD",
+        "CF",
+        "CG",
+        "CH",
+        "CI",
+        "CL",
+        "CM",
+        "CR",
+        "CV",
+        "CY",
+        "CZ",
+        "DE",
+        "DJ",
+        "DK",
+        "DM",
+        "DO",
+        "DZ",
+        "EC",
+        "EE",
+        "ER",
+        "ES",
+        "ET",
+        "FI",
+        "FJ",
+        "FM",
+        "FR",
+        "GA",
+        "GD",
+        "GH",
+        "GM",
+        "GN",
+        "GQ",
+        "GR",
+        "GT",
+        "GW",
+        "GY",
+        "HN",
+        "HT",
+        "HU",
+        "IE",
+        "IS",
+        "IT",
+        "JM",
+        "KE",
+        "KI",
+        "KM",
+        "KN",
+        "KP",
+        "KR",
+        "LA",
+        "LC",
+        "LI",
+        "LK",
+        "LR",
+        "LS",
+        "LT",
+        "LU",
+        "LV",
+        "LY",
+        "MA",
+        "MC",
+        "MD",
+        "ME",
+        "MG",
+        "MH",
+        "MK",
+        "ML",
+        "MM",
+        "MN",
+        "MT",
+        "MV",
+        "MW",
+        "MZ",
+        "NA",
+        "NE",
+        "NG",
+        "NI",
+        "NL",
+        "NO",
+        "NP",
+        "NR",
+        "NZ",
+        "PA",
+        "PG",
+        "PH",
+        "PL",
+        "PT",
+        "PW",
+        "PY",
+        "RO",
+        "RU",
+        "RW",
+        "SB",
+        "SD",
+        "SE",
+        "SI",
+        "SK",
+        "SL",
+        "SM",
+        "SN",
+        "SR",
+        "SS",
+        "ST",
+        "SV",
+        "SZ",
+        "TD",
+        "TG",
+        "TH",
+        "TL",
+        "TM",
+        "TO",
+        "TT",
+        "TV",
+        "UA",
+        "UG",
+        "UY",
+        "VA",
+        "VC",
+        "VU",
+        "WS",
+        "YE",
+        "ZA",
+        "ZM"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days, extendable in Iran",
+      "feeUsd": 0,
+      "feeKnown": false,
+      "processingDays": 0,
+      "applyUrl": "https://evisa.mfa.ir/en/visa-arrival/",
+      "needsOtherVisa": false,
+      "conditions": "Airports only; not reliable at land borders. The MFA advises applying online at least two days before travel and showing the printed grant notice at the airport counter. The fee is paid in euros at the airport and varies by nationality. Not available to Afghanistan, Bangladesh, Canada, Colombia, India, Jordan, Pakistan, Somalia, the United Kingdom or the United States, and Israeli passports are refused entry. Airlines may refuse to board passengers without a pre-approved visa.",
+      "sourceIds": [
+        "evisa-voa",
+        "evisa-home",
+        "wiki-visa-policy-iran"
+      ],
+      "entryBy": [
+        "air"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "evisa-home",
+      "title": "IR-IRAN Electronic Visa (Iran eVisa) Application",
+      "publisher": "Ministry of Foreign Affairs of the Islamic Republic of Iran",
+      "url": "https://evisa.mfa.ir/en/",
+      "excerpt": "Citizens of some countries are exempt from applying for a visa to enter Iran. They include the citizens of the Republic of Azerbaijan, Bolivia, Turkey, Syria, Lebanon, Georgia, Armenia, Venezuela, Egypt, Malaysia and China. ... your passport should have at least six months of validity, beyond your actual travel date.",
+      "official": true
+    },
+    {
+      "id": "evisa-voa",
+      "title": "Visa on Arrival - Apply for all Iranian International Airports",
+      "publisher": "Ministry of Foreign Affairs of the Islamic Republic of Iran",
+      "url": "https://evisa.mfa.ir/en/visa-arrival/",
+      "excerpt": "Visitors intending to acquire their visa at Iranian International Airports ... (at least two days prior to their travel) apply for an electronic visa ... submit a hardcopy of Grant Notice to the Visa-On-Arrival counter ... must pay visa fee through banking terminals at airport in euros. All visitors must hold a passport valid for 6 months at the time of departure.",
+      "official": true
+    },
+    {
+      "id": "evisa-portal",
+      "title": "Online Non-immigrant Visa Application / Directory of Visa Categories / How to apply",
+      "publisher": "Ministry of Foreign Affairs of the Islamic Republic of Iran",
+      "url": "https://evisatraveller.mfa.ir/en/request/",
+      "excerpt": "B - Tourist Visa for foreign citizens who intend to travel to Iran for tourist purposes ... You should wait your application pass all required process within 10 business days. Needed documents: passport, travel itinerary, résumé, digital photo, digital image of passport.",
+      "official": true
+    },
+    {
+      "id": "mfa-hk-waiver",
+      "title": "Iran Waives Visa Requirement for 28 Countries",
+      "publisher": "Consulate General of the I.R. Iran in Hong Kong",
+      "url": "https://hongkong.mfa.gov.ir/en/NewsView/739159",
+      "excerpt": "With effect from 4 February 2024 ordinary passport-holders ... traveling to Iran for tourism purposes are exempt ... may enter Iran every six months (twice a year) and stay for 15 days upon each entry. The 15-day stay may not be extended.",
+      "official": true
+    },
+    {
+      "id": "mfa-brussels-waiver",
+      "title": "Iran's New Unilateral Tourist Visa Waiver Program",
+      "publisher": "Embassy of the I.R. Iran in Brussels",
+      "url": "https://belgium.mfa.gov.ir/en/newsview/740375",
+      "excerpt": "The 28 countries: Bahrain, Belarus, Bosnia and Herzegovina, Brazil, Brunei Darussalam, Cambodia, Croatia, Cuba, India (only via air travel), Indonesia, Japan, Kuwait, Kyrgyzstan, Mauritania, Mauritius, Mexico, Peru, Qatar, Saudi Arabia, Serbia, Seychelles, Singapore, Tanzania, Tunisia, United Arab Emirates, Uzbekistan, Vietnam and Zimbabwe.",
+      "official": true
+    },
+    {
+      "id": "mfa-karachi-waiver",
+      "title": "Iran offers visa-free entry for tourists from 28 countries",
+      "publisher": "Consulate General of the I.R. Iran in Karachi",
+      "url": "https://karachi.mfa.gov.ir/en/newsview/740272",
+      "excerpt": "Ordinary passport holders ... can stay ... for tourism purposes for a non-extendable period of 15 days once every six months. Visa-free entry is only for the purpose of tourism.",
+      "official": true
+    },
+    {
+      "id": "mea-india",
+      "title": "Advisory on suspension of visa waiver facility extended to Indian nationals traveling to Iran",
+      "publisher": "Ministry of External Affairs, Government of India",
+      "url": "https://www.mea.gov.in/press-releases.htm?dtl/40303",
+      "excerpt": "Iran suspended the visa waiver for ordinary Indian passport holders with effect from 22 November 2025; Indian nationals must obtain a visa in advance to enter or transit Iran.",
+      "official": true
+    },
+    {
+      "id": "az-mfa-tabriz",
+      "title": "Countries applying the visa-free regime",
+      "publisher": "Consulate General of the Republic of Azerbaijan in Tabriz",
+      "url": "https://tabriz.mfa.gov.az/en/content/18/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler",
+      "excerpt": "Iran: 15 days visa-free for holders of ordinary passports.",
+      "official": true
+    },
+    {
+      "id": "lbci-lebanon",
+      "title": "Iran allows visa-free entry for Lebanese citizens for short visits",
+      "publisher": "LBCI",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/933463/iran-allows-visa-free-entry-for-lebanese-citizens-for-short-visits/en",
+      "excerpt": "Iran's Embassy in Beirut: Lebanese ordinary passport holders may travel to Iran for tourism or religious visits once every six months for up to 15 days without a visa, effective from May 22, 2026.",
+      "official": false
+    },
+    {
+      "id": "kurdsat-iraq",
+      "title": "Iran lifts travel restriction on Iraqis",
+      "publisher": "Kurdsat News",
+      "url": "https://news.kurdsat.tv/en/News/8203",
+      "excerpt": "Iran's representation in Sulaimani: Iraqi citizens do not need visas when entering Iranian territory by land, air, rail or sea, until further notice.",
+      "official": false
+    },
+    {
+      "id": "wiki-visa-policy-iran",
+      "title": "Visa policy of Iran",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Iran",
+      "excerpt": "Exemption lengths (Turkey 90, Armenia/Oman/Syria 90 in 6 months, Georgia 45, Iraq 30, Tajikistan 30 in 90, China/HK/Macao 21, Egypt 20, Venezuela 15, Kazakhstan/Malaysia 14). Nationals of Afghanistan, Bangladesh, Canada, Colombia, Jordan, Pakistan, Somalia, UK and US must obtain a visa in advance from a mission. India's waiver cancelled 22 Nov 2025.",
+      "official": false
+    },
+    {
+      "id": "surfiran-2026",
+      "title": "Iran Travel Update October 2026: Flights, Borders & Visas",
+      "publisher": "SURFIRAN",
+      "url": "https://surfiran.com/mag/iran-travel-2026/",
+      "excerpt": "Iran continues to issue tourist visas ... Visa on arrival is not a reliable option at land borders ... airlines may refuse boarding to passengers without a pre-approved visa. US, UK and Canadian passport holders must apply through an Iranian embassy or consulate.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Security situation: Iran's own mission websites refer to a US-Israeli war against Iran in 2026, including the death of the Supreme Leader in early March 2026. Flights are limited, several land borders and air routes are restricted, and many governments advise against all travel. A travel-industry update of 29 October 2026 says Iran still issues tourist visas, but airlines may refuse to board passengers who have no pre-approved visa.",
+    "India: Iran suspended the 2024 waiver for Indian ordinary passports from 22 November 2025 (Indian MEA advisory, confirmed through reporting; the full advisory text could not be opened). Indians are placed in the visa-in-advance category. Whether they can still get a visa on arrival is unconfirmed.",
+    "Lebanon: the exemption was cancelled on 3/4 May 2026 and replaced by a visa on arrival (EUR 10/20). On 22 May 2026 a 15-day exemption, once every six months, returned for tourism and pilgrimage. This is known from media reports of the Iranian embassy in Beirut's statement, not from an Iranian government page.",
+    "The list of nationalities excluded from visa on arrival and from the standard e-visa route (Afghanistan, Bangladesh, Canada, Colombia, Jordan, Pakistan, Somalia, UK, US) comes from secondary sources; no current official MFA page listing them could be found. US, UK and Canadian citizens must also travel on a guided tour booked through a licensed Iranian agency (secondary sources).",
+    "The 'e-visa' is an online application. It produces a reference number or grant notice, and the visa sticker is then issued at a mission or at the airport counter. There is no separate printable e-visa, so it is reported under the standard visa and not as its own group.",
+    "No official fee table was found. Visa fees (at missions and on arrival, paid in euros) vary by nationality under reciprocity, so they are marked as unknown.",
+    "The official MFA e-visa homepage (copyright 2024) lists Bolivia as visa-exempt, but Wikipedia says only Bolivian diplomatic and service passports are exempt. Bolivia is left in the visa-on-arrival group. The same page also still lists Lebanon and Syria.",
+    "Syria: listed as visa-exempt (90 days in 6 months, arrival by air) on the official MFA page and secondary sources. No source after Assad's fall in December 2024 confirms that the exemption still works in practice.",
+    "Oman (90 days in 6 months), Venezuela (15 days), Tajikistan (30 days in 90), Iraq (30 days) and the 14-day stay for Malaysia rest on secondary sources or official statements quoted in the media.",
+    "Russia: citizens travelling in organised tour groups (5-50 people with an operator representative) can enter visa-free for up to 90 days under a bilateral agreement. Individual Russian tourists are listed under visa on arrival, because no official source confirming an individual exemption was found.",
+    "Israeli passport holders cannot enter Iran. Kosovo, Taiwan and Palestinian passports are not in any group because their status could not be confirmed.",
+    "Free trade zones such as Kish and Qeshm let most foreigners arriving directly stay up to 14 days without a visa. US, UK and Canadian citizens there need an escort and a hotel booking (secondary source). This is not reported as a group because it does not cover mainland Iran."
+  ],
+  "confidence": "medium"
+}

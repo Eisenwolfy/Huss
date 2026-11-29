@@ -1,0 +1,128 @@
+{
+  "id": "GE",
+  "name": "Georgia entry and visa rules for foreign visitors",
+  "destinations": [
+    "GE"
+  ],
+  "pages": [
+    {
+      "id": "ord255-mfa-pdf",
+      "url": "https://gc-pfiles.mfa.gov.ge/DocFiles/2026/10/29/LegalAct/36/ee578457-0c45-47e0-ba36-8b67c90e3932.pdf",
+      "title": "Government of Georgia Ordinance No 255 of 5 June 2015 - List of Countries Whose Citizens May Enter Georgia without a Visa (English text hosted by MFA, file dated 2026-10-29)",
+      "publisher": "Ministry of Foreign Affairs of Georgia / Legislative Herald (matsne.gov.ge)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "matsne-ord255",
+      "url": "https://matsne.gov.ge/en/document/view/2867361",
+      "title": "On Approval of the List of Countries Whose Citizens May Enter Georgia without a Visa (Ordinance 255) - version history",
+      "publisher": "Legislative Herald of Georgia (matsne.gov.ge)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "matsne-ord256",
+      "url": "https://matsne.gov.ge/en/document/view/2867377",
+      "title": "On Approval of the List of Countries, Whose Visa and/or Residence Permit Holders May Enter Georgia without a Visa (Ordinance 256)",
+      "publisher": "Legislative Herald of Georgia (matsne.gov.ge)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "uae-embassy",
+      "url": "https://uae.mfa.gov.ge/en/visa-information",
+      "title": "Visa Information - Embassy of Georgia to the UAE",
+      "publisher": "Ministry of Foreign Affairs of Georgia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "jordan-embassy",
+      "url": "https://jordan.mfa.gov.ge/en/visa-information",
+      "title": "Visa Information - Embassy of Georgia to Jordan",
+      "publisher": "Ministry of Foreign Affairs of Georgia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "china-embassy-ge",
+      "url": "https://china.mfa.gov.ge/en/important-information",
+      "title": "Other Important Information - Embassy of Georgia to China",
+      "publisher": "Ministry of Foreign Affairs of Georgia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-china-news",
+      "url": "https://mfa.gov.ge/en/news/600108-chinetis-respublikis-moqalaqeebistvis-sheghavatiani-savizo-rezhimi-amoqmedda",
+      "title": "Preferential visa regime launched for citizens of the People's Republic of China",
+      "publisher": "Ministry of Foreign Affairs of Georgia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "geoconsul-956",
+      "url": "https://www.geoconsul.gov.ge/htmlpage/html/view?id=956&lang=eng",
+      "title": "GeoConsul.Gov.Ge country stay list (id=956)",
+      "publisher": "Ministry of Foreign Affairs of Georgia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "peru-un-treaty",
+      "url": "https://treaties.un.org/doc/Treaties/2024/05/20240520%2004-31%20PM/Other%20Documents/COR-Reg-58226-Sr-72648.pdf",
+      "title": "Agreement between Georgia and Peru on visa exemption for ordinary passport holders - UN registration 58226",
+      "publisher": "United Nations Treaty Collection / El Peruano (Peruvian official gazette)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-faq",
+      "url": "https://www.evisa.gov.ge/GeoVisa/en/Home/FAQ",
+      "title": "e-Visa Portal FAQ",
+      "publisher": "Ministry of Foreign Affairs of Georgia (evisa.gov.ge)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-countries",
+      "url": "https://www.evisa.gov.ge/geovisa/countries/index.html",
+      "title": "e-Visa portal - countries and required documents",
+      "publisher": "Ministry of Foreign Affairs of Georgia (evisa.gov.ge)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "decree602",
+      "url": "https://matsne.gov.ge/ka/document/view/6728816?publication=0",
+      "title": "Government Decree No. 602 of 26 December 2025 on compulsory insurance of foreign citizens entering Georgia",
+      "publisher": "Legislative Herald of Georgia (matsne.gov.ge)",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "GE",
+      "url": "https://{name}.mfa.gov.ge/en/",
+      "publisher": "Ministry of Foreign Affairs of Georgia",
+      "template": {
+        "names": {
+          "TR": "turkey",
+          "GB": "uk",
+          "US": "usa",
+          "AE": "uae",
+          "SA": "saudi",
+          "KR": "korea",
+          "ZA": "rsa",
+          "PK": "iran",
+          "BD": "india",
+          "PH": "indonesia"
+        },
+        "gives": "site"
+      },
+      "note": "Embassy sites are <country>.mfa.gov.ge; Pakistan, Bangladesh and the Philippines are covered by the embassies in Iran, India and Indonesia (from mfa.gov.ge/en/bilateral-relations/<iso2>)."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "AL",
+  "name": "Albania visa regime for foreigners (Law 79/2021, DCM 858/2021)",
+  "destinations": [
+    "AL"
+  ],
+  "pages": [
+    {
+      "id": "mfa-visa-regime",
+      "url": "https://punetejashtme.gov.al/en/regjimi-i-vizave-per-te-huajt/",
+      "title": "Visa regime for foreign citizens",
+      "publisher": "Ministry for Europe and Foreign Affairs of Albania",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-regime-table",
+      "url": "https://punetejashtme.gov.al/en/informacione-mbi-regjimin-e-vizave-te-shtetasve-te-huaj/",
+      "title": "Visa regime for foreign citizens - select travel country (per-country table)",
+      "publisher": "Ministry for Europe and Foreign Affairs of Albania",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "law-79-2021",
+      "url": "https://mb.gov.al/wp-content/uploads/2024/10/Ligj-per-te-Huajt-%E2%80%93-nr.-79.2021_English.pdf",
+      "title": "Law No. 79/2021 'On Foreigners' (English translation)",
+      "publisher": "Ministry of Interior of Albania",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-apply",
+      "url": "https://e-visa.al/apply",
+      "title": "e-Visa Albania - Apply",
+      "publisher": "Ministry for Europe and Foreign Affairs of Albania (e-Visa system)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-visa-application",
+      "url": "https://punetejashtme.gov.al/en/aplikim-per-vize/",
+      "title": "Visa application",
+      "publisher": "Ministry for Europe and Foreign Affairs of Albania",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "us-state-dept",
+      "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Albania.html",
+      "title": "Albania International Travel Information",
+      "publisher": "U.S. Department of State",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "eu-reg-2018-1806",
+      "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/oj/eng",
+      "title": "Regulation (EU) 2018/1806, Annex II (visa-exempt third countries), as amended by Regulation (EU) 2025/11 (Vanuatu removed)",
+      "publisher": "EUR-Lex, European Union",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

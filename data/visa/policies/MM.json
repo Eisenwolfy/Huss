@@ -1,0 +1,425 @@
+{
+  "id": "MM",
+  "destinations": [
+    "MM"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Myanmar visitor entry rules",
+  "summary": "Ordinary passport holders of Singapore, Vietnam, Russia and Belarus can visit Myanmar without a visa for 30 days. Holders from Brunei, Cambodia, Indonesia, Laos, Malaysia, the Philippines and Thailand can do the same for 14 days. Tourists from China, India, Hong Kong, Macao, Japan and South Korea can buy a USD 50, 30-day tourist visa on arrival at international airports under one-year trial schemes. About 100 other nationalities, plus Taiwan, Hong Kong and Macao, can get a USD 50 tourist e-visa for 28 days. Everyone else needs a tourist visa from a Myanmar embassy or consulate.",
+  "visa": {
+    "name": "Tourist visa (issued by a Myanmar embassy or consulate)",
+    "feeAmount": 0,
+    "feeCurrency": "USD",
+    "feeUsd": 0,
+    "feeKnown": false,
+    "processingDays": 7,
+    "processingNote": "Each embassy sets its own fee and processing time. As an example, the Embassy of Myanmar in Ottawa charges USD 55 and takes about five business days when documents are complete, depending on the season. The visa is valid for three months from issue. Nationalities on the e-visa list can instead apply online, with a decision in up to 3 working days.",
+    "maxStayDays": 28,
+    "stayRule": "Up to 28 days per visit, single entry, used within 3 months of issue",
+    "applyUrl": "https://meottawa.org/?p=367",
+    "applyAt": "The Myanmar embassy or consulate that covers the applicant's country of residence, by post or in person. E-visa-eligible nationalities can apply at https://evisa.moip.gov.mm instead.",
+    "documents": [
+      "Completed visa application form",
+      "Two recent colour passport photos with a white background (Ottawa asks for 5x7 cm)",
+      "Passport valid for at least 6 months, with blank visa pages",
+      "Visa fee (in Ottawa, by money order or bank draft)",
+      "Employment letter on company letterhead, or student enrolment letter or ID",
+      "Copy of flight itinerary",
+      "Proof of residence status if not a citizen of the country where applying",
+      "Prepaid registered return envelope for postal applications"
+    ],
+    "passportValidity": "At least 6 months of validity, with enough blank visa pages. Travellers with less are refused entry and sent back."
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Singapore)",
+      "nationalities": [
+        "SG"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per visit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Ordinary passports only. Tourist visits. Entry and exit through any international checkpoint. Passport must be valid for at least 6 months.",
+      "sourceIds": [
+        "moht-evisa-notice"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Vietnam)",
+      "nationalities": [
+        "VN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per visit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Ordinary passports only. Tourist visits. Entry and exit only through Yangon, Mandalay or Nay Pyi Taw international airports. Longer stays need an e-visa.",
+      "sourceIds": [
+        "moht-evisa-notice"
+      ],
+      "entryBy": [
+        "air"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (bilateral agreements)",
+      "nationalities": [
+        "RU",
+        "BY"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per visit, and no more than 90 days in a calendar year",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Bilateral visa-waiver agreements: Russia in force since 27 Jan 2026, Belarus since 8 Jul 2026. Not for residence, study or work. The Russian MFA says foreigners may arrive and leave only through Yangon, Mandalay or Nay Pyi Taw airports. Visiting restricted areas is not allowed.",
+      "sourceIds": [
+        "kdmid-russia",
+        "embassy-bsb-belarus",
+        "mfa-by-belarus"
+      ],
+      "entryBy": [
+        "air"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (ASEAN, 14 days)",
+      "nationalities": [
+        "BN",
+        "KH",
+        "ID",
+        "LA",
+        "PH",
+        "TH",
+        "MY"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days per visit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Ordinary passports only. Tourist visits. Entry and exit through Yangon, Mandalay or Nay Pyi Taw international airports. Malaysia was added on 1 Oct 2025. Longer stays need an e-visa.",
+      "sourceIds": [
+        "moht-evisa-notice",
+        "embassy-bsb-malaysia"
+      ],
+      "entryBy": [
+        "air"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Tourist visa on arrival (China, India)",
+      "nationalities": [
+        "CN",
+        "IN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days, cannot be extended",
+      "feeUsd": 50,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Arrival by air at an international airport only. Tourist purpose only. Two colour photos (1.2 x 1.5 in) and at least 6 months of passport validity. This is a trial scheme in its third one-year extension, valid 30 Aug 2026 to 29 Aug 2027.",
+      "sourceIds": [
+        "embassy-bsb-voa-cn-in",
+        "moht-voa"
+      ],
+      "entryBy": [
+        "air"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Tourist visa on arrival (Japan, South Korea, Macao)",
+      "nationalities": [
+        "JP",
+        "KR",
+        "MO"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days, cannot be extended",
+      "feeUsd": 50,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "International airports only. Tourist visas only. Free form with two colour photos (1.2 x 1.5 in). Passport must be valid for at least 6 months. Exit through any international airport. This is a one-year trial running from 21 Oct 2026, so until about 20 Oct 2027.",
+      "sourceIds": [
+        "embassy-bsb-voa-jp-kr-mo",
+        "moht-voa"
+      ],
+      "entryBy": [
+        "air"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Tourist visa on arrival (Hong Kong)",
+      "nationalities": [
+        "HK"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days, cannot be extended",
+      "feeUsd": 50,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "HKSAR passports, at all international airports. Tourist purpose only. Passport must be valid for at least 6 months. The extension runs from 11 Mar 2026 to 10 Mar 2027.",
+      "sourceIds": [
+        "embassy-bsb-voa-hk",
+        "moht-voa"
+      ],
+      "entryBy": [
+        "air"
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "Tourist e-visa",
+      "nationalities": [
+        "AL",
+        "DZ",
+        "AR",
+        "AU",
+        "AT",
+        "BD",
+        "BY",
+        "BE",
+        "BT",
+        "BO",
+        "BA",
+        "BR",
+        "BN",
+        "BG",
+        "KH",
+        "CM",
+        "CA",
+        "CL",
+        "CN",
+        "CO",
+        "CR",
+        "CI",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EC",
+        "EG",
+        "ER",
+        "EE",
+        "FJ",
+        "FI",
+        "FR",
+        "GE",
+        "DE",
+        "GH",
+        "GR",
+        "GT",
+        "GN",
+        "HU",
+        "IS",
+        "IN",
+        "ID",
+        "IE",
+        "IL",
+        "IT",
+        "JM",
+        "JP",
+        "JO",
+        "KZ",
+        "KE",
+        "KP",
+        "KR",
+        "KW",
+        "KG",
+        "LA",
+        "LV",
+        "LT",
+        "LU",
+        "MY",
+        "MV",
+        "MT",
+        "MU",
+        "MX",
+        "MC",
+        "MN",
+        "MA",
+        "NP",
+        "NL",
+        "NZ",
+        "NO",
+        "PK",
+        "PA",
+        "PE",
+        "PH",
+        "PL",
+        "PT",
+        "QA",
+        "RO",
+        "RU",
+        "SA",
+        "RS",
+        "SG",
+        "SK",
+        "SI",
+        "ZA",
+        "ES",
+        "LK",
+        "SE",
+        "CH",
+        "TH",
+        "TR",
+        "UG",
+        "UA",
+        "GB",
+        "US",
+        "UY",
+        "UZ",
+        "VE",
+        "VN",
+        "TW",
+        "HK",
+        "MO"
+      ],
+      "maxStayDays": 28,
+      "stayRule": "Up to 28 days from arrival, single entry. The approval letter must be used within 90 days of issue.",
+      "feeUsd": 50,
+      "feeKnown": true,
+      "processingDays": 3,
+      "applyUrl": "https://evisa.moip.gov.mm/",
+      "needsOtherVisa": false,
+      "conditions": "Ordinary passports. Entry through Yangon, Mandalay or Nay Pyi Taw international airports, or the Kawthaung land checkpoint (some embassy pages also list Tachileik, Myawaddy, Tamu and Rih Khaw Dar). Not valid for cruise arrivals. Passport must be valid for at least 6 months. Upload a photo taken within the last 3 months and provide proof of a return ticket and a hotel booking. Pay by Visa, Mastercard or JCB card. The express service costs USD 56 and takes about 24 hours.",
+      "sourceIds": [
+        "moht-evisa-notice",
+        "embassy-kuwait-evisa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "moht-evisa-notice",
+      "title": "eVisa Application / Notice to Tourist",
+      "publisher": "Ministry of Hotels and Tourism, Myanmar",
+      "url": "https://tourism.gov.mm/en/e-visa",
+      "excerpt": "Lists 100 countries (Albania to Vietnam, including Luxembourg and Malaysia), plus Taiwan, Hong Kong and Macau, as eligible for the tourist eVisa. Stay 28 days, approval letter valid 90 days, processing at least 3 working days. Ports: Yangon, Mandalay and Nay Pyi Taw airports and Kawthaung. From 01 Sep 2022 Brunei, Cambodia, Indonesia, Laos, the Philippines and Thailand (14 days) and Vietnam (30 days) are visa-exempt via those airports, and Singapore for 30 days at all international checkpoints.",
+      "official": true
+    },
+    {
+      "id": "moht-voa",
+      "title": "Visa on Arrival",
+      "publisher": "Ministry of Hotels and Tourism, Myanmar",
+      "url": "https://tourism.gov.mm/de/information-pages/visa-on-arrival",
+      "excerpt": "Japan, Republic of Korea and Macau SAR, Hong Kong SAR, and China and India: visa on arrival fee USD 50, stay 30 days, no extension, international airports, tourist visas only, passport valid at least 6 months.",
+      "official": true
+    },
+    {
+      "id": "embassy-bsb-voa-jp-kr-mo",
+      "title": "Visa on Arrival for Japan, Republic of Korea, Macau (SAR of China) Nationals (Effective 21-10-2026)",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Brasilia",
+      "url": "https://myanmarbsb.org/_site/wp-content/uploads/2026/10/Visa-on-Arrival.pdf",
+      "excerpt": "Tourist Visa on Arrival are granted to Japan, Republic of Korea, Macau ... starting from 21-10-2026 for another trial period of one year ... Visa on Arrival fee: 50 USD, Stay duration: 30 days.",
+      "official": true
+    },
+    {
+      "id": "embassy-bsb-voa-hk",
+      "title": "Announcement of Visa on Arrival for Tourists From Hong Kong",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Brasilia",
+      "url": "https://myanmarbsb.org/_site/announcement-of-visa-on-arrival-for-tourists-from-hong-kong/",
+      "excerpt": "Extended one more year period of Tourist Visa on Arrival for Hong Kong ... from 11 March 2026 to 10 March 2027 ... at all International Airports in Myanmar. Dated 16 June 2026.",
+      "official": true
+    },
+    {
+      "id": "embassy-bsb-voa-cn-in",
+      "title": "Visa on Arrival for Chinese and Indian Nationals",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Brasilia",
+      "url": "https://myanmarbsb.org/_site/wp-content/uploads/2026/09/Visa-on-Arrival-for-Chinese-and-Indian-Nationals.pdf",
+      "excerpt": "Chinese nationals and Indian nationals visiting Myanmar by air will be eligible to apply for a Visa on Arrival (Tourist Visa) ... extended for the third time ... valid from 30 August 2026 to 29 August 2027.",
+      "official": true
+    },
+    {
+      "id": "embassy-bsb-belarus",
+      "title": "Announcement on visa exemption for holders of valid passports from Myanmar and Belarus",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Brasilia",
+      "url": "https://myanmarbsb.org/_site/announcement-on-visa-exemption-for-holders-of-valid-passports-from-myanmar-and-belarus/",
+      "excerpt": "The Agreement shall enter into force on 8 July 2026 ... entitled to stay ... without a visa for a period of (30) days ... (90) days within a calendar year.",
+      "official": true
+    },
+    {
+      "id": "mfa-by-belarus",
+      "title": "Belarus-Myanmar visa-free agreement",
+      "publisher": "Embassy of Belarus in Vietnam (Ministry of Foreign Affairs of Belarus)",
+      "url": "https://vietnam.mfa.gov.by/en/embassy/news/c06c43f26a7f0237.html",
+      "excerpt": "Agreement on mutual abolition of visas for ordinary passports in force from July 8, 2026. Visa-free stays up to 30 days per entry, 90 days per calendar year, through international border crossing points.",
+      "official": true
+    },
+    {
+      "id": "kdmid-russia",
+      "title": "Myanmar: information about the country",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of Russia",
+      "url": "https://www.kdmid.ru/docs/myanmar/information-about-the-country/",
+      "excerpt": "Under the Russia-Myanmar visa abolition agreement in force from 27 January 2026, Russian citizens may stay up to 30 days per visit and 90 days per calendar year. Not for residence, study or work. Departure only via Yangon, Mandalay or Naypyidaw international airports.",
+      "official": true
+    },
+    {
+      "id": "embassy-bsb-malaysia",
+      "title": "Note No. 54/4611(4)(2025) on visa exemption for Malaysia",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Brasilia",
+      "url": "https://myanmarbsb.org/_site/wp-content/uploads/2025/10/NV-54_46-11-4-2025.pdf",
+      "excerpt": "Myanmar has granted 14 days visa exemption to the Ordinary Passport holders of Malaysia, starting from 1st October 2025 on the reciprocal basis.",
+      "official": true
+    },
+    {
+      "id": "embassy-kuwait-evisa",
+      "title": "e-Visa",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Kuwait",
+      "url": "https://mekuwait.org/e-visa",
+      "excerpt": "Tourist e-Visa US$50 (express US$56), stay 28 days, approval letter valid 90 days, processing up to 3 working days. Ports: Yangon, Mandalay and Nay Pyi Taw airports; land borders Tachileik, Myawaddy, Kawthaung, Tamu and Rih Khaw Dar.",
+      "official": true
+    },
+    {
+      "id": "embassy-ottawa-tourist",
+      "title": "Tourist Visa",
+      "publisher": "Embassy of the Republic of the Union of Myanmar, Ottawa",
+      "url": "https://meottawa.org/?p=367",
+      "excerpt": "Fee $55.00 USD; about five business days; visa valid three months from issue; stay up to 28 days; passport valid at least six months with blank pages; form, two 5x7 cm photos, employment letter, flight itinerary.",
+      "official": true
+    },
+    {
+      "id": "wikipedia-visa-policy",
+      "title": "Visa policy of Myanmar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Myanmar",
+      "excerpt": "Used to cross-check the lists. Visa-exempt: Singapore 30 days; Russia, Belarus, Vietnam 30 days; Brunei, Cambodia, Indonesia, Laos, Malaysia, Philippines, Thailand 14 days. Visa on arrival: China, India, Hong Kong, Japan, South Korea, Macau. The e-visa list matches the official one.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Security: Myanmar has been in armed conflict since the February 2021 military takeover, and many Western governments advise against all or most travel. Visitors may go only to areas open to foreigners. Restricted areas are off-limits, and entry can be refused if security authorities object or the traveller is on the Immigration Department blacklist.",
+    "Closed borders: the Russian MFA says foreigners may generally enter and leave only by air through Yangon, Mandalay or Nay Pyi Taw. Official sources disagree on which land borders accept e-visas. The tourism ministry lists only Kawthaung; the Myanmar embassy in Kuwait also lists Tachileik, Myawaddy, Tamu and Rih Khaw Dar. Many land crossings are affected by fighting and may be closed. Travellers should plan to arrive by air.",
+    "Suspensions: tourist e-visa processing was suspended from 3 Apr 2025 after the 28 Mar 2025 earthquake and resumed on 22 Apr 2025. No 2026 suspension was found, but the e-visa portal (evisa.moip.gov.mm) did not render for automated checking. The lists come from the tourism ministry's copy of the e-visa notice, which has no last-updated date.",
+    "All visas on arrival are one-year trials that must be renewed. China and India run to 29 Aug 2027. Japan, South Korea and Macao run from 21 Oct 2026 for one year, so to about 20 Oct 2027. Hong Kong runs to 10 Mar 2027. Check for renewals near these dates.",
+    "The tourism ministry's visa-exemption notice (effective 1 Sep 2022) has not been updated for Malaysia (14 days from 1 Oct 2025), Russia (from 27 Jan 2026) or Belarus (from 8 Jul 2026). These come from Myanmar embassy and Russian/Belarusian MFA documents. The Belarus documents do not say whether the airport-only and tourist-only conditions apply.",
+    "Visa-exempt and visa-on-arrival travellers cannot extend their stay. Those wanting longer than 14 days (ASEAN group) are told to get an e-visa.",
+    "Embassy tourist visa fees and processing times differ by embassy (Ottawa: USD 55, about 5 business days). No single official fee exists, so it is marked unknown.",
+    "Visa on arrival requires two colour photos (1.2 x 1.5 inches). Travellers should carry them."
+  ],
+  "confidence": "high"
+}

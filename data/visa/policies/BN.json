@@ -1,0 +1,311 @@
+{
+  "id": "BN",
+  "destinations": [
+    "BN"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Brunei Darussalam visit visa and visa waiver rules",
+  "summary": "Holders of ordinary passports from 59 countries and territories can visit Brunei without a visa. The stay is 90 days for EU and EFTA countries, the UK, the US and Canada, 30 days for 10 countries such as Malaysia, Singapore and Japan, and 14 days for 15 others such as China, Indonesia and Thailand. Nationals of Australia, Kuwait, Saudi Arabia, Qatar and Bahrain can buy a visa on arrival. Everyone else must get a social/tourist visit visa from a Brunei mission abroad before travelling. All foreign visitors must also complete the free online E-Arrival Card at imm.gov.bn before arrival.",
+  "visa": {
+    "name": "Social / Tourist Visit Visa (Visa Lawatan Sosial)",
+    "feeAmount": 20,
+    "feeCurrency": "BND",
+    "feeUsd": 15,
+    "feeKnown": true,
+    "processingDays": 5,
+    "processingNote": "MFA: 3 working days (not counting the day of submission) for Category B nationalities, and 14 working days for Category A nationalities (Afghanistan, Algeria, Brazil, Cuba, Egypt, Iran, Iraq, Jordan, North Korea, Lebanon, Libya, Mexico, Nigeria, Pakistan, Sudan, Syria, Vatican). Apply in person at the nearest Brunei mission. If your country has no mission, send the application by secured courier with a prepaid return envelope. You may be interviewed.",
+    "maxStayDays": 30,
+    "stayRule": "Stay length is set by the mission on the visa. Official pages give no single maximum, and 30 days is the figure usually reported (not officially confirmed).",
+    "applyUrl": "https://www.mfa.gov.bn/Pages/visa-information.aspx",
+    "applyAt": "Nearest Brunei Darussalam mission abroad (embassy or high commission), in person or by secured courier",
+    "documents": [
+      "Completed visa application form",
+      "Passport (copy) valid for at least six months",
+      "Two recent colour passport-sized photographs",
+      "Copy of confirmed return flight ticket",
+      "Proof of accommodation in Brunei (hotel booking or address of stay)",
+      "Applicant's contact details"
+    ],
+    "passportValidity": "At least 6 months beyond the date of arrival. The passport must not be damaged and must have blank pages."
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa waiver (Category D1)",
+      "nationalities": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "IS",
+        "LI",
+        "NO",
+        "CH",
+        "CA",
+        "GB",
+        "US"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days per visit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Tourist or social visits only. Business or professional visits need a visa sponsored by a Brunei company. For the UK, only full British citizen passports qualify. Passport valid 6 months. E-Arrival Card at imm.gov.bn before arrival.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-d1",
+        "govuk-brunei"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa waiver (Category D2)",
+      "nationalities": [
+        "JP",
+        "KR",
+        "LA",
+        "MY",
+        "NZ",
+        "OM",
+        "SG",
+        "TR",
+        "UA",
+        "AE"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per visit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Tourist or social visits only. Business or professional visits need a sponsored visa. Passport valid 6 months. E-Arrival Card at imm.gov.bn before arrival.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-d2"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa waiver (Category D3)",
+      "nationalities": [
+        "KH",
+        "CN",
+        "CR",
+        "HK",
+        "ID",
+        "XK",
+        "MO",
+        "MV",
+        "MM",
+        "PE",
+        "PH",
+        "RU",
+        "TW",
+        "TH",
+        "VN"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days per visit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Tourist or social visits only. Business or professional visits need a sponsored visa. Passport valid 6 months. E-Arrival Card at imm.gov.bn before arrival.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-d3"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visa on arrival (Category C1)",
+      "nationalities": [
+        "AU",
+        "KW"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days",
+      "feeUsd": 15,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "BND 20 single entry, BND 30 (about USD 23) multiple entry. Fill in the visa form and arrival card handed out on incoming flights. E-Arrival Card at imm.gov.bn before arrival.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-c1",
+        "wiki-visa-policy"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visa on arrival (Categories C2-C4)",
+      "nationalities": [
+        "SA",
+        "QA",
+        "BH"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "14 days according to the MFA category pages. Timatic-based secondary sources say 30 days.",
+      "feeUsd": 15,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "BND 20 single entry. Qatar and Bahrain can also get a multiple-entry visa for BND 30. Fill in the visa form and arrival card handed out on incoming flights. E-Arrival Card at imm.gov.bn before arrival.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-c2",
+        "mfa-c3",
+        "mfa-c4",
+        "wiki-visa-policy"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mfa-visa-info",
+      "title": "Visa Information (country-by-country category table)",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "url": "https://www.mfa.gov.bn/Pages/visa-information.aspx",
+      "excerpt": "Each country is linked to a category. Category A and B: visa required, apply through the nearest Brunei mission abroad. Category C: visa on arrival. Category D: no visa required. D1 (90 days) lists the EU states, Iceland, Liechtenstein, Norway, Switzerland, Canada, the UK and the US. D2 (30 days) lists Japan, Korea, Laos, Malaysia, New Zealand, Oman, Singapore, Turkey, Ukraine and the UAE. D3 (14 days) lists Cambodia, China, Costa Rica, Hong Kong, Indonesia, Kosovo, Macau, Maldives, Myanmar, Peru, the Philippines, Russia, Chinese Taipei, Thailand and Viet Nam. Australia and Kuwait are C1, Saudi Arabia C2, Qatar C3, Bahrain C4.",
+      "official": true
+    },
+    {
+      "id": "mfa-d1",
+      "title": "Visa Information - Category D1",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "url": "https://www.mfa.gov.bn/Pages/D1---D90.aspx",
+      "excerpt": "Foreign nationals of countries under this category do not require any visas to enter Brunei Darussalam, for a stay of up to 90 days.",
+      "official": true
+    },
+    {
+      "id": "mfa-d2",
+      "title": "Visa Information - Category D2",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "url": "https://www.mfa.gov.bn/Pages/D2---D30.aspx",
+      "excerpt": "Visa waiver for stays of up to 30 days. A visa is required for longer stays and for business or professional visits.",
+      "official": true
+    },
+    {
+      "id": "mfa-d3",
+      "title": "Visa Information - Category D3",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "url": "https://www.mfa.gov.bn/Pages/D3---D14.aspx",
+      "excerpt": "Do not require any visas to enter Brunei Darussalam. Stay of up to 14 days.",
+      "official": true
+    },
+    {
+      "id": "mfa-c1",
+      "title": "Visa Information - Category C1",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "url": "https://www.mfa.gov.bn/Pages/C1---CS30.aspx",
+      "excerpt": "Holders of all types of passports under this category may apply visa (visa on arrival) upon entry. Single/multiple entry, 30 days, BND20.00/BND30.00.",
+      "official": true
+    },
+    {
+      "id": "mfa-c2",
+      "title": "Visa Information - Category C2",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "url": "https://www.mfa.gov.bn/Pages/C2---CM30.aspx",
+      "excerpt": "Visa on arrival, single entry. Visa duration: 14 days. Fees: BND20.00.",
+      "official": true
+    },
+    {
+      "id": "mfa-c3",
+      "title": "Visa Information - Category C3",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "url": "https://www.mfa.gov.bn/Pages/C3---CE14.aspx",
+      "excerpt": "Visa on arrival, single or multiple entry, 14 days, BND 20.00.",
+      "official": true
+    },
+    {
+      "id": "mfa-c4",
+      "title": "Visa Information - Category C4",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "url": "https://www.mfa.gov.bn/Pages/c4.aspx",
+      "excerpt": "Visa on arrival, single or multiple entry, 14 days, BND 20.00 / BND 30.00.",
+      "official": true
+    },
+    {
+      "id": "mfa-cat-b",
+      "title": "Visa Information - Category B",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "url": "https://www.mfa.gov.bn/Pages/Category-B.aspx",
+      "excerpt": "Social/tourist visit: apply in person at a Brunei mission, or by secured courier where there is no mission. Application form, passport valid at least six months, two photos, confirmed return ticket, proof of accommodation, contact details. Fee BND 20.00. Processing three working days.",
+      "official": true
+    },
+    {
+      "id": "mfa-cat-a",
+      "title": "Visa Information - Category A",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "url": "https://www.mfa.gov.bn/Pages/Category-A.aspx",
+      "excerpt": "Social visits: same documents, fee BND 20.00. Processing time 14 working days, excluding the submission date.",
+      "official": true
+    },
+    {
+      "id": "govuk-brunei",
+      "title": "Brunei entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/brunei/entry-requirements",
+      "excerpt": "Holders of a full British citizen passport can visit as tourists for up to 90 days without a visa. The passport must be valid for at least 6 months from arrival. Submit the e-arrival declaration at imm.gov.bn before travel.",
+      "official": true
+    },
+    {
+      "id": "inrd-home",
+      "title": "Immigration and National Registration Department - visit visa and E-Arrival Card",
+      "publisher": "Immigration and National Registration Department, Brunei Darussalam",
+      "url": "https://www.immigration.gov.bn/visa-lawatan-diplomatik/",
+      "excerpt": "Visit visa for social visits. The required documents and the application form are given as PDFs. The E-Arrival Card is registered at imm.gov.bn.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Brunei",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Brunei",
+      "excerpt": "Visa exemption for 90, 30 or 14 days by nationality, matching the MFA lists. Visa on arrival for 30 days for Australia, Bahrain, Kuwait, Qatar and Saudi Arabia: B$20 single entry, B$30 multiple entry for Australia, Bahrain and Qatar. Recent changes: China (8 Mar 2025), Taiwan (23 Jun 2025), Kosovo (3 Jul 2025).",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "How long a visa on arrival lets you stay is disputed. The MFA category pages give 14 days for Saudi Arabia (C2), Qatar (C3) and Bahrain (C4) and 30 days for Australia and Kuwait (C1). Wikipedia and other Timatic-based sources give 30 days for all five. The dataset uses the shorter official figure, so travellers from SA, QA and BH should check with Brunei immigration before planning a stay over 14 days.",
+    "Multiple-entry visas on arrival (BND 30) are listed for C1 (Australia, Kuwait), C3 (Qatar) and C4 (Bahrain). Wikipedia names only Australia, Bahrain and Qatar for multiple entry. The figure used is the single-entry fee (BND 20, about USD 15).",
+    "The MFA gives no maximum stay for the standard social visit visa. The 30 days used here is the figure secondary sources usually report, not an official one.",
+    "The UK visa waiver applies only to full British citizen passports (and, per Wikipedia, those with right of abode). Holders of other British nationality passports (BN(O), BOTC, BOC, BPP, BS) should check with Brunei immigration.",
+    "Israel is not listed on the MFA visa table. Secondary sources (Wikipedia, Wego) report that Israeli passport holders are refused entry, even for transit. No official source states this.",
+    "No official source shows that a valid Schengen, UK or US visa or residence permit exempts anyone from the Brunei visa, and Brunei has no e-visa or ETA scheme for tourists. The E-Arrival Card (imm.gov.bn, within about 72 hours before arrival) is a free registration, not a visa, but it is required for all foreign visitors and airlines may ask for it at check-in.",
+    "Media reports from April 2026 (Scandasia, Asianspeech, VisaVerge, Wego) say Brunei opened visa-free access to 'over 90 countries'. No official announcement was found, and the MFA table checked on 2026-11-28 still shows the 59 visa-exempt nationalities listed here. The reports appear to count the existing exemption and visa-on-arrival lists.",
+    "Monaco and San Marino are listed by the MFA as Category B (visa required), although Wikipedia's 'EFTA/EU' wording might suggest otherwise. Andorra and Vatican are also visa-required (B and A).",
+    "Thailand, China and Kosovo are exempt for ordinary passports (14 days). India, Bangladesh, Pakistan, Mongolia, Timor-Leste, Tajikistan, Morocco and Iran are exempt only for diplomatic or official passports. Their ordinary passports need a visa (Category A for Pakistan and Iran, otherwise B).",
+    "The MFA visa table shows no last-updated date. Its latest announcement is dated 18 November 2026."
+  ],
+  "confidence": "medium"
+}

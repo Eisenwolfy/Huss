@@ -1,0 +1,443 @@
+{
+  "id": "HK",
+  "destinations": [
+    "HK"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Hong Kong SAR visitor entry rules",
+  "summary": "Hong Kong runs its own entry rules, separate from mainland China. About 170 nationalities can visit visa-free. The allowed stay depends on nationality: 180 days for British citizens, 90 days for EU and many others, then 30, 14 or 7 days. Indian nationals must complete a free online pre-arrival registration first, and so must Taiwan residents who travel on a Taiwan passport. About 46 nationalities need a visit visa from the Immigration Department. It is issued as an e-Visa, costs HK$330 and normally takes about four weeks.",
+  "visa": {
+    "name": "Visit visa / entry permit for the HKSAR (issued as an e-Visa)",
+    "feeAmount": 330,
+    "feeCurrency": "HKD",
+    "feeUsd": 42,
+    "feeKnown": true,
+    "processingDays": 28,
+    "processingNote": "ImmD says it normally takes about four weeks to process a visit/transit visa or entry permit application after all required documents are received. Tour-group applicants from Cambodia, Laos, Myanmar and Vietnam may be processed in about two weeks. Fee is the ImmD 'ordinary visa - others' fee; applications lodged through a Chinese mission or visa centre may carry a different service charge.",
+    "maxStayDays": 30,
+    "stayRule": "Limit of stay is set by the Immigration Department on each visa case by case; no fixed maximum is published for visit visas. 30 days is a conservative typical figure, not an official limit.",
+    "applyUrl": "https://www.immd.gov.hk/eng/services/visas/visit_transit.html",
+    "applyAt": "Online through GovHK, or by post (directly or through a local sponsor) to the Immigration Department, Hong Kong; overseas applicants can also lodge in person at the nearest Chinese diplomatic or consular mission (some use the Chinese Visa Application Service Center). Indian nationals must apply directly to the Immigration Department.",
+    "documents": [
+      "Completed application form ID 1003A (plus ID 1003B if there is a local sponsor)",
+      "One recent photograph",
+      "Copy of the passport / travel document",
+      "Proof of adequate funds for the stay",
+      "Proof of travel arrangements (onward or return ticket, except when travelling on to the Chinese Mainland or Macao)",
+      "Purpose-of-visit evidence such as an itinerary or invitation letter",
+      "Sponsor documents where applicable (business registration certificate, or HKID card copy)",
+      "Certified English or Chinese translation of any document in another language"
+    ],
+    "passportValidity": "ImmD publishes no fixed minimum; the travel document must be valid with adequate returnability to the country of residence or citizenship. UK government advice says at least one month beyond the date of departure from Hong Kong. Indian PAR requires at least six months. No blank-page rule is published."
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free visit (British citizens)",
+      "nationalities": [
+        "GB"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "Up to 180 days per visit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "British citizens only. British Overseas Territories citizens, British Overseas citizens, British subjects and British Protected Persons get 90 days. BN(O) passports are not recognised for immigration clearance.",
+      "sourceIds": [
+        "immd-visa-table"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free visit (Macao permanent residents)",
+      "nationalities": [
+        "MO"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "Up to 180 days per visit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Travel on the Macao smart permanent identity card, or the Visit Permit for Residents of Macao SAR to HKSAR with proof of permanent residence. Non-permanent residents get 30 days. The MSAR passport alone only gives a 7-day transit stay with an onward booking.",
+      "sourceIds": [
+        "immd-chinese-arrangements"
+      ],
+      "residentsOf": [
+        "MO"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free visit (90 days)",
+      "nationalities": [
+        "AD",
+        "AI",
+        "AG",
+        "AR",
+        "AU",
+        "AT",
+        "BS",
+        "BB",
+        "BE",
+        "BZ",
+        "BM",
+        "BW",
+        "BR",
+        "IO",
+        "VG",
+        "BN",
+        "BG",
+        "CA",
+        "KY",
+        "CL",
+        "CO",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "DM",
+        "EC",
+        "EG",
+        "EE",
+        "FK",
+        "FO",
+        "FJ",
+        "FI",
+        "FR",
+        "DE",
+        "GI",
+        "GR",
+        "GL",
+        "GD",
+        "GY",
+        "HU",
+        "IS",
+        "IE",
+        "IL",
+        "IT",
+        "JM",
+        "JP",
+        "KE",
+        "KI",
+        "KR",
+        "LV",
+        "LI",
+        "LT",
+        "LU",
+        "MW",
+        "MY",
+        "MV",
+        "MT",
+        "MU",
+        "MX",
+        "MC",
+        "MS",
+        "NA",
+        "NR",
+        "NL",
+        "NZ",
+        "NO",
+        "PG",
+        "PN",
+        "PL",
+        "PT",
+        "RO",
+        "SA",
+        "SC",
+        "SG",
+        "SK",
+        "SI",
+        "SH",
+        "ES",
+        "KN",
+        "LC",
+        "VC",
+        "SM",
+        "SE",
+        "CH",
+        "TZ",
+        "GS",
+        "TO",
+        "TT",
+        "TR",
+        "TC",
+        "TV",
+        "UY",
+        "US",
+        "VU",
+        "VE",
+        "ZM",
+        "ZW"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days per visit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Visa still required for: US diplomatic passports, Tongan National and Tongan Protected Persons passports, Tuvalu passports with nationality stated as 'I-TUVALU', and Uruguay passports issued under Decree 289/90. Territory codes (AI, BM, IO, VG, KY, FK, GI, MS, PN, SH, GS, TC) mean holders of British Overseas Territories citizen passports.",
+      "sourceIds": [
+        "immd-visa-table",
+        "wiki-hk-visa-policy"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free visit (30 days)",
+      "nationalities": [
+        "AM",
+        "BH",
+        "BY",
+        "BO",
+        "CV",
+        "CR",
+        "DO",
+        "SV",
+        "GE",
+        "GT",
+        "HN",
+        "ID",
+        "JO",
+        "KW",
+        "MA",
+        "NI",
+        "OM",
+        "PA",
+        "PY",
+        "PE",
+        "QA",
+        "WS",
+        "SB",
+        "ZA",
+        "TH",
+        "TN",
+        "UG",
+        "AE"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per visit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Visa still required for Costa Rican provisional passports, the Costa Rican 'Documento de Identidad y Viaje', and special Peruvian passports. Nicaragua and Solomon Islands were restored to visa-free status on 26 August 2026.",
+      "sourceIds": [
+        "immd-visa-table",
+        "immd-press-nicaragua-solomon"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free visit (14 days)",
+      "nationalities": [
+        "AL",
+        "DZ",
+        "BJ",
+        "BT",
+        "BA",
+        "BF",
+        "TD",
+        "KM",
+        "DJ",
+        "GQ",
+        "GA",
+        "GN",
+        "HT",
+        "KZ",
+        "LS",
+        "MG",
+        "ML",
+        "MH",
+        "MR",
+        "FM",
+        "MN",
+        "ME",
+        "MZ",
+        "NE",
+        "MK",
+        "PW",
+        "PH",
+        "RU",
+        "ST",
+        "RS",
+        "SR",
+        "UA",
+        "VA"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days per visit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Albania and Serbia: biometric passports only. Non-biometric passports, and Serbian passports issued by the Coordination Directorate in Belgrade, need a visa. Vatican service passports need a visa.",
+      "sourceIds": [
+        "immd-visa-table"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free visit (7 days, nationals not listed)",
+      "nationalities": [
+        "TL"
+      ],
+      "maxStayDays": 7,
+      "stayRule": "Up to 7 days per visit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "ImmD gives 7 days to 'nationals of other foreign countries' who are not named in its table. Timor-Leste is the only sovereign state found unlisted. Kosovo passports are excluded here because they are reported as not accepted (see caveats).",
+      "sourceIds": [
+        "immd-visa-table",
+        "wiki-hk-visa-policy"
+      ]
+    },
+    {
+      "requirement": "eta",
+      "label": "Pre-arrival Registration (PAR) for Indian nationals",
+      "nationalities": [
+        "IN"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days per visit; registration valid 6 months for multiple visits",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "https://www.gov.hk/en/apps/immdes2indianparreg.htm",
+      "needsOtherVisa": false,
+      "conditions": "Must be completed online before travel. The result is instant. Print the notification slip on A4, sign it and carry it with the linked passport. The passport must be valid at least 6 months. Not needed by holders of a valid HK visa, an HKSAR Travel Pass, or e-Channel enrolment. If registration fails, a visit visa is required.",
+      "sourceIds": [
+        "immd-india-par",
+        "immd-visa-table"
+      ]
+    },
+    {
+      "requirement": "eta",
+      "label": "Pre-arrival Registration (PAR) for Taiwan residents",
+      "nationalities": [
+        "TW"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per landing; registration valid 2 months for 2 entries",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "https://www.gov.hk/en/apps/immdes2taiwanparreg.htm",
+      "needsOtherVisa": false,
+      "conditions": "For Chinese residents of Taiwan who were born in Taiwan, or who were born elsewhere and were previously admitted to HK as a Taiwan resident. They must hold no travel document from outside Taiwan, except the Mainland Travel Permit for Taiwan Residents. They need a travel document valid for re-entry to Taiwan for at least 6 months. Those not eligible apply for an entry permit on form ID 78D or ID 78H.",
+      "sourceIds": [
+        "immd-taiwan-par",
+        "immd-chinese-arrangements"
+      ],
+      "residentsOf": [
+        "TW"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "immd-visa-table",
+      "title": "Visit Visa / Entry Permit Requirements for the HKSAR",
+      "publisher": "Immigration Department, HKSAR Government",
+      "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+      "excerpt": "Table items 1 to 225 list the visa-free period for each nationality: 180, 90, 30, 14 or 7 days, or Visa Required. Item 225: 'Nationals of other foreign countries do not require visas for a visit - 7 Days'. India: '14 Days - Pre-arrival registration required'. Page updated August 2026 (footer 22-09-2026).",
+      "official": true
+    },
+    {
+      "id": "immd-visit-transit",
+      "title": "Visit / Transit Visa or Entry Permit",
+      "publisher": "Immigration Department, HKSAR Government",
+      "url": "https://www.immd.gov.hk/eng/services/visas/visit_transit.html",
+      "excerpt": "Apply online via GovHK, by post or through a local sponsor, or at a Chinese diplomatic or consular mission. Form ID 1003A (and 1003B), photo, travel document copy, proof of funds and travel arrangements. Normally about four weeks to process after all documents are received. Approved applicants get an e-Visa.",
+      "official": true
+    },
+    {
+      "id": "immd-fees",
+      "title": "Fee tables - Immigration Regulations",
+      "publisher": "Immigration Department, HKSAR Government",
+      "url": "https://www.immd.gov.hk/eng/services/fee-tables/index.html",
+      "excerpt": "1. Ordinary visa ... (b) others $330. 2. Transit visa $170.",
+      "official": true
+    },
+    {
+      "id": "immd-india-par",
+      "title": "Pre-arrival Registration for Indian Nationals",
+      "publisher": "Immigration Department, HKSAR Government",
+      "url": "https://www.immd.gov.hk/eng/services/visas/pre-arrival_registration_for_indian_nationals.html",
+      "excerpt": "Free of charge online; valid for six months for multiple visits of up to 14 days each; the passport must be valid for at least six months; result shown instantly. Last revised 05-11-2026.",
+      "official": true
+    },
+    {
+      "id": "immd-taiwan-par",
+      "title": "Pre-arrival Registration for Taiwan Residents",
+      "publisher": "Immigration Department, HKSAR Government",
+      "url": "https://www.immd.gov.hk/eng/services/visas/pre-arrival_registration_for_taiwan_residents.html",
+      "excerpt": "Free of charge; valid for two months and good for two entries, with a stay of up to 30 days as a visitor on each landing.",
+      "official": true
+    },
+    {
+      "id": "immd-chinese-arrangements",
+      "title": "Arrangements for Entry to the HKSAR for Mainland, Macao, Taiwan and Overseas Chinese Residents",
+      "publisher": "Immigration Department, HKSAR Government",
+      "url": "https://www.immd.gov.hk/eng/services/visas/overseas-chinese-entry-arrangement.html",
+      "excerpt": "Macao permanent residents may visit for 180 days; non-permanent residents 30 days. MSAR passport holders may transit for 7 days. Mainland residents visit on an Exit-entry Permit for Travelling to and from Hong Kong and Macao with an exit endorsement. Holders of the Mainland Travel Permit for Taiwan Residents may stay up to 30 days.",
+      "official": true
+    },
+    {
+      "id": "immd-press-nicaragua-solomon",
+      "title": "Visa-free access to Hong Kong for holders of passports of Nicaragua and Solomon Islands",
+      "publisher": "HKSAR Government press release",
+      "url": "https://www.info.gov.hk/gia/general/202607/27/P2026072700708.htm",
+      "excerpt": "Nationals of Nicaragua and Solomon Islands may visit Hong Kong visa-free for up to 30 days (effective 26 August 2026 per secondary reports).",
+      "official": true
+    },
+    {
+      "id": "immd-press-abtc",
+      "title": "Extension of period of stay for holders of APEC Business Travel Card",
+      "publisher": "Immigration Department, HKSAR Government",
+      "url": "https://www.immd.gov.hk/eng/press/press-releases/20261030a.html",
+      "excerpt": "From 1 November 2026, ABTC holders with HKSAR pre-clearance may stay visa-free for up to 90 days (previously 60).",
+      "official": true
+    },
+    {
+      "id": "ukgov-hk-entry",
+      "title": "Hong Kong entry requirements - Foreign travel advice",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/hong-kong/entry-requirements",
+      "excerpt": "Passport must be valid for at least one month after the date you plan to leave Hong Kong.",
+      "official": true
+    },
+    {
+      "id": "wiki-hk-visa-policy",
+      "title": "Visa policy of Hong Kong",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Hong_Kong",
+      "excerpt": "Cross-check of the 90/30/14/7-day lists (7 days: Timor-Leste). Notes that entry and transit are refused to Kosovo passport holders (citing Timatic).",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Mainland Chinese residents cannot use these routes. They visit on an Exit-entry Permit for Travelling to and from Hong Kong and Macao (Two-way Permit) with an exit endorsement from the mainland Public Security Bureau. A PRC passport gives only a 7-day transit stay. Overseas Chinese who hold PRC passports need an entry permit for visits. For this reason CN is in no group.",
+    "Hong Kong has no visa waiver for holders of a Schengen, UK or US visa or residence permit, so there is no needsOtherVisa group.",
+    "Taiwan residents who hold the Mainland Travel Permit for Taiwan Residents may enter visa-free for 30 days on that permit, with no PAR. The TW group above covers travel on a Taiwan passport, which needs PAR.",
+    "Kosovo (XK): the official table does not list Kosovo, so in principle it would fall under the 7-day 'other foreign countries' row. However, Hong Kong and China do not recognise Kosovo passports, and Timatic, as cited by Wikipedia, says entry and transit are refused. Kosovo is therefore left out of all groups. Travellers should use another passport or confirm with ImmD.",
+    "The visit visa maxStayDays of 30 is an estimate, not an official figure. ImmD sets the limit of stay on each visa and publishes no fixed maximum.",
+    "Passport validity: ImmD publishes no general minimum. One month beyond departure comes from UK government advice, and Indian PAR requires six months.",
+    "Visa-required nationals are marked with symbols on the ImmD page. Those marked * or ※ (e.g. Afghanistan, Iran, Iraq, Nigeria, Pakistan, Syria) need a visa even for airside transit.",
+    "Vietnam, Cambodia, Laos and Myanmar nationals may apply for multiple-journey visit visas (Vietnam from 25 Oct 2023, the other three from 16 Oct 2024). Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan were added from 17 Sep 2025. Tour-group visas for the first four take about 2 weeks.",
+    "From 1 Nov 2026, APEC Business Travel Card holders with HKSAR pre-clearance may stay up to 90 days visa-free for business. This does not apply to tourists.",
+    "Nicaragua and Solomon Islands were restored to 30-day visa-free entry from 26 August 2026 (announced 27 July 2026).",
+    "Rows on the ImmD page with no ISO code are covered by the GB-related groups: BOTC/BOC/British subject passports, British Antarctic Territory, the Sovereign Base Areas of Akrotiri and Dhekelia, and the US Trust Territory of the Pacific Islands passports (14 days). The 90-day list also includes holders of overseas-territory passports under codes such as AI, BM, KY, VG, GI, FK, MS, PN, SH, TC, IO and GS.",
+    "The visit visa fee is HK$330 when paid to ImmD. Chinese missions or visa centres may charge different fees."
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "KZ",
+  "name": "Kazakhstan entry and visa rules",
+  "destinations": [
+    "KZ"
+  ],
+  "pages": [
+    {
+      "id": "mfa-visa-regime-table",
+      "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6764?lang=en",
+      "title": "Visa regime of the Republic of Kazakhstan for foreign citizens",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Kazakhstan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-tbilisi-qazeta",
+      "url": "https://www.gov.kz/org/mfa-tbilisi/press/news/details/1325495?lang=en",
+      "title": "On the introduction of the QazETA electronic entry permit to Kazakhstan",
+      "publisher": "Embassy of the Republic of Kazakhstan in Georgia (gov.kz)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "vmp-portal",
+      "url": "https://www.vmp.gov.kz/en",
+      "title": "Visa and Migration Portal: e-visa service",
+      "publisher": "Ministry of Internal Affairs of the Republic of Kazakhstan (vmp.gov.kz)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-london-visa-info",
+      "url": "https://www.gov.kz/memleket/entities/mfa-london/press/article/details/7002?lang=en",
+      "title": "Information about visa",
+      "publisher": "Embassy of the Republic of Kazakhstan in the United Kingdom",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-busan-qazeta",
+      "url": "https://www.gov.kz/memleket/entities/mfa-busan/press/news/details/1143480?lang=en",
+      "title": "QazETA digital platform for foreign nationals (19 January 2026)",
+      "publisher": "Consulate General of the Republic of Kazakhstan in Busan (MFA)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-busan-eta-nov2026",
+      "url": "https://www.gov.kz/memleket/entities/mfa-busan/press/news/details/1324411?lang=en",
+      "title": "Electronic travel authorisation for the Republic of Kazakhstan (5 November 2026)",
+      "publisher": "Consulate General of the Republic of Kazakhstan in Busan (MFA)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-evisa",
+      "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6720?lang=en",
+      "title": "E-visa of the Republic of Kazakhstan (updated 7 November 2023)",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Kazakhstan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-kl-tourist-visa",
+      "url": "https://www.gov.kz/memleket/entities/mfa-kuala-lumpur/press/article/details/139553?lang=en",
+      "title": "Tourist visa (B12) (updated 8 November 2023)",
+      "publisher": "Embassy of the Republic of Kazakhstan in Malaysia",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "KZ",
+      "url": "https://www.gov.kz/memleket/entities/mfa/page/contacts/contacts/contacts/contacts/contacts/contacts/contacts/contacts/kontakty-zagranuchrezhdeniy-kazahstana?lang=en",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Kazakhstan",
+      "note": "Each row's 'go to the website' link leads to the mission's section of gov.kz (gov.kz/memleket/entities/mfa-<city>), which opens in Kazakh; ?lang=en or ?lang=ru switch it."
+    }
+  ]
+}

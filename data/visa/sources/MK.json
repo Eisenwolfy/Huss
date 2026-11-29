@@ -1,0 +1,73 @@
+{
+  "id": "MK",
+  "name": "North Macedonia short-stay entry rules",
+  "destinations": [
+    "MK"
+  ],
+  "pages": [
+    {
+      "id": "mfa-do-you-need-visa",
+      "url": "https://mfa.gov.mk/en-GB/konzularni-uslugi/dali-ti-e-potrebna-viza",
+      "title": "Do you need a visa?",
+      "publisher": "Ministry of Foreign Affairs and Foreign Trade of the Republic of North Macedonia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-entry-requirements",
+      "url": "https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm",
+      "title": "Visa requirements for entering the Republic of North Macedonia",
+      "publisher": "Ministry of Foreign Affairs and Foreign Trade of the Republic of North Macedonia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-visa-types",
+      "url": "https://mfa.gov.mk/en-GB/konzularni-uslugi/vidovi-vizi-za-vlez-vo-rsm",
+      "title": "Types of entry visas for the Republic of North Macedonia",
+      "publisher": "Ministry of Foreign Affairs and Foreign Trade of the Republic of North Macedonia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-visa-procedure",
+      "url": "https://mfa.gov.mk/en-GB/konzularni-uslugi/postapka-za-izdavanje-na-viza",
+      "title": "Visa Application Procedure",
+      "publisher": "Ministry of Foreign Affairs and Foreign Trade of the Republic of North Macedonia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "fcdo-entry",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-macedonia/entry-requirements",
+      "title": "North Macedonia entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "hk-gov-2009",
+      "url": "https://www.info.gov.hk/gia/general/200905/06/P200905060292_print.htm",
+      "title": "Visa-free access to the Republic of Macedonia for HKSAR passport holders",
+      "publisher": "Hong Kong SAR Government (info.gov.hk)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "hk-immd-list",
+      "url": "https://www.immd.gov.hk/eng/service/travel_document/visa_free_access.html",
+      "title": "Visa-free access or visa-on-arrival for HKSAR Passport",
+      "publisher": "Hong Kong Immigration Department",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "macao-gcs-2010",
+      "url": "https://www.gcs.gov.mo/news/detail/en/N10CORyUzS",
+      "title": "Macao SAR passport holders exempted from visa requirements for Macedonia",
+      "publisher": "Government Information Bureau of the Macao SAR",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

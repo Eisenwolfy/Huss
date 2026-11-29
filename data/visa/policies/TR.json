@@ -1,0 +1,566 @@
+{
+  "id": "TR",
+  "destinations": [
+    "TR"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "Türkiye visa regime for foreigners (visa exemption, e-Visa and sticker visa)",
+  "summary": "Ordinary-passport holders of about 90 countries can visit Türkiye visa-free, mostly for 90 days in any 180. This includes the EU states except Cyprus, the UK, the US, Canada, Australia and, since 2 January 2026, China. A few nationalities get 30 or 60 days, and Algerian, Iraqi and Libyan citizens are exempt only outside set age bands. About 20 mainly Caribbean, island and Asian nationalities can buy an e-Visa at evisa.gov.tr without conditions. Nationals of countries such as India, Pakistan, Bangladesh, the Philippines and Egypt can get a 30-day e-Visa only if they hold a valid Schengen, US, UK or Irish visa or residence permit. Everyone else needs a sticker visa from a Turkish embassy or consulate, applied for through visa.gov.tr.",
+  "visa": {
+    "name": "Tourist/Businessperson visa (sticker visa, 'Touristic Visit' category)",
+    "feeAmount": 0,
+    "feeCurrency": "USD",
+    "feeUsd": 0,
+    "processingDays": 30,
+    "processingNote": "The MFA advises applying at least one month before travel to avoid delays from processing. The Dushanbe embassy guide says the law allows up to 90 days for a decision but most applications are decided sooner. The fee depends on nationality, number of entries and the mission. Examples: Dushanbe charges USD 60 single entry and USD 190 multiple entry, cash only. Jakarta announced USD 180 in January 2026, including the service fee and the compulsory insurance. Fees are not refunded if the visa is refused.",
+    "maxStayDays": 90,
+    "stayRule": "At most 90 days per visa, and no more than 90 days in any 180-day period for all foreigners. Longer stays need a short-term residence permit.",
+    "applyUrl": "https://www.visa.gov.tr",
+    "applyAt": "Pre-application and appointment online at visa.gov.tr, then in person at the Turkish embassy or consulate (or its visa application centre) covering the applicant's place of residence. Applicants who qualify for an e-Visa are redirected to evisa.gov.tr.",
+    "documents": [
+      "Passport valid for at least 6 months plus the intended stay, with at least 2 blank pages; old passports and visas if any",
+      "Visa pre-application form from visa.gov.tr, signed",
+      "2 biometric photos (5x5 cm, white background, taken within the last 6 months)",
+      "Proof of finances (bank statements for the last 3–6 months, salary or employment letter, business registration)",
+      "Round-trip flight reservation",
+      "Hotel reservation, or a notarised invitation letter from a host in Türkiye (with the host's Turkish ID number, address, and a commitment to cover board and lodging)",
+      "Travel health insurance valid in Türkiye for the whole stay (required for all applicants)",
+      "Tour operator letter if travelling on a tour",
+      "Applicants under 18: written consent from both parents, or custody documents",
+      "Some missions also ask for a criminal record certificate (Dushanbe, for example)",
+      "Visa fee (cash at many missions)"
+    ],
+    "passportValidity": "By law (Law 6458, art. 7.1b) the passport must remain valid for at least 60 days beyond the permitted stay. For a 90-day stay that means 150 days of validity on entry. The MFA advises at least 6 months' validity from arrival, and missions require 6 months plus the stay and 2 blank pages for sticker visa applications. Citizens of DE, BE, FR, GE, NL, ES, CH, IT, LI, LU, MT, PT, GR and the TRNC who enter with a national ID card are exempt from the 60-day rule.",
+    "feeKnown": false
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (90 days)",
+      "nationalities": [
+        "AL",
+        "AD",
+        "AR",
+        "AU",
+        "AT",
+        "AZ",
+        "BH",
+        "BE",
+        "BZ",
+        "BO",
+        "BA",
+        "BR",
+        "BG",
+        "CA",
+        "CL",
+        "CN",
+        "CO",
+        "HR",
+        "CZ",
+        "DK",
+        "EC",
+        "SV",
+        "EE",
+        "FI",
+        "FR",
+        "GE",
+        "DE",
+        "GR",
+        "GT",
+        "HN",
+        "HK",
+        "HU",
+        "IS",
+        "IR",
+        "IE",
+        "IL",
+        "IT",
+        "JP",
+        "JO",
+        "KZ",
+        "XK",
+        "KW",
+        "KG",
+        "LV",
+        "LB",
+        "LI",
+        "LT",
+        "LU",
+        "MY",
+        "MT",
+        "MD",
+        "MC",
+        "ME",
+        "MA",
+        "NL",
+        "NZ",
+        "NI",
+        "MK",
+        "NO",
+        "OM",
+        "PA",
+        "PY",
+        "PE",
+        "PL",
+        "PT",
+        "QA",
+        "RO",
+        "SA",
+        "SM",
+        "RS",
+        "SC",
+        "SG",
+        "SK",
+        "SI",
+        "KR",
+        "ES",
+        "SE",
+        "CH",
+        "TT",
+        "TN",
+        "UA",
+        "AE",
+        "GB",
+        "US",
+        "UY",
+        "UZ",
+        "VA",
+        "VE"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days in any 180-day period. Some country entries read '90 days' or '90 days within 6 months of first entry', but the MFA says the 90/180 cap binds all foreigners.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports only, for tourism or business; work and study need a visa. The MFA limits the exemption to tourism for AU, GB, RO, SK and SI, and to tourism and transit for AL, XK, JO, LB, QA and RS. HK covers only HKSAR passports: BN(O) holders need an e-Visa, and D.I. holders need a mission visa. GB excludes British National (Overseas), British Subject and British Protected Person passports, which need a mission visa. China has been exempt since 2 January 2026. Some citizens can enter with a national ID card instead of a passport, including Ukrainians travelling directly from Ukraine with a biometric ID.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-general-info"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (90 days, outside age bands only)",
+      "nationalities": [
+        "DZ",
+        "IQ",
+        "LY"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days in any 180-day period, tourism only",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "limitedTo": "age",
+      "conditions": "Age limits: Algeria and Iraq, under 15 or over 50; Libya, under 16 or over 45. Citizens inside the age band need a visa, or the conditional e-Visa if they qualify.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (60 days)",
+      "nationalities": [
+        "RU"
+      ],
+      "maxStayDays": 60,
+      "stayRule": "Up to 60 days, tourism or business, within the general 90-in-180 cap",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports, tourist and business trips",
+      "sourceIds": [
+        "mfa-visa-info"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (30 days)",
+      "nationalities": [
+        "BN",
+        "CR",
+        "ID",
+        "MO",
+        "MN",
+        "TH"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per visit; for Indonesia, 30 days per entry and at most 90 days in any 180",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Mongolia: tourist visits only. Macao: MSAR passports.",
+      "sourceIds": [
+        "mfa-visa-info"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (30 days, 90 per year)",
+      "nationalities": [
+        "BY"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per visit, at most 90 days in a year",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "",
+      "sourceIds": [
+        "mfa-visa-info"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "e-Visa, three-month multiple entry",
+      "nationalities": [
+        "AG",
+        "BS",
+        "BB",
+        "DO",
+        "JM",
+        "LC",
+        "VC",
+        "MV"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Multiple entries, up to 90 days ('three month') within 180 days",
+      "feeUsd": 20,
+      "processingDays": 0,
+      "applyUrl": "https://www.evisa.gov.tr",
+      "conditions": "Tourism or commerce only. The USD 20 fee comes from the MFA's fee table dated 10 November 2014 and could not be checked on the portal. The portal shows the fee in force.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-fee-table-2014"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "e-Visa, three-month multiple entry (Grenada)",
+      "nationalities": [
+        "GD"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Multiple entries, up to 90 days within 180 days",
+      "feeUsd": 60,
+      "processingDays": 0,
+      "applyUrl": "https://www.evisa.gov.tr",
+      "conditions": "The USD 60 fee comes from the 2014 MFA fee table and is unverified for 2026.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-fee-table-2014"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "e-Visa, one-month multiple entry (Mauritius)",
+      "nationalities": [
+        "MU"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Multiple entries, up to 30 days. Missions issue three-month visas.",
+      "feeUsd": 20,
+      "processingDays": 0,
+      "applyUrl": "https://www.evisa.gov.tr",
+      "conditions": "The USD 20 fee comes from the 2014 MFA fee table. Wikipedia describes the e-Visa as single-entry, but the MFA says multiple entry.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-fee-table-2014"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "e-Visa, single entry (free)",
+      "nationalities": [
+        "MX"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry, up to 30 days",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "https://www.evisa.gov.tr",
+      "conditions": "Issued free of charge according to the MFA fee table and Wikipedia. A 90-day multiple-entry visa is available from missions.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-fee-table-2014",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "e-Visa, single entry (30 days)",
+      "nationalities": [
+        "FJ",
+        "SR",
+        "TL",
+        "VN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry, up to 30 days (one month)",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "https://www.evisa.gov.tr",
+      "conditions": "A fee is charged but could not be confirmed from an official source; the portal shows it after you choose your nationality. Fiji: missions also issue 90-day multiple-entry visas.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": false
+    },
+    {
+      "requirement": "e_visa",
+      "label": "e-Visa (Armenia)",
+      "nationalities": [
+        "AM"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry, up to 30 days in 180 (per Wikipedia; the MFA does not state the stay)",
+      "feeUsd": 15,
+      "processingDays": 0,
+      "applyUrl": "https://www.evisa.gov.tr",
+      "conditions": "The USD 15 fee comes from the 2014 MFA fee table and is unverified for 2026.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-fee-table-2014",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "e-Visa (Cyprus passports)",
+      "nationalities": [
+        "CY"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry, up to 30 days in 180 (per Wikipedia; the MFA does not state the stay)",
+      "feeUsd": 20,
+      "processingDays": 0,
+      "applyUrl": "https://www.evisa.gov.tr",
+      "conditions": "Türkiye does not recognise the Republic of Cyprus and calls it the 'Greek Cypriot Administration'. Since 2 January 2026, visas are no longer issued at Turkish border gates, so get the e-Visa or a mission visa before travelling. Wikipedia reports a visa exemption only for tourists who live in Northern Cyprus and arrive directly from Ercan airport or the northern ports. The USD 20 fee comes from the 2014 table.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-fee-table-2014",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "e-Visa (Namibia)",
+      "nationalities": [
+        "NA"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry, up to 30 days in 180 (per Wikipedia; the MFA does not state the stay)",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "https://www.evisa.gov.tr",
+      "conditions": "Available since 5 May 2025. A fee is charged, but the amount could not be confirmed.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": false
+    },
+    {
+      "requirement": "e_visa",
+      "label": "e-Visa (Taiwan)",
+      "nationalities": [
+        "TW"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry, valid for one month",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "https://www.evisa.gov.tr",
+      "conditions": "The MFA says it is issued 'provided that they meet certain conditions' but does not list them. Wikipedia and secondary sources say it is free of charge.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "e-Visa, multiple entry (South Africa, via DTV portal)",
+      "nationalities": [
+        "ZA"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Multiple entries, up to 30 days per stay. Missions issue sticker visas allowing 90 days.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "https://dtvgroup.com.tr",
+      "conditions": "The MFA directs South Africans to dtvgroup.com.tr instead of evisa.gov.tr. The 2014 MFA table lists the e-Visa as free, but that is unconfirmed for 2026.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-fee-table-2014"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "Conditional e-Visa (holders of a Schengen, US, UK or Irish visa or residence permit)",
+      "nationalities": [
+        "AF",
+        "BD",
+        "BT",
+        "CV",
+        "DZ",
+        "EG",
+        "GQ",
+        "IN",
+        "IQ",
+        "LY",
+        "LK",
+        "NP",
+        "PK",
+        "PS",
+        "PH",
+        "SN",
+        "SB",
+        "VU",
+        "YE"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry, up to 30 days (one month)",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "https://www.evisa.gov.tr",
+      "conditions": "Requires a valid visa or residence permit from a Schengen state, the US, the UK or Ireland; e-visas and electronic residence permits do not count. Wikipedia also lists a return ticket, a hotel booking, funds of EUR 50 per day and travel medical insurance. Egypt: ages 15–45 must also fly Turkish Airlines, AJet, Pegasus, EgyptAir or Air Cairo; Egyptians under 15 or over 45 can get the e-Visa without these conditions. Algeria: the route applies to ages 15–18 and 35–50. Iraq: ages 15–50. Libya: ages 16–45. Younger and older citizens of these three are visa-exempt. The fee varies and could not be confirmed: Egypt about USD 20 per the Cairo embassy, Iraq free per Wikipedia. Without a qualifying visa or permit, apply for a sticker visa.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": true,
+      "feeKnown": false,
+      "requires": [
+        {
+          "issuers": [
+            "schengen",
+            "US",
+            "GB",
+            "IE"
+          ],
+          "kinds": [
+            "visa",
+            "residence_permit"
+          ]
+        }
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visa on arrival, three-month multiple entry",
+      "nationalities": [
+        "AG",
+        "DO",
+        "VC"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Multiple entries, up to 90 days within 180",
+      "feeUsd": 30,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Issued at Turkish ports of entry. The 2014 MFA table gives the airport fee as USD 30, EUR 25 or GBP 20. The e-Visa costs less and is the safer option.",
+      "sourceIds": [
+        "mfa-visa-info",
+        "mfa-fee-table-2014"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "mfa-visa-info",
+      "title": "Visa Information For Foreigners",
+      "publisher": "Republic of Türkiye Ministry of Foreign Affairs",
+      "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+      "excerpt": "Country-by-country regime, including entries dated 2026. Examples: 'People's Republic of China: Ordinary passport holder ... exempt from visa up to 90 days in any 180 day period as of 2 January 2026'. 'Greek Cypriot Administration ... Visa issuance at the Turkish border gates ... will be terminated as of 2 January 2026'. Conditional e-Visa wording: 'with a valid Schengen members or USA, UK, Ireland visa or residence permit may get their single entry e-Visas valid for one month'.",
+      "official": true
+    },
+    {
+      "id": "mfa-general-info",
+      "title": "General Information About Turkish Visas",
+      "publisher": "Republic of Türkiye Ministry of Foreign Affairs",
+      "url": "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa",
+      "excerpt": "The passport must be valid at least 60 days beyond the duration of stay. 'The regulation of 90 days of stay within the last 180 days is binding for all foreigners'. Applicants should use visa.gov.tr and 'apply for visas at least one month in advance'. 'All applicants are required to have a medical insurance'.",
+      "official": true
+    },
+    {
+      "id": "mfa-fee-table-2014",
+      "title": "Country fees for e-Visa and visa on arrival (vize-harc-miktarlari-en.pdf)",
+      "publisher": "Republic of Türkiye Ministry of Foreign Affairs",
+      "url": "http://www.mfa.gov.tr/data/KONSOLOSLUK/vize-harc-miktarlari-en.pdf",
+      "excerpt": "Dated 10 November 2014. Examples: Antigua-Barbuda e-Visa 20 $, on arrival 30 $/25 €/20 £. Armenia 15 $. Grenada 60 $. Mexico e-Visa: no fee. South African Republic: no fee.",
+      "official": true
+    },
+    {
+      "id": "mfa-dushanbe-guide",
+      "title": "Visa Application Guide",
+      "publisher": "Embassy of the Republic of Türkiye in Dushanbe",
+      "url": "https://dusanbe-be.mfa.gov.tr/Content/assets/consulate/images/localCache/1/c3e5e3d3-5544-48ae-ad31-0579f147ef60.pdf",
+      "excerpt": "Tourism visa documents: passport valid '6 months + duration of your stay', pre-application form from visa.gov.tr, 2 biometric photos, financial documents, flight and hotel reservations, travel health insurance. Fee 60 USD single entry and 190 USD multiple entry. 'applications must be finalized within a maximum of 90 days'.",
+      "official": true
+    },
+    {
+      "id": "evisa-portal",
+      "title": "Republic of Türkiye Electronic Visa Application System",
+      "publisher": "Republic of Türkiye Ministry of Foreign Affairs",
+      "url": "https://www.evisa.gov.tr",
+      "excerpt": "Official e-Visa portal. The fee is shown after selecting nationality and travel document. The portal's data interface returned a maintenance or security page when queried on 2026-11-27.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Turkey",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Turkey",
+      "excerpt": "Lists the conditional e-Visa countries and conditions: a Schengen, Ireland, UK or US visa or permit, return ticket, hotel booking, EUR 50 per day and insurance. Shows Mexico and Taiwan as free and Iraq as free. Lists the age conditions for the Algeria, Iraq and Libya exemptions, and single-entry 30-day e-Visas for Armenia, Cyprus, Namibia and others.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "E-visa fees could not be confirmed from a current official source. evisa.gov.tr shows fees only during an application, and its data interface returned a maintenance or security page on 2026-11-27. The only official fee table is the MFA PDF dated 10 November 2014. Where a group's feeUsd is 0 and its conditions say 'unknown', a fee IS charged; do not show it as free.",
+    "Sticker visa fees vary by nationality and mission, so feeAmount is 0. Examples: Dushanbe USD 60 single and USD 190 multiple entry; Jakarta USD 180 including service fee and insurance (January 2026).",
+    "Haiti and Dominica: the 2014 fee table, and Wikipedia for Haiti, list an e-Visa, but the current MFA country page says ordinary passport holders need a visa and mentions no e-Visa. Both are left with the standard visa; check evisa.gov.tr.",
+    "Taiwan: the MFA says the one-month single-entry e-Visa requires 'certain conditions' without listing them. Wikipedia lists it as unconditional and free.",
+    "Mauritius: the MFA says the e-Visa is one-month multiple entry; Wikipedia says single entry.",
+    "Russia: the MFA says 60 days for tourism or business; Wikipedia adds a 90-in-180 cap. The general MFA 90/180 rule applies anyway.",
+    "Cyprus: since 2 January 2026, visas are no longer issued at Turkish border gates to Greek Cypriot passport holders. The MFA does not state the e-Visa stay length.",
+    "Stays of 30 days for the e-Visas of Armenia, Cyprus, Namibia, Bhutan, Sri Lanka, the Solomon Islands and Vanuatu come from Wikipedia, because the MFA page gives no duration.",
+    "Recent changes in force: China exempt from 2 January 2026. Australia, the UK, the US and Canada are visa-exempt (Australia under a presidential decision of 17 April 2026, per Wikipedia). St Kitts and Nevis lost its exemption on 1 May 2025, per Wikipedia; the MFA lists ordinary passports as needing a visa. Namibia e-Visa available from 5 May 2025. Armenian diplomatic passports get a 21-day e-Visa from 1 January 2026.",
+    "Wikipedia notes a signed Maldives visa-exemption agreement that is not yet in force. Maldivians still need the e-Visa.",
+    "Not ISO-coded: the Turkish Republic of Northern Cyprus (visa-exempt, no time limit). Hong Kong BN(O) passport holders get a three-month multiple-entry e-Visa (2014 fee USD 20). British Subject and British Protected Person passport holders need a mission visa.",
+    "Passport validity: the law requires 60 days beyond the permitted stay, but the MFA advises 6 months, and missions require 6 months plus the stay for sticker visas. Some nationalities can enter with a national ID card or a recently expired passport (Germany, Belgium, France, Spain and others).",
+    "Sea arrivals: visitors who need a visa can get a 72-hour 'Harbor City Entry Permit', which only covers the port area."
+  ],
+  "confidence": "medium"
+}

@@ -1,0 +1,446 @@
+{
+  "id": "SY",
+  "destinations": [
+    "SY"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Syria entry visa rules (Decision No. 128 of 2025)",
+  "summary": "Citizens of Jordan, Malaysia and Mauritania, and Lebanese citizens who meet certain conditions, need no visa for Syria. Serbian citizens get a free visa on arrival. Most other nationalities buy a single-entry visa (valid one month) in US dollar cash at Damascus or Aleppo airport or at an open land border. The fee depends on nationality under Foreign Ministry Decision No. 128 (in force since 6 July 2025) and runs from 25 to 400 USD. Israelis cannot enter. Many Asian, African and North African nationalities, as well as Russians and Iranians, must get prior security approval through an accredited Syrian travel agency before they travel.",
+  "visa": {
+    "name": "Entry visa with prior security approval (pre-approval / OK to board), visa issued and paid on arrival",
+    "feeAmount": 0,
+    "feeCurrency": "USD",
+    "feeUsd": 0,
+    "feeKnown": false,
+    "processingDays": 21,
+    "processingNote": "No official processing time is published. Approval is requested through an accredited Syrian travel agency from the Immigration and Passports Department, and reported waits run from about 1 to 6 weeks (often 3-4). After approval, the visa fee set by Decision No. 128 for the nationality (25 to 400 USD for a one-month single entry; 50 USD for nationalities the decision does not name) is paid in cash on arrival. The e-visa portal evisa.sy is not operating.",
+    "maxStayDays": 30,
+    "stayRule": "Single-entry visa valid 1 month (double entry 3 months, multiple entry 6 months, transit 15 days under Decision No. 128); officers often stamp 15 days, and stays beyond 15 days must be registered or extended at the Immigration and Passports Department",
+    "applyUrl": "https://mofaex.gov.sy/",
+    "applyAt": "Through an accredited Syrian travel agency, which applies to the Immigration and Passports Department in Damascus. Syrian embassies generally do not issue tourist visas, and the e-visa portal is not operating. The visa itself is issued at the airport or land border.",
+    "documents": [
+      "Passport valid at least 6 months with no Israeli stamps or visas",
+      "Prior security approval (OK to board) letter",
+      "Passport scan, photo, travel dates, purpose of visit and accommodation address for the approval request",
+      "Confirmed return or onward ticket",
+      "Visa fee in clean, new-series US dollar notes (cards not accepted)"
+    ],
+    "passportValidity": "At least 6 months remaining on arrival (German Foreign Office; UK FCDO states 3 months, so use 6 to be safe). Passport needs blank pages and must show no Israeli stamps, visas or other sign of travel to Israel. Passports with handwritten extensions are reported to be refused."
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Decision No. 128, Group 1)",
+      "nationalities": [
+        "JO",
+        "MR"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "No visa needed; stay of up to 6 months reported",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Passport valid 6 months, no Israeli stamps.",
+      "sourceIds": [
+        "sana-128-in-force",
+        "syriatv-128-table",
+        "wego-voa"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (Decision No. 128, Group 1)",
+      "nationalities": [
+        "MY"
+      ],
+      "maxStayDays": 15,
+      "stayRule": "No visa needed; the decision is reported to allow up to 6 months, but airline systems show 15 days",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Stay length unconfirmed: 15 days used as the safe figure.",
+      "sourceIds": [
+        "sana-128-in-force",
+        "syriatv-128-table",
+        "wego-voa"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption for Lebanese citizens (conditional)",
+      "nationalities": [
+        "LB"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "No visa or fee when conditions are met; up to 6 months reported",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Since January 2025, Lebanese citizens need proof of one of the following: a Syrian parent or spouse, a Syrian or other foreign residence permit, embassy approval or a visa, or student or patient status. Without one, prior approval is needed.",
+      "sourceIds": [
+        "sana-128-in-force",
+        "syriatv-128-table",
+        "wego-voa"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Free visa on arrival (Decision No. 128, Group 2)",
+      "nationalities": [
+        "RS"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single-entry visa valid 1 month; stamp often 15 days, extendable in Damascus",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Damascus or Aleppo airport, or the open land crossings with Lebanon and Jordan. Return ticket required.",
+      "sourceIds": [
+        "sana-128-in-force",
+        "syriatv-128-table"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visa on arrival, 25 USD (Group 3)",
+      "nationalities": [
+        "AZ",
+        "CU",
+        "EC",
+        "KH",
+        "ME",
+        "MN",
+        "PE",
+        "TJ",
+        "TT",
+        "TV"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single-entry visa valid 1 month; stamp often 15 days, extendable in Damascus",
+      "feeUsd": 25,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Pay in US dollar cash at Damascus or Aleppo airport or an open land crossing from Lebanon or Jordan. Return ticket required.",
+      "sourceIds": [
+        "sana-128-in-force",
+        "syriatv-128-table",
+        "visatosyria-fees"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visa on arrival, 50 USD (Groups 4 and 11)",
+      "nationalities": [
+        "AD",
+        "AG",
+        "AL",
+        "AM",
+        "BA",
+        "BB",
+        "BN",
+        "BO",
+        "BR",
+        "BT",
+        "BZ",
+        "CL",
+        "CO",
+        "CR",
+        "CY",
+        "DM",
+        "EE",
+        "FM",
+        "GD",
+        "GE",
+        "GT",
+        "GY",
+        "HK",
+        "HN",
+        "HR",
+        "HT",
+        "IE",
+        "JM",
+        "JP",
+        "KI",
+        "KN",
+        "KR",
+        "KW",
+        "LA",
+        "LC",
+        "LI",
+        "LU",
+        "MC",
+        "MO",
+        "MV",
+        "MX",
+        "NI",
+        "NR",
+        "PA",
+        "PG",
+        "PW",
+        "QA",
+        "SA",
+        "SB",
+        "SG",
+        "SM",
+        "SR",
+        "SV",
+        "TL",
+        "TM",
+        "TO",
+        "TR",
+        "UA",
+        "UY",
+        "VA",
+        "VC",
+        "VE",
+        "VU",
+        "WS",
+        "XK"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single-entry visa valid 1 month; stamp often 15 days, extendable in Damascus",
+      "feeUsd": 50,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Pay in US dollar cash on arrival. Return ticket required. South Korean citizens also need their own government's permission to travel to Syria. Qatar's embassy asks Qatari citizens not to cross by land from Jordan without prior Qatari approval. Saudi citizens may need a Saudi travel permit.",
+      "sourceIds": [
+        "sana-128-in-force",
+        "syriatv-128-table",
+        "visatosyria-fees"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visa on arrival, 75 USD (Group 5)",
+      "nationalities": [
+        "AT",
+        "BE",
+        "BG",
+        "BH",
+        "BS",
+        "CH",
+        "CZ",
+        "DE",
+        "DK",
+        "ES",
+        "FI",
+        "FR",
+        "GR",
+        "HU",
+        "IS",
+        "IT",
+        "KZ",
+        "LT",
+        "LV",
+        "MD",
+        "MK",
+        "MT",
+        "NL",
+        "NO",
+        "OM",
+        "PL",
+        "PT",
+        "PY",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single-entry visa valid 1 month; stamp often 15 days, extendable in Damascus",
+      "feeUsd": 75,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Pay in US dollar cash on arrival. Return ticket required. Holders of service passports must apply in advance.",
+      "sourceIds": [
+        "sana-128-in-force",
+        "aa-de-syria",
+        "syriatv-128-table",
+        "visatosyria-fees"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visa on arrival, 100 USD (Group 6)",
+      "nationalities": [
+        "AE",
+        "CA"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single-entry visa valid 1 month; stamp often 15 days, extendable in Damascus",
+      "feeUsd": 100,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Pay in US dollar cash on arrival. Return ticket required. Canada's travel advice (updated July 2026) still says non-Arab nationals cannot get a visa at the border.",
+      "sourceIds": [
+        "sana-128-in-force",
+        "syriatv-128-table",
+        "visatosyria-fees",
+        "travel-gc-syria"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visa on arrival, 150 USD (Group 7)",
+      "nationalities": [
+        "AR",
+        "AU",
+        "DO",
+        "FJ",
+        "GB",
+        "NZ",
+        "UZ"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single-entry visa valid 1 month; stamp often 15 days, extendable in Damascus",
+      "feeUsd": 150,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Pay in US dollar cash on arrival. Return ticket required. The temporary prior-approval requirement for UK citizens was lifted on 13 November 2026. 'الدومينيكان' in the decision is taken to mean the Dominican Republic.",
+      "sourceIds": [
+        "sana-128-in-force",
+        "sana-us-uk-lifted",
+        "syriatv-128-table",
+        "visatosyria-fees"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visa on arrival, 200 USD (Group 8)",
+      "nationalities": [
+        "KG",
+        "US"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single-entry visa valid 1 month; stamp often 15 days (often 30 for US passports), extendable in Damascus",
+      "feeUsd": 200,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Pay in US dollar cash on arrival. Return ticket required. The temporary prior-approval requirement for US citizens was lifted on 13 November 2026.",
+      "sourceIds": [
+        "sana-128-in-force",
+        "sana-us-uk-lifted",
+        "syriatv-128-table",
+        "visatosyria-fees"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sana-128-in-force",
+      "title": "وزارة الخارجية: لا صحة لوجود أي إجراءات أو تعديلات على دخول الوافدين إلى سوريا",
+      "publisher": "SANA (Syrian Arab News Agency, state agency) quoting the Ministry of Foreign Affairs and Expatriates",
+      "url": "https://sana.sy/locals/2463390/",
+      "excerpt": "The approved entry procedures remain in force under Decision No. 128 with no change; rumours of amendments to entry visas, including for North African citizens and of a sponsor requirement, are untrue.",
+      "official": true
+    },
+    {
+      "id": "sana-us-uk-lifted",
+      "title": "Syria lifts prior approval requirement for U.S. and U.K. citizens",
+      "publisher": "SANA (Syrian Arab News Agency, state agency)",
+      "url": "https://sana.sy/en/politics/2358517/",
+      "excerpt": "13 Nov 2026: Deputy Foreign Minister for Consular Affairs says Syria has lifted a temporary prior approval requirement for U.S. and U.K. citizens; entry procedures for all other countries remain unchanged.",
+      "official": true
+    },
+    {
+      "id": "aa-de-syria",
+      "title": "Syrien: Reise- und Sicherheitshinweise (Reisewarnung)",
+      "publisher": "Auswärtiges Amt (German Federal Foreign Office)",
+      "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/10-2-8/syriensicherheit-204278",
+      "excerpt": "Deutsche Staatsangehörige benötigen ein Visum; das Visum kann in der Regel bei der Einreise erworben werden. Reisedokumente müssen mindestens sechs Monate gültig sein. Israelische Stempel können zur Zurückweisung führen. Stand 28.11.2026, Reisewarnung.",
+      "official": true
+    },
+    {
+      "id": "gov-uk-syria",
+      "title": "Syria travel advice: Entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/syria/entry-requirements",
+      "excerpt": "You must have a visa to travel to Syria; apply via evisa.sy (5-7 days). Passport must be valid at least 3 months after arrival. Israeli or Iranian citizens cannot enter Syria.",
+      "official": true
+    },
+    {
+      "id": "travel-gc-syria",
+      "title": "Travel advice and advisories for Syria",
+      "publisher": "Government of Canada",
+      "url": "https://travel.gc.ca/destinations/syria",
+      "excerpt": "Avoid all travel. Non-Arab nationals can't obtain a visa at border points of entry; obtain it from a Syrian embassy. Passport valid 6 months beyond departure. Updated 23 July 2026.",
+      "official": true
+    },
+    {
+      "id": "fr-diplomatie-syrie",
+      "title": "Syrie - Entrée / Séjour",
+      "publisher": "France Diplomatie (French Ministry for Europe and Foreign Affairs)",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/syrie/conseils-aux-voyageurs-entree-sejour",
+      "excerpt": "Visa issued by a Syrian diplomatic or consular mission is required; anyone staying more than 15 days must report to the immigration services. Travel formally discouraged; French embassy closed. Updated 15 Sept 2026.",
+      "official": true
+    },
+    {
+      "id": "syriatv-128-table",
+      "title": "الخارجية السورية تنفي تعديل إجراءات دخول البلاد وتؤكد استمرار القرار 128",
+      "publisher": "Syria TV",
+      "url": "https://www.syria.tv/%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D9%86%D9%81%D9%8A-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AF%D8%AE%D9%88%D9%84-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF-%D9%88%D8%AA%D8%A4%D9%83%D8%AF-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1-128",
+      "excerpt": "Full group-by-group table of Decision 128/H (1 July 2025): Group 1 Lebanon, Jordan, Malaysia, Mauritania not needed; Group 2 Serbia free; Groups 3-10 from 25 to 400 USD for a one-month single entry; Group 11 all other countries 50 USD. Fees collected at land borders and airports.",
+      "official": false
+    },
+    {
+      "id": "visatosyria-fees",
+      "title": "Syria visa fees 2026 / Pre-approval / Visa on arrival",
+      "publisher": "VisaToSyria.com (independent guide)",
+      "url": "https://visatosyria.com/visa-fees/",
+      "excerpt": "Fees paid on arrival in cash; single entry valid 1 month, stamp usually 15 days. Pre-approval required for China, Egypt, India, Iran, Iraq, Pakistan, Russia, Sudan, Yemen and often requested for many African and Asian passports. evisa.sy shows only 'coming soon'. Last verified Nov 2026.",
+      "official": false
+    },
+    {
+      "id": "wego-voa",
+      "title": "Syria Visa on Arrival 2026: Fees by Passport and Who Needs Approval First",
+      "publisher": "Wego Travel Blog",
+      "url": "https://blog.wego.com/syria-visa-on-arrival/",
+      "excerpt": "Updated 21 Oct 2026. Jordan stay up to 6 months; Lebanon free only in set cases; Malaysia decision allows 6 months but airline systems show 15 days. VOA at Damascus and Aleppo airports, Masnaa and Nassib crossings.",
+      "official": false
+    },
+    {
+      "id": "wikipedia-syria",
+      "title": "Visa policy of Syria",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Syria",
+      "excerpt": "Outdated (pre-Decision 128) lists; notes eVisa platform launched May 2024 is no longer operational and Israeli citizens are banned.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "SECURITY: Germany (28 Nov 2026), Canada (23 Jul 2026) and France (15 Sep 2026) advise against all travel to Syria. Many Western embassies in Damascus, including France's, are closed, so consular help is very limited.",
+    "No official copy of Decision No. 128 (Ministry of Foreign Affairs, 1 July 2025, in force 6 July 2025) was found on a Syrian government site. The nationality lists and fees come from the full table Syria TV reproduced. The Foreign Ministry confirmed through SANA (29-30 April 2026) that the decision is still in force, and nothing announced up to 28 Nov 2026 changes it apart from the US/UK prior-approval change.",
+    "The 50 USD group includes nationalities the decision does not name (its Group 11 'all other countries'), such as Kuwait, Ireland, Croatia, Estonia, Ukraine, Kosovo, Hong Kong and Macao. Their fee is inferred from that catch-all rule.",
+    "Prior approval (security clearance / OK to board) has no official published list. Airlines (Royal Jordanian rules of 14 Nov 2026, flydubai) and guides report it as required for China, Egypt, India, Iran, Iraq, Pakistan, Russia, Sudan and Yemen. It is reported as often requested for Afghanistan, Bangladesh, Belarus, Indonesia, Nepal, Philippines, Sri Lanka, Thailand, Vietnam, Taiwan, Palestinian documents and most African nationalities. Royal Jordanian also asks citizens of Tunisia, Algeria, Morocco and Libya (Aleppo flights) for OK to board, although Syria denied any sponsor rule in April 2026. All of these nationalities are left out of the visa-on-arrival groups and fall under the standard (pre-approval) route.",
+    "Some official foreign advice is out of date and conflicts with the visa-on-arrival practice. Canada (July 2026) says non-Arab nationals cannot get a visa at the border, and France says to get the visa from a Syrian mission. Germany (28 Nov 2026) says Germans can usually get the visa on arrival.",
+    "The UK FCDO page still tells travellers to apply on evisa.sy. That portal launched in May 2024 but showed only 'Coming Soon' in September 2026, and the Tourism Minister said in January 2026 that a new e-visa system is being prepared, with no date. No e-visa route is reported here.",
+    "The temporary prior-approval requirement for US and UK citizens was lifted on 13 Nov 2026 (SANA). Royal Jordanian's rules dated 14 Nov 2026 still mention OK to board for 'British citizens of non-British origin'.",
+    "An airline rule (Royal Jordanian, Nov 2026), not confirmed by any official source, lets close relatives of Syrian citizens, and holders of a European or GCC residence permit valid at least 6 months, get a visa on arrival whatever their nationality (not Israelis, and not Egyptians, Sudanese or Yemenis). It is not reported as a group because it could not be confirmed officially.",
+    "Israeli citizens are banned from entry and transit. A passport with Israeli stamps or visas may be refused even with a visa. The UK FCDO says Iranian citizens cannot enter, while Decision 128 sets a 400 USD fee for Iranians and other sources describe prior authorisation, so Iranians should treat entry as not possible without prior authorisation.",
+    "Stay lengths: the single-entry visa is valid 1 month, but officers often stamp 15 days, and France says stays beyond 15 days must be reported to immigration. The 6-month stay for Group 1 (Jordan, Lebanon, Mauritania) comes from 2025 reporting. Malaysia is given 15 days because airline systems show that.",
+    "Land borders: visa on arrival is reported at Masnaa/Jdeidet Yabous, Jousieh and Dabbousieh (Lebanon), Jaber/Nasib (Jordan) and the Iraqi crossings. Arida is reported closed, and the crossings from Türkiye are not open to foreign tourists.",
+    "Two names in the decision are ambiguous: 'الدومينيكان' is taken as the Dominican Republic (150 USD), with Dominica in the 50 USD catch-all, and 'الكونغو' (Group 9, 300 USD) could mean either Congo. Both Congos need prior approval in any case.",
+    "South Korea's passport law requires Korean citizens to get their government's permission to travel to Syria. A Saudi travel permit requirement has been reported but was not confirmed."
+  ],
+  "confidence": "low"
+}

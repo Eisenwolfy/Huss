@@ -1,0 +1,81 @@
+{
+  "id": "XK",
+  "name": "Kosovo short-stay entry rules (Government Decision No. 15/158, as amended)",
+  "destinations": [
+    "XK"
+  ],
+  "pages": [
+    {
+      "id": "mfa-visas",
+      "url": "https://ambasadat.net/visas",
+      "title": "Vizat / Visas (visa-free country list, Type C/D visa procedure, fees, documents)",
+      "publisher": "Ministry of Foreign Affairs and Diaspora of the Republic of Kosovo (ambasadat.net)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-special-categories",
+      "url": "https://arkivi.mfa-ks.net/en/sherbimet_konsullore/505/kategorit-e-veanta-t-liruara-nga-viza/505.html",
+      "title": "Special categories exempted from visa requirements",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Kosovo (archive site)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-visa-application",
+      "url": "https://arkivi.mfa-ks.net/en/sherbimet_konsullore/506/paraqitja-e-krkess-pr-viz/sherbime7.html",
+      "title": "Visa application procedure",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Kosovo (archive site)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gov-decision-02-237",
+      "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/12/Decision-237.pdf",
+      "title": "Government Decision No. 02/237 of 12.12.2024 (Bosnia and Herzegovina)",
+      "publisher": "Office of the Prime Minister of Kosovo",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gov-decision-21-216",
+      "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/08/Decision-216.pdf",
+      "title": "Government Decision No. 21/216 of 14.08.2024",
+      "publisher": "Office of the Prime Minister of Kosovo",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gov-decision-14-280",
+      "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2025/12/Vendimet-e-mbledhjes-se-280-te-te-Qeverise_.pdf",
+      "title": "Government decisions of the 280th meeting, Decision No. 14/280 of 19.12.2025 (Fiji)",
+      "publisher": "Office of the Prime Minister of Kosovo",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "eu-wk-2204-2025",
+      "url": "https://data.consilium.europa.eu/doc/document/WK-2204-2025-INIT/en/pdf",
+      "title": "Visa policy alignment: progress by Western Balkans and Eastern Partnership partners (2022-2025), WK 2204/2025",
+      "publisher": "European Commission DG HOME, via the Council of the EU",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "eu-visa-suspension-report-2025",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-17100-2025-INIT/en/pdf",
+      "title": "Eighth report under the visa suspension mechanism (ST 17100/2025)",
+      "publisher": "Council of the European Union / European Commission",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "sg-mfa-kosovo",
+      "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/kosovo-/",
+      "title": "Kosovo - travel and visa information",
+      "publisher": "Ministry of Foreign Affairs of Singapore",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

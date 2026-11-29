@@ -1,0 +1,515 @@
+{
+  "id": "PH",
+  "destinations": [
+    "PH"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Philippines temporary visitor (visa-free entry and 9(a) visa) rules",
+  "summary": "Nationals of 155 countries listed under Executive Order 408 can enter visa-free for up to 30 days, and Brazilians and Israelis for 59 days. Hong Kong and Macao SAR, Indian, Chinese and Taiwan passport holders can stay up to 14 days on shorter, conditional arrangements. Indian and Chinese travellers who hold certain US, Japanese, Australian, Canadian, Schengen, Singapore or UK visas get extra options. Everyone else needs a 9(a) temporary visitor visa in advance, from a Philippine embassy or consulate or online through evisa.gov.ph where the post covering their place of residence offers it.",
+  "visa": {
+    "name": "9(a) Temporary Visitor Visa (paper visa or e-Visa)",
+    "feeAmount": 40,
+    "feeCurrency": "USD",
+    "feeUsd": 40,
+    "feeKnown": true,
+    "processingDays": 14,
+    "processingNote": "Apply at least three weeks before travel, or at least a month before for a multiple-entry visa. The Tokyo embassy states e-Visa processing takes 7-12 working days for a single-entry visa and 15-21 working days for a multiple-entry visa, with no expedited service. Fees are set by each post: Washington DC charges USD 40 single entry, USD 80 for 6-month multiple entry and USD 120 for 1-year multiple entry for nationals of non-visa-free countries, plus a USD 25 e-Visa convenience fee. Canberra charges AUD 72 for restricted nationals.",
+    "maxStayDays": 59,
+    "stayRule": "Up to 59 days per entry. Single-entry visa valid 3 months; multiple-entry visas valid 6 months or 1 year. e-Visa stays cannot be extended or converted.",
+    "applyUrl": "https://evisa.gov.ph/",
+    "applyAt": "Online through the eVisaPH portal (evisa.gov.ph), lodged with the Philippine embassy or consulate that covers the applicant's place of residence where that post has the e-Visa. Otherwise in person, through a representative or by mail at that embassy or consulate.",
+    "documents": [
+      "Passport valid at least 6 months beyond the intended stay, plus a copy of the data page",
+      "Completed visa application form (FA Form No. 2), signed as in the passport",
+      "One recent passport-size colour photo (white background, taken within 3 months)",
+      "Proof of legal residence in the country where applying (residence permit)",
+      "Signed undertaking for visa applicants",
+      "Flight itinerary showing the applicant's name",
+      "Hotel booking or other proof of accommodation in the Philippines",
+      "Proof of financial capacity (bank statement or certificate; guarantor's letter and bank proof if not earning)",
+      "Proof of occupation (employment certificate, enrolment certificate, business registration, or retirement statement)",
+      "Notarised letter of support and guarantee from the inviting party in the Philippines, if any"
+    ],
+    "passportValidity": "Valid for at least six months beyond the intended period of stay. No official blank-page rule found."
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free entry (E.O. 408), 30 days",
+      "nationalities": [
+        "AD",
+        "AO",
+        "AG",
+        "AR",
+        "AU",
+        "AT",
+        "BS",
+        "BH",
+        "BB",
+        "BE",
+        "BZ",
+        "BJ",
+        "BT",
+        "BO",
+        "BW",
+        "BN",
+        "BG",
+        "BF",
+        "BI",
+        "KH",
+        "CM",
+        "CA",
+        "CV",
+        "CF",
+        "TD",
+        "CL",
+        "CO",
+        "KM",
+        "CG",
+        "CD",
+        "CR",
+        "CI",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "DJ",
+        "DM",
+        "DO",
+        "EC",
+        "SV",
+        "GQ",
+        "ER",
+        "EE",
+        "ET",
+        "FJ",
+        "FI",
+        "FR",
+        "GA",
+        "GM",
+        "DE",
+        "GH",
+        "GR",
+        "GD",
+        "GT",
+        "GN",
+        "GW",
+        "GY",
+        "HT",
+        "HN",
+        "HU",
+        "IS",
+        "ID",
+        "IE",
+        "IT",
+        "JM",
+        "JP",
+        "KZ",
+        "KE",
+        "KI",
+        "KR",
+        "KW",
+        "KG",
+        "LA",
+        "LV",
+        "LS",
+        "LR",
+        "LI",
+        "LT",
+        "LU",
+        "MG",
+        "MW",
+        "MY",
+        "MV",
+        "ML",
+        "MT",
+        "MH",
+        "MR",
+        "MU",
+        "MX",
+        "FM",
+        "MC",
+        "MN",
+        "MA",
+        "MZ",
+        "MM",
+        "NA",
+        "NP",
+        "NL",
+        "NZ",
+        "NI",
+        "NE",
+        "NO",
+        "OM",
+        "PW",
+        "PA",
+        "PG",
+        "PY",
+        "PE",
+        "PL",
+        "PT",
+        "QA",
+        "RO",
+        "RU",
+        "RW",
+        "KN",
+        "LC",
+        "VC",
+        "WS",
+        "SM",
+        "ST",
+        "SA",
+        "SN",
+        "SC",
+        "SG",
+        "SK",
+        "SI",
+        "SB",
+        "ZA",
+        "ES",
+        "SR",
+        "SZ",
+        "SE",
+        "CH",
+        "TJ",
+        "TZ",
+        "TH",
+        "TG",
+        "TT",
+        "TN",
+        "TR",
+        "TM",
+        "TV",
+        "UG",
+        "AE",
+        "GB",
+        "US",
+        "UY",
+        "UZ",
+        "VU",
+        "VA",
+        "VE",
+        "VN",
+        "ZM",
+        "ZW"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per entry for tourism or business. Can be extended at a Bureau of Immigration office, first by 29 days to 59 days in total.",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "You must hold a return or onward ticket and a passport valid at least 6 months beyond the stay. Under BI Operations Order SBM-2015-026, some listed nationalities may be admitted with less than 6 months' validity. Entry is at the discretion of immigration officers.",
+      "sourceIds": [
+        "tokyo-visa-free",
+        "bi-visa-waiver"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free entry under bilateral agreements, 59 days",
+      "nationalities": [
+        "BR",
+        "IL"
+      ],
+      "maxStayDays": 59,
+      "stayRule": "Up to 59 days from entry",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "You must hold a return or onward ticket and a passport valid at least 6 months beyond the stay.",
+      "sourceIds": [
+        "tokyo-visa-free"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free entry for Hong Kong and Macao SAR passports, 14 days",
+      "nationalities": [
+        "HK",
+        "MO"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days for tourism or business",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Only for holders of Hong Kong SAR or Macao SAR passports. You must hold a return or onward ticket and a passport valid at least 6 months beyond the stay.",
+      "sourceIds": [
+        "tokyo-visa-free"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free entry for Indian nationals, 14 days",
+      "nationalities": [
+        "IN"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days, cannot be extended or converted to another visa",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Tourism or business only; available at any port of entry since 8 June 2025. You must show a passport valid at least 6 months beyond the stay, a confirmed hotel booking, proof of funds, and a return or onward ticket, and have no derogatory record with the Bureau of Immigration. Indian nationals in transit need a 9(b) transit visa.",
+      "sourceIds": [
+        "tokyo-visa-free"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free entry for Chinese nationals, 14 days (one-year arrangement)",
+      "nationalities": [
+        "CN"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days, cannot be extended or converted to another visa",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "PRC passports, tourism or business only. Entry only through Ninoy Aquino International Airport (Manila) or Mactan-Cebu International Airport. You must show a passport valid at least 6 months beyond the stay, a confirmed hotel booking, and a return or onward ticket. In effect from 16 January 2026 for one year, subject to review before it expires.",
+      "sourceIds": [
+        "tokyo-visa-free"
+      ],
+      "entryBy": [
+        "air"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free entry for Taiwan passport holders, 14 days",
+      "nationalities": [
+        "TW"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Up to 14 days, cannot be extended or converted to another visa",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "In effect from 1 July 2026 to 30 June 2027, extending the arrangement that began on 1 July 2025. For stays over 14 days you need a visa before entry.",
+      "sourceIds": [
+        "meco-taiwan-extension"
+      ]
+    },
+    {
+      "requirement": "eta",
+      "label": "Electronic Travel Authorization (ETA) for Taiwan passport holders",
+      "nationalities": [
+        "TW"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days (secondary sources); not confirmed on an official page",
+      "feeUsd": 0,
+      "feeKnown": false,
+      "processingDays": 0,
+      "applyUrl": "https://onlinetravel.meco.org.tw/EVISA/index.aspx",
+      "needsOtherVisa": false,
+      "conditions": "Issued online by the Manila Economic and Cultural Office (MECO). MECO's site links to the ETA, but its terms and fee could not be read from an official page because the portal blocks automated access. Wikipedia gives NTD 1,500, multiple entry, 30 days.",
+      "sourceIds": [
+        "meco-home",
+        "wiki-visa-policy"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free entry for Indian nationals holding AJACSSUK visas or residence permits, 30 days",
+      "nationalities": [
+        "IN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days, cannot be extended or converted to another visa",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": true,
+      "conditions": "Requires a valid, current visa or permanent residence permit from the US, Japan, Australia, Canada, a Schengen state, Singapore or the UK. Tourism or business only. You must also show a passport valid at least 6 months beyond the stay and a return or onward ticket, and have no derogatory BI record.",
+      "sourceIds": [
+        "tokyo-visa-free"
+      ],
+      "requires": [
+        {
+          "issuers": [
+            "US",
+            "JP",
+            "AU",
+            "CA",
+            "schengen",
+            "SG",
+            "GB"
+          ],
+          "kinds": [
+            "visa",
+            "residence_permit"
+          ]
+        }
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free entry for Chinese nationals holding AJACS visas, 7 days",
+      "nationalities": [
+        "CN"
+      ],
+      "maxStayDays": 7,
+      "stayRule": "Up to 7 days, tourism only",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": true,
+      "conditions": "PRC passport holders with a valid Australian, Canadian, Japanese, Schengen or US visa. Pleasure or recreation only. You must hold a return or onward ticket and a passport valid at least 6 months beyond the stay.",
+      "sourceIds": [
+        "tokyo-visa-free"
+      ],
+      "requires": [
+        {
+          "issuers": [
+            "AU"
+          ],
+          "kinds": [
+            "visa"
+          ]
+        },
+        {
+          "issuers": [
+            "CA"
+          ],
+          "kinds": [
+            "visa"
+          ]
+        },
+        {
+          "issuers": [
+            "JP"
+          ],
+          "kinds": [
+            "visa"
+          ]
+        },
+        {
+          "issuers": [
+            "schengen"
+          ],
+          "kinds": [
+            "visa"
+          ]
+        },
+        {
+          "issuers": [
+            "US"
+          ],
+          "kinds": [
+            "visa"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tokyo-visa-free",
+      "title": "Visa-Free Entry for Temporary Visits",
+      "publisher": "Embassy of the Philippines, Tokyo (Department of Foreign Affairs)",
+      "url": "https://tokyo.philembassy.net/consular-section/services/visa/visa-free-entry-for-temporary-visits/",
+      "excerpt": "Nationals of the countries listed below ... are allowed to enter the Philippines without visas for a stay not exceeding thirty (30) days, provided that: (1) they hold valid tickets for their return journey ... (2) their passports are valid for a period of at least six (6) months beyond their contemplated period of stay ... ** Nationals of Israel and Brazil are visa-free for a period of fifty-nine (59) days. The page also covers: India 14-day and AJACSSUK 30-day entry (from 8 June 2025); China 14-day entry via NAIA/MCIA from 16 January 2026, in effect for one year; China 7-day entry with an AJACS visa; 14-day entry for HK and Macao SAR passports; 7-day entry for BNO and Macao-Portuguese passports.",
+      "official": true
+    },
+    {
+      "id": "meco-taiwan-extension",
+      "title": "Extension of 14-Day Visa-Free Entry Privilege for Taiwan Passport Holders",
+      "publisher": "Manila Economic and Cultural Office (Philippine representative office in Taiwan)",
+      "url": "https://www.meco.org.tw/news/detail/1178",
+      "excerpt": "Taiwan passport holders may enter the Philippines without a visa for a stay not exceeding fourteen (14) days ... non-extendible and non-convertible ... These regulations will remain in effect from 01 July 2026 to 30 June 2027. (Dated 30 June 2026.)",
+      "official": true
+    },
+    {
+      "id": "meco-home",
+      "title": "Manila Economic and Cultural Office - Home",
+      "publisher": "Manila Economic and Cultural Office",
+      "url": "https://www.meco.org.tw/",
+      "excerpt": "Site navigation links 'Electronic Travel Authorization' to onlinetravel.meco.org.tw/EVISA/index.aspx.",
+      "official": true
+    },
+    {
+      "id": "tokyo-9a",
+      "title": "Non-Immigrant Visa Requirements for Temporary Visitors to the Philippines / 9(A)",
+      "publisher": "Embassy of the Philippines, Tokyo",
+      "url": "https://tokyo.philembassy.net/consular-section/services/visa/non-immigrant-visa-requirements/non-immigrant-visa-requirements-for-temporary-visitors-to-the-philippines-9a/",
+      "excerpt": "Lists the basic requirements for stays of no more than 59 days: a passport valid at least six months beyond the intended stay, FA Form No. 2, a photo, proof of legal residence, an undertaking, a flight itinerary, a hotel booking, proof of financial capacity and proof of occupation. It says 9(a) e-Visa applications are made through evisa.gov.ph.",
+      "official": true
+    },
+    {
+      "id": "tokyo-evisa-faq",
+      "title": "Frequently Asked Questions (FAQs) on the Philippine e-Visa",
+      "publisher": "Embassy of the Philippines, Tokyo",
+      "url": "https://tokyo.philembassy.net/consular-section/services/visa/non-immigrant-visa-requirements/non-immigrant-visa-requirements-for-temporary-visitors-to-the-philippines-9a/frequently-asked-questions-faqs-on-the-philippine-e-visa/",
+      "excerpt": "Single-entry visa valid for three (3) months; multiple-entry valid for six (6) months or one (1) year ... file applications at least three (3) weeks before ... processing time of e-Visas will be 7-12 working days for single entry and 15-21 working days for multiple entry.",
+      "official": true
+    },
+    {
+      "id": "dc-fees",
+      "title": "Schedule of Fees",
+      "publisher": "Embassy of the Philippines, Washington DC",
+      "url": "https://philippineembassy-dc.org/schedule-and-fees",
+      "excerpt": "Temporary Visitor Visa (9A): visa-free nationals, single entry $30; non-visa-free nationals, single entry $40, 6-month multiple $80, 1-year multiple $120; Chinese nationals, single entry $25; a $25 convenience fee applies to e-Visa applications.",
+      "official": true
+    },
+    {
+      "id": "dc-visa",
+      "title": "Visa",
+      "publisher": "Embassy of the Philippines, Washington DC",
+      "url": "https://philippineembassy-dc.org/visa/",
+      "excerpt": "Applications must be lodged with the Philippine Embassy or Consulate General that has jurisdiction over the applicant's place of residence ... The applicable visa fee and processing time are the same as those for the corresponding regular 9(A) visa application.",
+      "official": true
+    },
+    {
+      "id": "bi-visa-waiver",
+      "title": "Temporary Visitor (9A) Visa Waiver",
+      "publisher": "Bureau of Immigration Philippines",
+      "url": "https://immigration.gov.ph/visa-waiver/",
+      "excerpt": "Non-visa required tourists admitted initially for thirty (30) days and is requesting for an initial extension of twenty-nine (29) days.",
+      "official": true
+    },
+    {
+      "id": "evisa-portal",
+      "title": "eVisaPH - Apply for your Philippine Visa",
+      "publisher": "Department of Foreign Affairs, Office of Consular Affairs",
+      "url": "https://evisa.gov.ph/",
+      "excerpt": "Official Philippine e-Visa portal: register, fill out the application and upload documents, pay, and receive the e-Visa by email.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of the Philippines",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_the_Philippines",
+      "excerpt": "Used to cross-check the 30-day list, the 59-day list and the 14-day arrangements. Also describes MECO's ETA for Taiwan citizens (NTD 1,500, multiple entry, up to 30 days).",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "The eTravel registration is not a visa. All arriving travellers must complete it online (etravel.gov.ph) within 72 hours before arrival. It is free.",
+    "Chinese 14-day visa-free entry began on 16 January 2026 for one year, so it is due to lapse around 15 January 2027 unless renewed. The Department of Tourism has asked for an extension and for more airports, but no renewal had been announced as of 28 November 2026. Recheck in January 2027.",
+    "Taiwan 14-day visa-free entry runs from 1 July 2026 to 30 June 2027. Recheck before July 2027.",
+    "Taiwan ETA: the official MECO portal blocked automated access, so its stay (30 days), fee and eligibility come only from secondary sources. The fee is marked unknown.",
+    "Holders of British National (Overseas) passports and Macao-Portuguese passports get 7 days visa-free (DFA Tokyo page). No ISO code is used for them because British citizens (GB) and Portuguese citizens (PT) are in the 30-day list.",
+    "Chinese AJACS 7-day entry is still listed on the DFA Tokyo page next to the newer 14-day entry, but its continued relevance was not confirmed elsewhere. One older DFA page says this 7-day stay could be extended to 21 days.",
+    "The official 30-day list was read from the Philippine Embassy Tokyo page, because dfa.gov.ph returned HTTP 403. It names 157 countries, including Brazil and Israel at 59 days, and matches Wikipedia's list.",
+    "The 9(a) visa fee differs by post and nationality: USD 30 for nationals of visa-free countries, USD 40 for non-visa-free nationals and USD 25 for Chinese nationals at Washington DC; AUD 72 for restricted nationals in Canberra; €40 in Berlin. The USD 40 shown is the Washington DC rate. e-Visa posts may add a convenience fee (USD 25 in DC).",
+    "The e-Visa is the same 9(a) visa applied for online. Eligibility depends on the applicant's place of residence and the post serving it, not nationality, so it is not shown as a separate nationality group. Residents of China, Hong Kong and Macao apply through VFS Global.",
+    "Timor-Leste is not on the visa-free list despite joining ASEAN in 2025, so its nationals need a visa.",
+    "Minors under 15 travelling alone or without a parent need a Waiver of Exclusion Ground."
+  ],
+  "confidence": "medium"
+}

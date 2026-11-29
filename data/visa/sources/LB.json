@@ -1,0 +1,73 @@
+{
+  "id": "LB",
+  "name": "Lebanon entry visa rules (General Security)",
+  "destinations": [
+    "LB"
+  ],
+  "pages": [
+    {
+      "id": "gs-countries",
+      "url": "https://www.general-security.gov.lb/en/posts/38",
+      "title": "The list of countries that have the right to a Lebanese visa",
+      "publisher": "General Directorate of General Security, Lebanon",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gs-embassy-visa",
+      "url": "https://www.general-security.gov.lb/en/posts/61",
+      "title": "Visa granted by the embassy",
+      "publisher": "General Directorate of General Security, Lebanon",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gs-visa-types",
+      "url": "https://www.general-security.gov.lb/en/posts/37",
+      "title": "Types Of Visas",
+      "publisher": "General Directorate of General Security, Lebanon",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gs-ebola-suspension",
+      "url": "https://www.general-security.gov.lb/en/posts/552",
+      "title": "Suspension of Issuing Entry Visas for Nationals of the Democratic Republic of the Congo and Uganda",
+      "publisher": "General Directorate of General Security, Lebanon",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gs-labour",
+      "url": "https://www.general-security.gov.lb/en/posts/561",
+      "title": "Entry of Nationals from Labour-Supplying Countries",
+      "publisher": "General Directorate of General Security, Lebanon",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "fcdo-lebanon",
+      "url": "https://www.gov.uk/foreign-travel-advice/lebanon/entry-requirements",
+      "title": "Lebanon entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gs-iran",
+      "url": "https://www.general-security.gov.lb/en/posts/559",
+      "title": "Regulation of Entry of Iranian Nationals into Lebanon",
+      "publisher": "Directorate General of General Security, Lebanon",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gs-afghan",
+      "url": "https://www.general-security.gov.lb/en/posts/558",
+      "title": "Conditions for Receiving Entry Visa Applications for Afghan Nationals",
+      "publisher": "Directorate General of General Security, Lebanon",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

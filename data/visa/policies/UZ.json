@@ -1,0 +1,521 @@
+{
+  "id": "UZ",
+  "destinations": [
+    "UZ"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Uzbekistan entry and visa rules",
+  "summary": "Citizens of eight CIS countries can enter Uzbekistan visa-free with no fixed time limit. Kyrgyz citizens get 60 days, about 80 countries get 30 days (including the EU, UK, US, China, Japan and South Korea), and Hong Kong and Macao passport holders get 10 days. About 50 other nationalities can get a USD 20 e-visa for 30 days through e-visa.gov.uz. Everyone else needs a visa from an Uzbek embassy or consulate.",
+  "visa": {
+    "name": "Tourist visa (category T)",
+    "feeAmount": 40,
+    "feeCurrency": "USD",
+    "feeUsd": 40,
+    "feeKnown": true,
+    "processingDays": 7,
+    "processingNote": "The MFA publishes no single processing time for tourist visas. It states 4 working days for invitation requests and 3 days for transit visa documents. Consular posts may charge an extra processing fee depending on where the visa is processed. The 7-day figure is an estimate.",
+    "maxStayDays": 30,
+    "stayRule": "Up to 1 month per tourist visa (single entry; USD 10 extra for each additional entry)",
+    "applyUrl": "https://gov.uz/en/mfa/pages/o-zbekiston-respublikasi-vizasi",
+    "applyAt": "Uzbek embassy or consulate (online application form via the MFA consular portal, then lodged at the consular post)",
+    "documents": [
+      "Passport valid at least 3 months beyond the visa's validity",
+      "Completed visa application form (2 copies, from the MFA e-application system)",
+      "Two colour photographs, 35x45 mm",
+      "Consular fee payment",
+      "Air ticket or booking copy if collecting a visa at Tashkent airport"
+    ],
+    "passportValidity": "The passport must remain valid for at least 3 months after the visa expires. The MFA page gives no blank-page rule."
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (CIS, unlimited)",
+      "nationalities": [
+        "AZ",
+        "GE",
+        "AM",
+        "BY",
+        "KZ",
+        "MD",
+        "RU",
+        "UA"
+      ],
+      "maxStayDays": 0,
+      "stayRule": "No fixed limit on visa-free stay (registration and migration rules still apply)",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Valid national passport. Stateless persons residing in these countries are not covered.",
+      "sourceIds": [
+        "mfa-visa-en",
+        "mfa-visa-ru"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (60 days)",
+      "nationalities": [
+        "KG"
+      ],
+      "maxStayDays": 60,
+      "stayRule": "Up to 60 days from the date of crossing the border",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "",
+      "sourceIds": [
+        "mfa-visa-en",
+        "mfa-visa-ru"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (30 days)",
+      "nationalities": [
+        "TJ",
+        "AU",
+        "AT",
+        "AR",
+        "BA",
+        "VA",
+        "LU",
+        "HU",
+        "BN",
+        "IL",
+        "GR",
+        "IE",
+        "IS",
+        "IT",
+        "CA",
+        "AD",
+        "LI",
+        "MC",
+        "BE",
+        "DK",
+        "ES",
+        "NL",
+        "NO",
+        "SE",
+        "LV",
+        "LT",
+        "MY",
+        "MN",
+        "NZ",
+        "AE",
+        "PT",
+        "BG",
+        "ID",
+        "CY",
+        "KR",
+        "MT",
+        "PL",
+        "SM",
+        "RS",
+        "SI",
+        "HR",
+        "CL",
+        "RO",
+        "SG",
+        "SK",
+        "GB",
+        "TR",
+        "BR",
+        "DE",
+        "FI",
+        "FR",
+        "ME",
+        "CZ",
+        "CH",
+        "EE",
+        "JP",
+        "AG",
+        "BB",
+        "BZ",
+        "GD",
+        "DO",
+        "MX",
+        "GT",
+        "HN",
+        "CR",
+        "CU",
+        "NI",
+        "PA",
+        "TT",
+        "SV",
+        "VC",
+        "LC",
+        "BS",
+        "DM",
+        "KN",
+        "JM",
+        "US",
+        "CN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days from the date of crossing the border; a visa is needed for longer stays",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Valid national passport. China: mainland PRC passports only (Hong Kong and Macao have a separate 10-day rule).",
+      "sourceIds": [
+        "mfa-visa-en",
+        "mfa-visa-ru",
+        "lex-662",
+        "state-dept-uz"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (30 days, onward ticket)",
+      "nationalities": [
+        "BH",
+        "KW",
+        "OM",
+        "QA"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days from the date of entry",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Must hold an air ticket to their own country or a third country.",
+      "sourceIds": [
+        "mfa-visa-en",
+        "mfa-visa-ru",
+        "lex-662"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (30 days)",
+      "nationalities": [
+        "SA",
+        "JO"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days from the date of entry",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Cabinet Resolution 662 of 21 Oct 2025 adds both to the visa-free list, but the MFA visa page does not yet show them there. Saudi citizens were earlier required to hold a return or onward ticket.",
+      "sourceIds": [
+        "lex-662",
+        "wiki-uz"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (10 days)",
+      "nationalities": [
+        "HK",
+        "MO"
+      ],
+      "maxStayDays": 10,
+      "stayRule": "Up to 10 days from the date of entry",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "Hong Kong SAR and Macao SAR passports.",
+      "sourceIds": [
+        "mfa-visa-en",
+        "mfa-visa-ru"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption for tourists aged 55+",
+      "nationalities": [
+        "VN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days, tourism only",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "limitedTo": "age",
+      "conditions": "Only for citizens aged 55 or older travelling for tourism. Younger Vietnamese citizens need an e-visa or a consular visa.",
+      "sourceIds": [
+        "mfa-visa-en",
+        "mfa-visa-ru"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption for holders of a third-country visa",
+      "nationalities": [
+        "IN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days from entry, and only while the foreign visa is valid (from 1 September 2026)",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": true,
+      "conditions": "Must hold a valid multiple-entry business or tourist visa of Australia, the USA, the UK, Canada, South Korea, a Schengen state, New Zealand or Japan, plus an air ticket to India or a third country.",
+      "sourceIds": [
+        "mfa-visa-en",
+        "mfa-visa-ru"
+      ],
+      "requires": [
+        {
+          "issuers": [
+            "AU"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "multipleEntry": true
+        },
+        {
+          "issuers": [
+            "US"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "multipleEntry": true
+        },
+        {
+          "issuers": [
+            "GB"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "multipleEntry": true
+        },
+        {
+          "issuers": [
+            "CA"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "multipleEntry": true
+        },
+        {
+          "issuers": [
+            "KR"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "multipleEntry": true
+        },
+        {
+          "issuers": [
+            "schengen"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "multipleEntry": true
+        },
+        {
+          "issuers": [
+            "NZ"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "multipleEntry": true
+        },
+        {
+          "issuers": [
+            "JP"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "multipleEntry": true
+        }
+      ]
+    },
+    {
+      "requirement": "e_visa",
+      "label": "Electronic visa (e-visa)",
+      "nationalities": [
+        "DZ",
+        "EG",
+        "VE",
+        "UY",
+        "GA",
+        "LK",
+        "IR",
+        "GY",
+        "KP",
+        "BT",
+        "KH",
+        "MA",
+        "TH",
+        "TO",
+        "LA",
+        "LB",
+        "MV",
+        "BO",
+        "BD",
+        "WS",
+        "AL",
+        "AO",
+        "VU",
+        "GH",
+        "IN",
+        "CV",
+        "CM",
+        "KI",
+        "CO",
+        "CI",
+        "MU",
+        "MK",
+        "MH",
+        "NR",
+        "PW",
+        "PY",
+        "PE",
+        "SC",
+        "SN",
+        "SR",
+        "FJ",
+        "PH",
+        "EC",
+        "SB",
+        "VN",
+        "TN",
+        "NP",
+        "FM",
+        "HK"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days",
+      "feeUsd": 20,
+      "feeKnown": true,
+      "processingDays": 3,
+      "applyUrl": "https://e-visa.gov.uz",
+      "needsOtherVisa": false,
+      "conditions": "Nationalities in Annex 1 of the MFA visa rules. The fee is USD 20 single-entry, USD 35 double-entry and USD 50 multiple-entry. The MFA may restrict e-visas for certain countries. The same nationalities can get a simplified tourist visa at consular posts.",
+      "sourceIds": [
+        "mfa-visa-en",
+        "mfa-visa-ru"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free airport transit (5 days)",
+      "nationalities": [
+        "AL",
+        "DZ",
+        "BT",
+        "VE",
+        "VN",
+        "GA",
+        "GY",
+        "IN",
+        "CO",
+        "LB",
+        "MU",
+        "MK",
+        "MV",
+        "MA",
+        "NR",
+        "PW",
+        "PE",
+        "SC",
+        "SR",
+        "TH",
+        "TN",
+        "TM",
+        "UY",
+        "FJ",
+        "PH",
+        "LK",
+        "EC",
+        "GQ",
+        "ZA"
+      ],
+      "maxStayDays": 5,
+      "stayRule": "Up to 5 days while in transit",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "limitedTo": "transit",
+      "conditions": "Transit only. Must transit through an Uzbek international airport with an Uzbekistan Airways ticket onward to a third country. Not for ordinary tourist trips.",
+      "sourceIds": [
+        "mfa-visa-en",
+        "mfa-visa-ru"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mfa-visa-en",
+      "title": "Visa to the Republic of Uzbekistan",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Uzbekistan (gov.uz)",
+      "url": "https://gov.uz/en/mfa/pages/o-zbekiston-respublikasi-vizasi",
+      "excerpt": "Last updated 2026-11-06. Visa-free lists: unlimited (8 CIS states), up to 60 days (Kyrgyzstan), up to 30 days (~80 states incl. US, China), up to 10 days (Hong Kong and Macao SAR). India visa-free from 1 Sep 2026 for holders of listed foreign multiple-entry visas plus air ticket. Annex 1: e-visa countries. Annex 2: 5-day transit with Uzbekistan Airways ticket. Fees: tourist USD 40; e-visa USD 20/35/50. Passport validity must exceed visa by at least 3 months.",
+      "official": true
+    },
+    {
+      "id": "mfa-visa-ru",
+      "title": "Виза Республики Узбекистан",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Uzbekistan (gov.uz)",
+      "url": "https://gov.uz/ru/mfa/pages/o-zbekiston-respublikasi-vizasi",
+      "excerpt": "Russian version of the same page with the same lists. Note 4: Bahrain, Qatar, Kuwait and Oman get 30 days with an air ticket. Note 5: citizens of China (tour groups), the USA and Vietnam aged over 55 get 30 days visa-free for tourism. Note 3: children under 16 get up to 90 days.",
+      "official": true
+    },
+    {
+      "id": "lex-662",
+      "title": "Cabinet of Ministers Resolution No. 662 of 21.10.2025 amending Resolution No. 408 of 1996",
+      "publisher": "National Database of Legislation of Uzbekistan (lex.uz)",
+      "url": "https://lex.uz/docs/7782935",
+      "excerpt": "Adds items 851-857 to Annex 5 of Resolution 408: Bahrain, Saudi Arabia, Oman, Qatar, Kuwait, China, Jordan. Removes 'China, including' from paragraph 86 and from note 5. In force 22 Oct 2025.",
+      "official": true
+    },
+    {
+      "id": "state-dept-uz",
+      "title": "Uzbekistan International Travel Information",
+      "publisher": "U.S. Department of State",
+      "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Uzbekistan.html",
+      "excerpt": "As of January 1, 2026, U.S. citizens can visit Uzbekistan for business or tourism without a visa for up to 30 days (presidential decree of 3 Nov 2025).",
+      "official": true
+    },
+    {
+      "id": "wiki-uz",
+      "title": "Visa policy of Uzbekistan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Uzbekistan",
+      "excerpt": "Lists Saudi Arabia (30 days, since 1 Jan 2023) and Jordan (30 days, since 25 Sep 2025) as visa-free. Lists 2026 changes for the US and India. Says Kosovo passport holders are refused entry.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Saudi Arabia and Jordan: Cabinet Resolution 662 (21 Oct 2025, lex.uz) and secondary sources put both on the 30-day visa-free list, which matches Jordan's bilateral agreement (in force 25 Sep 2025). The MFA visa page (updated 2026-11-06) still lists them only in the e-visa and transit annexes. I could not open the consolidated Annex 5 of Resolution 408 to settle this. Treat the visa-free entry for SA and JO as likely but not fully confirmed. Saudi citizens may also need an onward ticket.",
+    "The MFA page's note 5 still says US and Chinese citizens need to be 55+ (and Chinese citizens in tour groups) for visa-free entry. That note is out of date: since 1 Jan 2026 the US has been on the general 30-day list (US State Department), and Resolution 662 removed China from note 5 when China joined the general 30-day list. Only Vietnam is still covered by the 55+ rule.",
+    "India: conditional 30-day visa-free entry has applied since 1 September 2026 and needs a valid multiple-entry visa of AU, US, GB, CA, KR, NZ, JP or a Schengen state, plus an air ticket. Secondary reports say a general 30-day visa-free regime for India was announced in Aug 2026. I found no official text putting it in force.",
+    "Children under 16 who travel with their legal representative on a biometric travel document may stay visa-free for as long as the accompanying adult's visa is valid, up to 90 days.",
+    "The e-visa portal (e-visa.gov.uz) could not be opened because of a TLS certificate error. The e-visa list, fees and 30-day stay come from Annex 1 on the MFA page. The 3-day processing time comes from a secondary source, not an official one.",
+    "There is no visa on arrival in the usual sense. The MFA mentions visas issued at Tashkent airport, but only with a prior arrangement (the applicant shows an air ticket or booking). Transit visas (up to 72 hours, USD 40) are a separate category.",
+    "Kosovo: Uzbekistan does not recognise Kosovo passports, and Wikipedia reports that Kosovo citizens are refused entry. This was not confirmed from an official source. XK is in no group.",
+    "Uzbekistan also does not recognise passports of Abkhazia, Sahrawi Republic, Somaliland, South Ossetia and Transnistria (secondary source).",
+    "Turkmenistan citizens and other foreigners may stay up to 15 days visa-free in the Uzbekistan-Turkmenistan Free Trade Zone (since 28 Feb 2024, secondary source). This is not included as a group.",
+    "I ran out of web searches for this session, so I could not cross-check further (for example the consolidated text of Resolution 408)."
+  ],
+  "confidence": "medium"
+}

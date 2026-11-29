@@ -1,0 +1,89 @@
+{
+  "id": "IQ",
+  "name": "Iraq (Federal) entry visa rules",
+  "destinations": [
+    "IQ"
+  ],
+  "pages": [
+    {
+      "id": "iq-consulate-texas",
+      "url": "https://mofa.gov.iq/texas/en/visa/",
+      "title": "VISA – The General Consulate of Iraq in Texas",
+      "publisher": "Ministry of Foreign Affairs of Iraq, Consulate General in Houston",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "uk-fcdo-iraq",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq/entry-requirements",
+      "title": "Iraq entry requirements – Foreign travel advice",
+      "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-portal",
+      "url": "https://evisa.iq/en/Instructions",
+      "title": "Iraq e-Visa portal – Instructions",
+      "publisher": "Republic of Iraq e-Visa (Government of Iraq)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "iq-embassy-ankara",
+      "url": "https://mofa.gov.iq/ankara/?page_id=6255",
+      "title": "Requirements for obtaining an entry visa (visa) to Iraq",
+      "publisher": "Embassy of the Republic of Iraq in Ankara (MOFA Iraq)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "iq-embassy-manila",
+      "url": "https://mofa.gov.iq/manila/2024/04/05/launching-the-electronic-visa-system-for-iraq/",
+      "title": "Launching the Electronic Visa System for Iraq",
+      "publisher": "Embassy of the Republic of Iraq in Manila (MOFA Iraq)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "iq-embassy-london",
+      "url": "https://mofa.gov.iq/london/en/visa/",
+      "title": "Visa – Embassy of the Republic of Iraq in London",
+      "publisher": "Embassy of the Republic of Iraq in London (MOFA Iraq)",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "IQ",
+      "url": "https://mofa.gov.iq/{name}/",
+      "publisher": "Ministry of Foreign Affairs of Iraq",
+      "template": {
+        "names": {
+          "RU": "moscow/en",
+          "IN": "delhi",
+          "CN": "beijing",
+          "TR": "ankara",
+          "GB": "london/en",
+          "US": "washington",
+          "AE": "abudhabi",
+          "SA": "riyadh",
+          "EG": "cairo/en",
+          "NG": "abuja",
+          "PK": "islamabad",
+          "BD": "dhaka",
+          "ID": "jakarta",
+          "PH": "manila",
+          "KZ": "astana",
+          "UA": "kiev",
+          "KR": "seoul",
+          "ZA": "pretoria",
+          "BR": "brasilia"
+        },
+        "gives": "site"
+      },
+      "note": "Each mission is a WordPress sub-site mofa.gov.iq/<city>/ keyed by city; where the Arabic front page has no English 'Visa' link the name points at the mission's /en/ section instead (moscow/en, cairo/en, london/en)."
+    }
+  ]
+}

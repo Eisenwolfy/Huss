@@ -1,0 +1,102 @@
+{
+  "id": "IE",
+  "name": "Ireland short-stay visit rules (Immigration Service Delivery)",
+  "destinations": [
+    "IE"
+  ],
+  "pages": [
+    {
+      "id": "isd-nationalities",
+      "url": "https://www.irishimmigration.ie/visa-non-visa-required-nationalities/",
+      "title": "Visa & Non-Visa Required Nationalities (interactive table, 206 rows)",
+      "publisher": "Immigration Service Delivery, Department of Justice, Home Affairs and Migration (Ireland)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "isd-visit",
+      "url": "https://www.irishimmigration.ie/coming-to-visit-ireland/",
+      "title": "Coming to visit Ireland",
+      "publisher": "Immigration Service Delivery (Ireland)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "isd-c-visa",
+      "url": "https://www.irishimmigration.ie/how-to-apply-for-a-short-stay-c-visit-tourist-visa/",
+      "title": "How to apply for a short stay 'C' visit (tourist) visa",
+      "publisher": "Immigration Service Delivery (Ireland)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "isd-fees",
+      "url": "https://www.irishimmigration.ie/preclearance-and-entry-visas-fees/",
+      "title": "Preclearance and entry visas fees",
+      "publisher": "Immigration Service Delivery (Ireland)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "isd-ssvwp",
+      "url": "https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/",
+      "title": "Short stay visa waiver programme",
+      "publisher": "Immigration Service Delivery (Ireland)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "isd-ssvwp-pdf-2026",
+      "url": "https://www.irishimmigration.ie/wp-content/uploads/2026/10/Irish-Short-Stay-Visa-Waiver-Programme-October-2026.pdf",
+      "title": "Irish Short-Stay Visa Waiver Programme (October 2026)",
+      "publisher": "Immigration Service Delivery (Ireland)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "isd-bivs",
+      "url": "https://www.irishimmigration.ie/coming-to-visit-ireland/british-irish-visa-scheme/",
+      "title": "British Irish Visa Scheme",
+      "publisher": "Immigration Service Delivery (Ireland)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "dfa-list-2025",
+      "url": "https://assets.ireland.ie/documents/List_of_Visa_Required_Non_Visa_Required_Nationalities_-_May_2025.pdf",
+      "title": "List of Visa Required / Non Visa Required Nationalities (May 2025)",
+      "publisher": "Embassy of Ireland, Belgium (ireland.ie)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ireland-london-updates",
+      "url": "https://www.ireland.ie/en/greatbritain/london/services/visas/latest-visa-updates/",
+      "title": "Latest visa updates – Embassy of Ireland, London",
+      "publisher": "Department of Foreign Affairs (ireland.ie)",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "IE",
+      "url": "https://www.ireland.ie/en/{name}/",
+      "publisher": "Department of Foreign Affairs, Ireland",
+      "template": {
+        "names": {
+          "RU": "moscow",
+          "GB": "greatbritain",
+          "US": "usa",
+          "AE": "uae",
+          "SA": "saudiarabia",
+          "KR": "republic-of-korea",
+          "ZA": "southafrica",
+          "UA": "kyiv"
+        },
+        "gives": "list"
+      },
+      "note": "ireland.ie/en/<country>/ is a country hub linking 'Embassy of Ireland, <Country>' (/en/<country>/<city>/), whose front page links its own services/visas page; Russia and Ukraine have no hub, only the embassy section itself (/en/moscow/, /en/kyiv/)."
+    }
+  ]
+}

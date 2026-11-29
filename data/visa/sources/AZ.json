@@ -1,0 +1,138 @@
+{
+  "id": "AZ",
+  "name": "Azerbaijan entry and visa rules (ASAN Visa / visa-free regime)",
+  "destinations": [
+    "AZ"
+  ],
+  "pages": [
+    {
+      "id": "mfa-visa-free",
+      "url": "https://mfa.gov.az/en/category/visa/visa-free-countries",
+      "title": "Visa free countries",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Azerbaijan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-countries",
+      "url": "https://evisa.gov.az/en/countries",
+      "title": "Countries eligible for e-visa (archived 24 Oct 2026)",
+      "publisher": "ASAN Visa - Republic of Azerbaijan Official Electronic Visa Portal",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-conditions",
+      "url": "https://evisa.gov.az/en/conditions",
+      "title": "Conditions for issuing electronic visas (archived 24 Oct 2026)",
+      "publisher": "ASAN Visa portal",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-information",
+      "url": "https://evisa.gov.az/en/information",
+      "title": "About e-Visa / Payment (archived 30 Jul 2026)",
+      "publisher": "ASAN Visa portal",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-asan-visa",
+      "url": "https://mfa.gov.az/en/category/visa/asan-visa",
+      "title": "ASAN Visa",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Azerbaijan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-docs",
+      "url": "https://mfa.gov.az/en/category/visa/documents-required-for-visa-issuance",
+      "title": "Documents required for visa issuance",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Azerbaijan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "nairobi-embassy",
+      "url": "https://nairobi.mfa.gov.az/en/category/documents-required-for-visa-issuance",
+      "title": "Documents required for visa issuance",
+      "publisher": "Embassy of the Republic of Azerbaijan to Kenya",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "AZ",
+      "url": "https://{name}.mfa.gov.az/en",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Azerbaijan",
+      "template": {
+        "names": {
+          "AE": "abudhabi",
+          "AR": "buenosaires",
+          "AT": "vienna",
+          "AU": "canberra",
+          "BA": "sarajevo",
+          "BE": "brussels",
+          "BG": "sofia",
+          "BR": "brasilia",
+          "BY": "minsk",
+          "CA": "ottawa",
+          "CH": "bern",
+          "CN": "beijing",
+          "CU": "havana",
+          "CZ": "prague",
+          "DE": "berlin",
+          "EE": "tallinn",
+          "EG": "cairo",
+          "ES": "madrid",
+          "ET": "addisababa",
+          "FR": "paris",
+          "GB": "london",
+          "GE": "tbilisi",
+          "GR": "athens",
+          "HR": "zagreb",
+          "HU": "budapest",
+          "ID": "jakarta",
+          "IN": "newdelhi",
+          "IR": "tehran",
+          "IT": "rome",
+          "JO": "amman",
+          "JP": "tokyo",
+          "KG": "bishkek",
+          "KR": "seoul",
+          "KZ": "astana",
+          "LB": "beirut",
+          "LT": "vilnius",
+          "LV": "riga",
+          "MA": "rabat",
+          "MD": "chisinau",
+          "ME": "podgorica",
+          "MY": "kualalumpur",
+          "NL": "thehague",
+          "OM": "muscat",
+          "PK": "islamabad",
+          "PL": "warsaw",
+          "QA": "doha",
+          "RO": "bucharest",
+          "RS": "belgrade",
+          "RU": "moscow",
+          "SA": "riyadh",
+          "SE": "stockholm",
+          "SK": "bratislava",
+          "TJ": "dushanbe",
+          "TM": "ashgabat",
+          "TR": "ankara",
+          "UA": "kiev",
+          "US": "washington",
+          "UZ": "tashkent",
+          "VN": "hanoi",
+          "ZA": "pretoria"
+        },
+        "gives": "site"
+      },
+      "note": "Embassy sites are <city>.mfa.gov.az; names built from the MFA appointment portal (appointment.mfa.gov.az/web_api/en/embassies/bycountry/<id>), which gives each embassy's website, plus subdomains checked by hand for Egypt, Iran, Uzbekistan, Canada, Cuba, Australia, South Africa, Ukraine, Kyrgyzstan, Bosnia, Serbia and Czechia."
+    }
+  ]
+}

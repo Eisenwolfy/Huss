@@ -1,0 +1,40 @@
+{
+  "id": "NP",
+  "name": "Nepal tourist visa rules",
+  "destinations": [
+    "NP"
+  ],
+  "pages": [
+    {
+      "id": "doi-eta-visa",
+      "url": "https://immigration.gov.np/eta-visa-nepal",
+      "title": "ETA Visa & Online Visa for Nepal",
+      "publisher": "Department of Immigration, Ministry of Home Affairs, Government of Nepal",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ntb-tourist-visa",
+      "url": "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa",
+      "title": "Tourist Visa",
+      "publisher": "Nepal Tourism Board",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "NP",
+      "url": "https://{iso2}.nepalembassy.gov.np/",
+      "publisher": "Ministry of Foreign Affairs of Nepal",
+      "template": {
+        "names": {
+          "GB": "uk",
+          "ES": "sp"
+        },
+        "gives": "site"
+      },
+      "note": "Every Nepali embassy is <iso2>.nepalembassy.gov.np (uk for Britain, sp for Spain); consulates use <city-code>.nepalconsulate.gov.np and are not reached by the template. MoFA's list (https://mofa.gov.np/pages/diplomatic-missions-25) only renders its links with JavaScript."
+    }
+  ]
+}

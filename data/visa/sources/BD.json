@@ -1,0 +1,138 @@
+{
+  "id": "BD",
+  "name": "Bangladesh visa and visa-on-arrival rules",
+  "destinations": [
+    "BD"
+  ],
+  "pages": [
+    {
+      "id": "sb-voa-info",
+      "url": "https://voa.specialbranch.gov.bd/public/voa-info.html",
+      "title": "Visa on Arrival (VOA) in Bangladesh",
+      "publisher": "Special Branch, Bangladesh Police (Ministry of Home Affairs)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "sb-voa-instructions",
+      "url": "https://voa.specialbranch.gov.bd/public/voa-instructions.html",
+      "title": "Visa on Arrival (VOA) General Instructions and application portal",
+      "publisher": "Special Branch, Bangladesh Police",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "bhc-london-voa",
+      "url": "https://bhclondon.org.uk/visa-on-arrival",
+      "title": "Visa on Arrival (VOA) & Transit Visa",
+      "publisher": "Bangladesh High Commission, London",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "bhc-london-tourist",
+      "url": "https://bhclondon.org.uk/tourist-visa",
+      "title": "Tourist Visa",
+      "publisher": "Bangladesh High Commission, London",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "bhc-london-visa",
+      "url": "https://bhclondon.org.uk/visa",
+      "title": "Visa (general information)",
+      "publisher": "Bangladesh High Commission, London",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "bt-mfa-advisory",
+      "url": "https://www.mfa.gov.bt/travel-advisory-17/",
+      "title": "Travel Advisory (14 January 2026) and follow-up on Bangladesh visa on arrival",
+      "publisher": "Ministry of Foreign Affairs and External Trade, Bhutan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mv-mfa-visa",
+      "url": "https://foreign.gov.mv/index.php/en/consular/for-maldivian/visa-information/visa/bangladesh",
+      "title": "Visa Information – Bangladesh (for Maldivians)",
+      "publisher": "Ministry of Foreign Affairs, Maldives",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "BD",
+      "url": "https://{name}.mofa.gov.bd/",
+      "publisher": "Ministry of Foreign Affairs of Bangladesh",
+      "template": {
+        "names": {
+          "DZ": "algiers",
+          "EG": "cairo",
+          "ET": "addisababa",
+          "KE": "nairobi",
+          "LY": "tripoli",
+          "MU": "portlouis",
+          "MA": "rabat",
+          "NG": "abuja",
+          "ZA": "pretoria",
+          "BR": "brasilia",
+          "CA": "ottawa",
+          "MX": "mexico",
+          "US": "washington",
+          "AU": "canberra",
+          "CN": "beijing",
+          "HK": "hongkong",
+          "JP": "tokyo",
+          "KR": "seoul",
+          "PL": "warsaw",
+          "RO": "bucharest",
+          "RU": "moscow",
+          "TR": "ankara",
+          "UZ": "tashkent",
+          "BN": "bandarseribegawan",
+          "ID": "jakarta",
+          "MY": "kualalumpur",
+          "MM": "yangon",
+          "PH": "manila",
+          "SG": "singapore",
+          "TH": "bangkok",
+          "VN": "hanoi",
+          "BH": "manama",
+          "IR": "tehran",
+          "IQ": "baghdad",
+          "JO": "amman",
+          "KW": "kuwait",
+          "LB": "beirut",
+          "OM": "muscat",
+          "QA": "doha",
+          "SA": "riyadh",
+          "AE": "abudhabi",
+          "AT": "vienna",
+          "BE": "brussels",
+          "DK": "copenhagen",
+          "FR": "paris",
+          "DE": "berlin",
+          "GR": "athens",
+          "IT": "rome",
+          "NL": "hague",
+          "PT": "lisbon",
+          "ES": "madrid",
+          "SE": "stockholm",
+          "CH": "geneva",
+          "GB": "london",
+          "BT": "thimphu",
+          "IN": "newdelhi",
+          "MV": "male",
+          "NP": "kathmandu",
+          "PK": "islamabad",
+          "LK": "colombo"
+        },
+        "gives": "site"
+      },
+      "note": "Each mission has its own host named after its city, so the embassy or high commission of every country is listed by hand, from the ministry's eight regional lists (menu 'Bangladesh missions abroad' on https://mofa.gov.bd/, e.g. https://mofa.gov.bd/pages/static-pages/694032af35ce18e1c056083b for South Asia)."
+    }
+  ]
+}

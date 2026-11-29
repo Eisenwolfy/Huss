@@ -1,0 +1,45 @@
+{
+  "id": "MO",
+  "name": "Macao SAR entry rules for non-residents",
+  "destinations": [
+    "MO"
+  ],
+  "pages": [
+    {
+      "id": "gov-mo-ps1474b",
+      "url": "https://www.gov.mo/en/services/ps-1474/ps-1474b/",
+      "title": "Immigration Clearance of Non-residents of Macao (PS-1474b)",
+      "publisher": "Macao SAR Government Portal / Public Security Police Force",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "fsm-macao-visa",
+      "url": "https://www.fsm.gov.mo/psp/eng/psp_top5_3m.html",
+      "title": "Application for Macao Visa through Diplomatic Missions of the People's Republic of China",
+      "publisher": "Public Security Police Force of Macao",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "gov-mo-ps1474-faq",
+      "url": "https://www.gov.mo/en/services/ps-1474/faqs",
+      "title": "Entry and Exit of Non-residents - FAQs",
+      "publisher": "Macao SAR Government Portal / Public Security Police Force",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "MO",
+      "url": "https://{iso2}.china-embassy.gov.cn/eng/",
+      "publisher": "Ministry of Foreign Affairs of the People's Republic of China",
+      "template": {
+        "names": {},
+        "gives": "site"
+      },
+      "note": "The same directory as CN: Chinese embassies take Macao visa applications; their visa section links the Macao page one level down (e.g. 'Go to Hong Kong and Macao', 'Hong Kong SAR' / 'Macao SAR')."
+    }
+  ]
+}

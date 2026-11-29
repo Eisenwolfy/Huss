@@ -1,0 +1,60 @@
+{
+  "id": "TM",
+  "name": "Turkmenistan visitor visa rules",
+  "destinations": [
+    "TM"
+  ],
+  "pages": [
+    {
+      "id": "fcdo-entry",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements",
+      "title": "Turkmenistan travel advice: Entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "tm-embassy-uk",
+      "url": "https://uk.tmembassy.gov.tm/en/consular-services/visa-info",
+      "title": "Visa info",
+      "publisher": "Embassy of Turkmenistan in the United Kingdom",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-portal",
+      "url": "https://evisa.migration.gov.tm/",
+      "title": "Turkmenistan e-Visa portal",
+      "publisher": "State Migration Service of Turkmenistan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "tm-evisa-portal",
+      "url": "https://evisa.migration.gov.tm/web/",
+      "title": "EvisaPortal: Before You Apply / Visa Types & Required Documents (portal translation file assets/i18n/en.json)",
+      "publisher": "State Migration Service of Turkmenistan",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "TM",
+      "url": "https://{name}.tmembassy.gov.tm/en",
+      "publisher": "Ministry of Foreign Affairs of Turkmenistan",
+      "template": {
+        "names": {
+          "AE": "uae",
+          "GB": "uk",
+          "KR": "korea",
+          "SA": "saudi",
+          "TR": "turkey",
+          "US": "usa"
+        },
+        "gives": "site"
+      },
+      "note": "Embassy sites are <country>.tmembassy.gov.tm (no wildcard DNS); the ministry's list at mfa.gov.tm/en/consulates gives addresses only, no links."
+    }
+  ]
+}

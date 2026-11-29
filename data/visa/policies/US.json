@@ -1,0 +1,331 @@
+{
+  "id": "US",
+  "destinations": [
+    "US"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "United States visitor entry rules (Visa Waiver Program / ESTA and B-1/B-2 visitor visa)",
+  "summary": "Citizens of the 42 Visa Waiver Program countries can visit for up to 90 days without a visa. They must have an e-passport and an approved ESTA (fee USD 40.62 since mid-October 2026). Canadian and Bermudian citizens need no visa and no ESTA. Citizens of the Marshall Islands, Micronesia and Palau enter visa-free under their Compacts, and a few Caribbean territories have narrow conditional exemptions. Everyone else must get a B-1/B-2 visitor visa (USD 185) at a US embassy or consulate, normally after an in-person interview. Nationals of 39 countries are currently barred from B visas under Proclamation 10998.",
+  "visa": {
+    "name": "B-1/B-2 Visitor Visa (B-2 for tourism)",
+    "feeAmount": 185,
+    "feeCurrency": "USD",
+    "feeUsd": 185,
+    "processingDays": 60,
+    "processingNote": "The State Department gives no single processing time. The wait for an interview appointment depends on the embassy or consulate and can range from days to many months, so applicants should check the Visa Appointment Wait Times tool for their post. After the interview, most cases are decided on the spot unless administrative processing is needed. The 60-day figure is only an indicative planning value.",
+    "maxStayDays": 180,
+    "stayRule": "The CBP officer sets the stay on arrival. B-2 visitors are normally admitted for 6 months (8 CFR 214.2(b)(2) sets a 6-month minimum when an I-94 is issued) and for no more than 1 year (8 CFR 214.2(b)(1)). Extensions can be requested in increments of up to 6 months.",
+    "applyUrl": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html",
+    "applyAt": "Fill in the DS-160 online at ceac.state.gov. Then pay the fee and attend an interview at a US embassy or consulate, normally in the applicant's country of nationality or residence.",
+    "documents": [
+      "Passport valid for travel to the US, at least 6 months beyond the intended stay unless the country is exempt",
+      "Form DS-160 confirmation page",
+      "Photo uploaded with the DS-160 (bring a printed photo if the upload failed)",
+      "Receipt for the USD 185 application fee, if it was paid before the interview",
+      "Interview appointment letter",
+      "Supporting evidence of the trip's purpose, ties to home country / intent to return, and ability to pay (e.g. employment, family, financial documents)"
+    ],
+    "passportValidity": "The passport must be valid for at least six months beyond the intended period of stay. Nationals of countries on CBP's six-month exemption list ('Six-Month Club') only need a passport valid for the intended stay. The State Department and CBP set no blank-page requirement for entry.",
+    "feeKnown": true
+  },
+  "groups": [
+    {
+      "requirement": "eta",
+      "label": "Visa Waiver Program with ESTA",
+      "nationalities": [
+        "AD",
+        "AU",
+        "AT",
+        "BE",
+        "BN",
+        "CL",
+        "HR",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IS",
+        "IE",
+        "IL",
+        "IT",
+        "JP",
+        "KR",
+        "LV",
+        "LI",
+        "LT",
+        "LU",
+        "MT",
+        "MC",
+        "NL",
+        "NZ",
+        "NO",
+        "PL",
+        "PT",
+        "QA",
+        "SM",
+        "SG",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "CH",
+        "TW",
+        "GB"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days per visit for business or tourism. The stay cannot be extended and the traveller cannot change status. Trips to Canada, Mexico and nearby Caribbean islands count towards the 90 days.",
+      "feeUsd": 40.62,
+      "processingDays": 3,
+      "applyUrl": "https://esta.cbp.dhs.gov/",
+      "conditions": "An e-passport (with a chip) is required. An approved ESTA is required before boarding; it is usually valid for 2 years or until the passport expires, but only 1 year for Brunei. United Kingdom: only British citizens with an unrestricted right of permanent abode in the UK qualify; other British nationality types do not. Taiwan: only holders of an e-passport with a personal ID number who have an unrestricted right of permanent abode qualify. Netherlands: passports issued in Caribbean Netherlands territories are not eligible. A traveller is ineligible for ESTA if they hold dual nationality of, or have travelled since 2011 to, Iran, Iraq, North Korea, Somalia, Sudan, Syria, Yemen or Libya, or have travelled to Cuba since 12 Jan 2021; such travellers need a B visa. A denied ESTA application still costs USD 10.62. Arrivals by air or sea must use a carrier that is a VWP signatory.",
+      "sourceIds": [
+        "dhs-vwp",
+        "cbp-vwp",
+        "cbp-esta",
+        "fr-esta-fy2027"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption for Canadian citizens",
+      "nationalities": [
+        "CA"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "No visa and no ESTA are needed. CBP generally admits Canadian visitors for up to 6 months per visit; the officer decides.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Citizens only; permanent residents of Canada follow the rules for their own nationality. A passport is required to arrive by air, but NEXUS cards are accepted at NEXUS Air kiosks and at land and sea entry. FAST and SENTRI cards are accepted at land and sea entry. Children under 16 arriving by land or sea may use a birth certificate. A visa is still needed for categories E, K, S and V.",
+      "sourceIds": [
+        "cfr-212-1",
+        "cbp-six-month"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption for citizens of Bermuda",
+      "nationalities": [
+        "BM"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "No visa and no ESTA are needed. Visitors are generally admitted for up to 6 months; the CBP officer decides.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "For British Overseas Territories citizens of Bermuda. A passport is required. A visa is still needed for categories E, K, S and V.",
+      "sourceIds": [
+        "cfr-212-1",
+        "fr-2006-whti"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Compact of Free Association admission",
+      "nationalities": [
+        "MH",
+        "FM",
+        "PW"
+      ],
+      "maxStayDays": 0,
+      "stayRule": "Citizens are admitted as nonimmigrants and may live and work in the US for the duration of their stay; there is no fixed limit.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Applies to citizens of the Marshall Islands, Micronesia and Palau under their Compacts of Free Association. A passport is required. Citizens of the Marshall Islands and Micronesia coming to place a child for adoption are not covered.",
+      "sourceIds": [
+        "cfr-212-1",
+        "doi-cofa"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption through preclearance in The Bahamas",
+      "nationalities": [
+        "BS"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "No visa is needed if, before boarding in The Bahamas, a US immigration (preclearance) officer finds the traveller clearly entitled to admission. The stay is then set as for B-2 visitors, normally 6 months.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Bahamian nationals or British subjects living in The Bahamas. A passport is required, and the trip must start from The Bahamas through CBP preclearance. Anyone not cleared there needs a B visa. Preclearance usually asks for a police certificate showing no criminal record.",
+      "sourceIds": [
+        "cfr-212-1"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "residentsOf": [
+        "BS"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption for residents of the Cayman Islands and Turks and Caicos",
+      "nationalities": [
+        "KY",
+        "TC"
+      ],
+      "maxStayDays": 180,
+      "stayRule": "No visa is needed if the conditions are met. The stay is set as for B-2 visitors, normally 6 months.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "For British subjects living in the Cayman Islands or the Turks and Caicos Islands. A passport is required. The traveller must arrive directly from those islands and carry a current Clerk of Court certificate showing no criminal record. Without these, a B visa is required.",
+      "sourceIds": [
+        "cfr-212-1"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "residentsOf": [
+        "KY",
+        "TC"
+      ]
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption for residents of the British Virgin Islands",
+      "nationalities": [
+        "VG"
+      ],
+      "maxStayDays": 0,
+      "stayRule": "No fixed limit in the regulation; the CBP officer sets the stay.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "For BVI nationals who live in the BVI. No visa is needed when visiting only the US Virgin Islands. To travel on to other parts of the US, the traveller must fly from St Thomas, be clearly admissible, and carry a current Royal Virgin Islands Police Force certificate showing no criminal record. Otherwise a B visa is required.",
+      "sourceIds": [
+        "cfr-212-1"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "residentsOf": [
+        "VG"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dhs-vwp",
+      "title": "Visa Waiver Program",
+      "publisher": "U.S. Department of Homeland Security",
+      "url": "https://www.dhs.gov/visa-waiver-program",
+      "excerpt": "Lists 42 currently designated countries, from Andorra to the United Kingdom; Qatar was the latest, with VWP travel from 21 Nov 2024. Footnotes: Brunei ESTA validity is 1 year; Caribbean Netherlands passports are excluded; Taiwan requires a personal ID number and permanent abode; the UK means British citizens with unrestricted right of abode. Romania's designation was rescinded on 2 May 2025. 'stays of up to 90 days without a visa'. Last updated 10/28/2026.",
+      "official": true
+    },
+    {
+      "id": "cbp-vwp",
+      "title": "Visa Waiver Program",
+      "publisher": "U.S. Customs and Border Protection",
+      "url": "https://www.cbp.gov/travel/international-visitors/visa-waiver-program",
+      "excerpt": "Citizens of 42 countries may travel for business or tourism for up to 90 days without a visa; ESTA approval is required, and admissibility is decided by CBP officers at entry.",
+      "official": true
+    },
+    {
+      "id": "cbp-esta",
+      "title": "Electronic System for Travel Authorization (ESTA)",
+      "publisher": "U.S. Customs and Border Protection",
+      "url": "https://www.cbp.gov/travel/international-visitors/esta",
+      "excerpt": "'You must have an e-Passport to use the VWP.' Last modified Nov 19, 2026.",
+      "official": true
+    },
+    {
+      "id": "fr-esta-fy2027",
+      "title": "Notice of Fiscal Year 2027 Adjustments for Inflation for Certain DHS Immigration-Related Fees Required by HR-1 (FR Doc. 2026-20185, 91 FR 62534)",
+      "publisher": "Federal Register / DHS-CBP",
+      "url": "https://public-inspection.federalregister.gov/2026-20185.pdf",
+      "excerpt": "'the inflation-adjusted FY 2027 ESTA fee will be $40.62 ($17 + $10.62 + $13) per travel authorization. In the event the ESTA application is denied, the FY 2027 fee is $10.62.' CBP begins charging it 15 days after publication; publication was 1 Oct 2026, so about 16 Oct 2026.",
+      "official": true
+    },
+    {
+      "id": "cfr-212-1",
+      "title": "8 CFR 212.1 Documentary requirements for nonimmigrants (2025 edition)",
+      "publisher": "U.S. Government Publishing Office (govinfo)",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/pdf/CFR-2025-title8-vol1-sec212-1.pdf",
+      "excerpt": "(a)(1) 'A visa is generally not required for Canadian citizens, except those ... E, K, S, or V'. (a)(2) Bermuda: no visa except E, K, S, V; passport required. (a)(3) Bahamas: visa required unless the examining officer in The Bahamas is satisfied before embarkation. (a)(4) Cayman Islands and Turks and Caicos: visa required unless arriving directly with a Clerk of Court certificate of no criminal record. (b) British Virgin Islands. (d) Freely Associated States.",
+      "official": true
+    },
+    {
+      "id": "fr-2006-whti",
+      "title": "Documents Required for Travelers Departing From or Arriving in the United States at Air Ports-of-Entry From Within the Western Hemisphere (71 FR 68412)",
+      "publisher": "Federal Register",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2006-11-24/pdf/06-9402.pdf",
+      "excerpt": "A visa is not required for Canadian citizens or citizens of the British Overseas Territory of Bermuda.",
+      "official": true
+    },
+    {
+      "id": "cbp-six-month",
+      "title": "Exemption of the Six-Month Passport Validity Rule (Carrier Liaison Program update, April 2025)",
+      "publisher": "U.S. Customs and Border Protection",
+      "url": "https://www.cbp.gov/sites/default/files/2025-04/Six-Month%20Passport%20Exemption%20Update%2020250410.pdf",
+      "excerpt": "Lists the countries whose passports need only be valid for the intended stay instead of six months beyond it; Canada and Bermuda are on the list.",
+      "official": true
+    },
+    {
+      "id": "doi-cofa",
+      "title": "The Compacts of Free Association and Living in the United States",
+      "publisher": "U.S. Department of the Interior, Office of Insular Affairs",
+      "url": "https://www.doi.gov/oia/COFAinUS",
+      "excerpt": "Citizens of the FSM, RMI and Palau 'may be admitted to the United States and its territories and possessions as nonimmigrants to lawfully engage in occupations and establish residence for duration of stay.'",
+      "official": true
+    },
+    {
+      "id": "proc-10998",
+      "title": "Proclamation 10998: Restricting and Limiting the Entry of Foreign Nationals to Protect the Security of the United States (90 FR 59717)",
+      "publisher": "Federal Register / The White House",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/pdf/2025-23570.pdf",
+      "excerpt": "Full suspension for nationals of Afghanistan, Burma, Chad, Republic of the Congo, Equatorial Guinea, Eritrea, Haiti, Iran, Libya, Somalia, Sudan, Yemen, Burkina Faso, Laos, Mali, Niger, Sierra Leone, South Sudan, Syria and holders of PA documents. B-1/B-2, F, M and J entry suspended for Burundi, Cuba, Togo, Venezuela, Angola, Antigua and Barbuda, Benin, Cote d'Ivoire, Dominica, Gabon, The Gambia, Malawi, Mauritania, Nigeria, Senegal, Tanzania, Tonga, Zambia and Zimbabwe; Turkmenistan's restriction modified. 'effective at 12:01 a.m. eastern standard time on January 1, 2026.'",
+      "official": true
+    },
+    {
+      "id": "cfr-22-1",
+      "title": "22 CFR 22.1 Schedule of fees for consular services",
+      "publisher": "Legal Information Institute, Cornell Law School (reproduction of the CFR)",
+      "url": "https://www.law.cornell.edu/cfr/text/22/22.1",
+      "excerpt": "Item 21(a): Non-petition-based nonimmigrant visa (except E category): $185.",
+      "official": false
+    },
+    {
+      "id": "cfr-214-2",
+      "title": "8 CFR 214.2(b) Visitors for business or pleasure",
+      "publisher": "Legal Information Institute, Cornell Law School (reproduction of the CFR)",
+      "url": "https://www.law.cornell.edu/cfr/text/8/214.2",
+      "excerpt": "B-1/B-2 visitors 'may be admitted for not more than one year'; a B-2 visitor issued a Form I-94 'will be admitted for a minimum period of six months'.",
+      "official": false
+    },
+    {
+      "id": "dos-visitor",
+      "title": "Visitor Visa",
+      "publisher": "U.S. Department of State, Bureau of Consular Affairs",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html",
+      "excerpt": "(Seen only in a search snippet because the page returned HTTP 403 to automated fetching.) Passport valid for at least six months beyond the stay unless a country-specific agreement exempts it; DS-160 confirmation page; fee receipt if paid before the interview; photo; extra evidence of purpose, intent to depart and funds.",
+      "official": true
+    }
+  ],
+  "caveats": [
+    "ESTA fee: USD 40 from 30 Sep 2025, USD 40.27 for FY2026, and USD 40.62 for FY2027 (Federal Register doc 2026-20185). CBP began charging the new fee 15 days after publication, about 16 Oct 2026. A denied application costs USD 10.62.",
+    "Travel ban (Proclamation 10998, in force since 1 Jan 2026). Visas and entry are fully suspended for nationals of AF, MM, TD, CG, GQ, ER, HT, IR, LY, SO, SD, YE, BF, LA, ML, NE, SL, SS and SY, and for holders of Palestinian Authority travel documents. B-1/B-2 (and F, M, J) visas are suspended for BI, CU, TG, VE, AO, AG, BJ, CI, DM, GA, GM, MW, MR, NG, SN, TZ, TO, ZM and ZW, and Turkmenistan (TM) has a modified restriction. Exceptions include people who already held a valid visa on the effective date, plus case-by-case waivers. A secondary source dated 22 Nov 2026 found no later amendment, but the official State Department page could not be opened (HTTP 403). The app should flag these nationalities as 'B visa currently unavailable'.",
+    "USD 250 Visa Integrity Fee: required by law (H.R. 1, July 2025) and charged on visa issuance, on top of the USD 185 application fee. Secondary sources from Oct and Nov 2026 say it is not yet listed on the State Department fee schedule or collected, but one blog claims some posts started charging it in 2026. Not confirmed from an official source.",
+    "Visa bond pilot: the State Department may require nationals of certain listed countries to post a bond of USD 5,000 to 15,000 for a B visa. Twelve countries were added with effect from 2 Apr 2026. The current list was not verified here.",
+    "Since Sept 2025 most B visa applicants must interview in person, and applicants are generally expected to apply in their country of nationality or residence. This comes from secondary reports; the official travel.state.gov pages could not be opened (HTTP 403).",
+    "ESTA social media: a 5-year social media history was proposed as a mandatory ESTA field (Federal Register, 10 Dec 2025, comments closed 9 Feb 2026). Secondary reports say it was still optional as of Nov 2026.",
+    "ESTA processing: CBP says most ESTA decisions are almost immediate but advises applying at least 72 hours before travel. The 3-day value is that advice, not a measured processing time.",
+    "Mexico: Mexican nationals need a B-1/B-2 visa or a Border Crossing Card (DSP-150). The card alone is enough only at land ports and for ferry or pleasure-vessel arrivals within the border zone (8 CFR 212.1(c)). Mexico is not treated as visa-exempt here.",
+    "Guam–CNMI Visa Waiver Program (up to 45 days, Guam and Northern Mariana Islands only) covers some extra nationalities. It does not allow travel to the rest of the US and is not included here.",
+    "Romania was designated for the VWP in Jan 2025, but the designation was rescinded on 2 May 2025, so Romania is not in the VWP. Several aggregator sites wrongly list it, or Bulgaria or Cyprus, as members.",
+    "The B-1/B-2 fee (USD 185) and the B-2 stay rules were confirmed from a non-government reproduction of the CFR (Cornell LII), because the State Department pages were blocked. The VWP list was checked twice against the DHS page (last updated 28 Oct 2026)."
+  ],
+  "confidence": "medium"
+}

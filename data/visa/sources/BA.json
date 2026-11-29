@@ -1,0 +1,73 @@
+{
+  "id": "BA",
+  "name": "Bosnia and Herzegovina visa regime (Odluka o vizama)",
+  "destinations": [
+    "BA"
+  ],
+  "pages": [
+    {
+      "id": "mvp-vize",
+      "url": "https://www.mvp.gov.ba/bs/vize",
+      "title": "Vize",
+      "publisher": "Ministry of Foreign Affairs of Bosnia and Herzegovina",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mvp-country-pages",
+      "url": "https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_639082935039597309",
+      "title": "Vize: per-country pages (193 countries, e.g. Afganistan, Ruska Federacija, Ukrajina, Kina)",
+      "publisher": "Ministry of Foreign Affairs of Bosnia and Herzegovina",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mvp-visa-c",
+      "url": "https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_639131368292498394",
+      "title": "Viza C (kratkoročna viza)",
+      "publisher": "Ministry of Foreign Affairs of Bosnia and Herzegovina",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "sps-entry",
+      "url": "https://sps.gov.ba/informacije-za-strance/ulazak-stranaca-u-bih/",
+      "title": "Ulazak stranaca u BiH",
+      "publisher": "Service for Foreigners' Affairs (Služba za poslove sa strancima)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "dkp-chicago-fees",
+      "url": "https://cgbhchicago.com/wp-content/uploads/2026/02/Cjenovnik-usluga-u-DKP-FEBRUAR-2026.pdf",
+      "title": "Cjenovnik usluga u DKP, February 2026",
+      "publisher": "Consulate General of Bosnia and Herzegovina in Chicago (MVP BiH)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "tr-mfa",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "title": "Türk Vatandaşlarının Tabi Olduğu Vize Uygulamaları",
+      "publisher": "Ministry of Foreign Affairs of Türkiye",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "hk-gov-2009",
+      "url": "https://www.info.gov.hk/gia/general/200901/22/P200901220220.htm",
+      "title": "Bosnia and Herzegovina grants visa-free access to HKSAR passport holders",
+      "publisher": "Hong Kong SAR Government (info.gov.hk)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mo-gov",
+      "url": "https://www.gov.mo/en/?p=46220",
+      "title": "Macao SAR passport visa exemption, Bosnia and Herzegovina",
+      "publisher": "Macao SAR Government (gov.mo)",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "IQ",
+  "destinations": [
+    "IQ"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Iraq (Federal) entry visa rules",
+  "summary": "Federal Iraq has no confirmed visa-free entry for ordinary tourist passports. Visa on arrival was stopped for most Western and East Asian nationalities on 1 March 2025, and since September 2025 the federal e-Visa portal (evisa.iq) issues visit visas for all of Iraq, including the Kurdistan Region. Jordanians can get a visit visa on arrival from 1 November 2026. Everyone else applies for the visit visa in advance, online or through an Iraqi embassy.",
+  "visa": {
+    "name": "Iraq visit (tourist) entry visa, issued as an e-Visa",
+    "feeAmount": 0,
+    "feeCurrency": "IQD",
+    "feeUsd": 0,
+    "feeKnown": false,
+    "processingDays": 3,
+    "processingNote": "The UK government says to apply on the e-Visa portal at least 24 hours before travel. The Iraqi Embassy in Ankara says embassy applications are answered within 72 working hours after the Directorate of Residence Affairs receives them, and fees are not refunded if the application is refused. The fee depends on the applicant's nationality group: the Ankara embassy lists 156,000 IQD for a 30-day visit visa, and the UK government gives USD 160 for British nationals.",
+    "maxStayDays": 30,
+    "stayRule": "Single visit of up to 30 days (e-Visa portal: 'valid for 30 days', single or multiple entry). Multiple-entry visas of 3, 6 or 12 months exist for business purposes.",
+    "applyUrl": "https://evisa.iq/en",
+    "applyAt": "Online at the federal e-Visa portal (evisa.iq / eservice.evisa.iq), or through an Iraqi embassy or consulate",
+    "documents": [
+      "Passport valid for at least 6 months from arrival",
+      "Digital passport photo with a white background",
+      "Proof of residence (where you live)",
+      "Personal email address to receive the visa",
+      "Online payment of the fee by card",
+      "A printout of the approved e-Visa, shown on arrival"
+    ],
+    "passportValidity": "At least 6 months beyond the date of arrival (UK FCDO; the Iraqi Embassy in Kuala Lumpur gives the same 6-month rule). No official blank-page rule was found."
+  },
+  "groups": [
+    {
+      "requirement": "e_visa",
+      "label": "Iraq e-Visa (mandatory; visa on arrival suspended)",
+      "nationalities": [
+        "US",
+        "GB",
+        "FR",
+        "RU",
+        "CN",
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "AU",
+        "CA",
+        "KR",
+        "JP",
+        "CH",
+        "NZ"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "One visit of up to 30 days. The UK government says the visa is valid for 60 days.",
+      "feeUsd": 160,
+      "feeKnown": true,
+      "processingDays": 1,
+      "applyUrl": "https://evisa.iq/en",
+      "needsOtherVisa": false,
+      "conditions": "Apply online at least 24 hours before travel. Since 1 March 2025 these nationalities cannot get a visa on arrival. The USD 160 fee is the UK government's figure for British nationals and may differ for other nationalities in this list.",
+      "sourceIds": [
+        "iq-consulate-texas",
+        "uk-fcdo-iraq",
+        "evisa-portal"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visit visa on arrival (Jordanians)",
+      "nationalities": [
+        "JO"
+      ],
+      "maxStayDays": 0,
+      "stayRule": "The announcement does not state the length of stay. The ordinary visit visa allows 30 days.",
+      "feeUsd": 0,
+      "feeKnown": false,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": false,
+      "conditions": "In force from 1 November 2026 at Iraq's air and land border crossings, under a Ministry of Interior order. The 'legally prescribed fees' are payable, but no amount has been published.",
+      "sourceIds": [
+        "petra-jordan-voa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "iq-consulate-texas",
+      "title": "VISA – The General Consulate of Iraq in Texas",
+      "publisher": "Ministry of Foreign Affairs of Iraq, Consulate General in Houston",
+      "url": "https://mofa.gov.iq/texas/en/visa/",
+      "excerpt": "Notice dated 3 March 2025: visas on arrival are suspended for citizens of the permanent members of the UN Security Council (5+1), the European Union and Australia, Canada, South Korea, Japan, Switzerland and New Zealand. They are 'required to obtain an electronic entry visa to Iraq before their travel' via eservice.evisa.iq.",
+      "official": true
+    },
+    {
+      "id": "uk-fcdo-iraq",
+      "title": "Iraq entry requirements – Foreign travel advice",
+      "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq/entry-requirements",
+      "excerpt": "'You must apply for a visa on the e-visa portal of the Government of Iraq at least 24 hours before you travel.' 'You are no longer able to get a visit visa on arrival in Iraq.' 'The visa costs $160 and is valid for 60 days.' Passport must expire at least 6 months after arrival. The Kurdistan Region's own e-visa or visa on arrival is valid in the KRI only.",
+      "official": true
+    },
+    {
+      "id": "evisa-portal",
+      "title": "Iraq e-Visa portal – Instructions",
+      "publisher": "Republic of Iraq e-Visa (Government of Iraq)",
+      "url": "https://evisa.iq/en/Instructions",
+      "excerpt": "The e-Visa is 'valid for 30 days and available for single or multiple entry'. Applicants need a valid passport and a digital photo with a white background, and pay the fees online.",
+      "official": true
+    },
+    {
+      "id": "iq-embassy-ankara",
+      "title": "Requirements for obtaining an entry visa (visa) to Iraq",
+      "publisher": "Embassy of the Republic of Iraq in Ankara (MOFA Iraq)",
+      "url": "https://mofa.gov.iq/ankara/?page_id=6255",
+      "excerpt": "Fees, paid electronically: 30-day visit visa 156,000 IQD; 3- or 6-month multiple-entry 280,000 IQD; 1-year multiple-entry 418,000 IQD. Applications are answered within 72 working hours. The e-Visa at evisa.iq needs a valid passport, a digital photo, proof of residence and an email address; the printed visa is shown at the airport.",
+      "official": true
+    },
+    {
+      "id": "iq-embassy-manila",
+      "title": "Launching the Electronic Visa System for Iraq",
+      "publisher": "Embassy of the Republic of Iraq in Manila (MOFA Iraq)",
+      "url": "https://mofa.gov.iq/manila/2024/04/05/launching-the-electronic-visa-system-for-iraq/",
+      "excerpt": "April 2024: the electronic visa, single or multiple entry, 'eliminates the need for applicants to visit the embassy in person'. Applicants need a valid passport, a digital photo, proof of residence and an email address, and print the visa to show on arrival.",
+      "official": true
+    },
+    {
+      "id": "iq-embassy-london",
+      "title": "Visa – Embassy of the Republic of Iraq in London",
+      "publisher": "Embassy of the Republic of Iraq in London (MOFA Iraq)",
+      "url": "https://mofa.gov.iq/london/en/visa/",
+      "excerpt": "Foreign passport holders 'submit your visa application through the Iraqi e-Visa portal' at evisa.iq.",
+      "official": true
+    },
+    {
+      "id": "petra-jordan-voa",
+      "title": "Iraq Grants Entry Visas On Arrival To Jordanians As Of Nov. 1: Embassy",
+      "publisher": "Petra (Jordan News Agency), via MENAFN, 3 November 2026",
+      "url": "https://menafn.com/1111909384/Iraq-Grants-Entry-Visas-On-Arrival-To-Jordanians-As-Of-Nov-1-Embassy",
+      "excerpt": "The Iraqi Embassy in Jordan announced a Ministry of Interior order to 'grant Jordanian citizens entry (visit) visas upon their arrival at Iraq's air and land border crossings', from 1 November, 'subject to the payment of the legally prescribed fees'.",
+      "official": false
+    },
+    {
+      "id": "wikipedia-visa-policy-iraq",
+      "title": "Visa policy of Iraq",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Iraq",
+      "excerpt": "Lists visa-free entry for ordinary passports of Iran, Lebanon, Malaysia and Turkey (Turkey only for under-15s and over-50s), sourced to Timatic and press reports. Says visa on arrival has been suspended for 37 countries since 1 March 2025, the e-Visa costs about USD 160, and since September 2025 the federal e-Visa portal is the sole provider of visas, including for Kurdistan. The Egypt visa-waiver agreement (23 November 2026) is not yet in force.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Kurdistan Region (KRI): since September 2025 the federal Council of Ministers has made the federal e-Visa valid for the whole of Iraq, including the KRI (Baghdad Today, via Wikipedia). The KRG also runs its own e-visa and visa on arrival at Erbil and Sulaymaniyah airports. Secondary sources give the fee as about 100,000 IQD for 30 days, with a 'List A' of nationalities eligible for visa on arrival (EU, GCC, UK, US, Canada, Australia, Japan, South Korea, Switzerland, Norway, Turkey, Iran, Jordan, Lebanon, Malaysia, Russia, China, Brazil and others). The UK FCDO says a KRI-issued visa is valid in the KRI only, not in federal Iraq. The KRG portal (visit.gov.krd) could not be opened to confirm fees or lists.",
+    "Visa-free entry not included: Wikipedia lists visa-free 30-day entry for ordinary passports of Iran (press reports from 2021 describe it as air travel only), Lebanon (2023 press report), Malaysia, and Turkey (only for travellers under 15 or over 50), sourced to Timatic and press reports. No official Iraqi source confirming any of these could be found, so they are left out of the groups. Travellers of these nationalities should check with an Iraqi embassy or their airline.",
+    "The e-Visa portal's country selector draws on an API (api.evisa.iq) that returned no data when checked on 2026-11-28. So which nationalities beyond the 37 named in the March 2025 notice can use the e-Visa, and the fee for each nationality group, could not be confirmed. Some nationalities may still have to apply at an embassy.",
+    "The March 2025 official notice names the countries as 'UN Security Council permanent members (5+1)', the EU, Australia, Canada, South Korea, Japan, Switzerland and New Zealand. Reading '5+1' as the five permanent members plus Germany gives exactly 37 countries, which matches the '37 countries' widely reported. Some older (2021) lists of the visa-on-arrival countries also included Norway, Iceland, Liechtenstein and the Vatican; they are not named in the official notice and are not in the e-Visa group.",
+    "Fees differ by source: the UK FCDO gives USD 160 for the e-Visa (valid for 60 days). The Iraqi Embassy in Ankara gives 156,000 IQD (about USD 120) for a 30-day visit visa. The e-Visa portal says the visa is 'valid for 30 days'. Fees appear to depend on the nationality group.",
+    "Announced but not in force: Iraq and Egypt signed a visa-waiver agreement on 23 November 2026, and Iraq and Bangladesh signed one for diplomatic and official passports on 17 October 2026. Neither is in force yet, according to Wikipedia; this could not be confirmed officially.",
+    "The Jordan visa on arrival (from 1 November 2026) is confirmed only through a Petra (Jordan News Agency) report quoting the Iraqi Embassy in Amman. The Iraqi Embassy in Amman's website was unreachable (HTTP 410). The fee and stay length have not been published.",
+    "Israeli passport holders are banned from entering or transiting Iraq (Wikipedia). The UK government notes Iraq's entry restrictions; travellers with evidence of travel to Israel should check before going.",
+    "Journalists and NGO workers cannot use the visit e-Visa; they must apply through an Iraqi embassy or consulate (per reports of the March 2025 change).",
+    "Security: the UK, US and Australian governments advise against all or all but essential travel to much of Iraq, and the US advisory has long been at Level 4 'Do Not Travel'. Advice for the Kurdistan Region is usually less severe than for federal Iraq. Land border crossings, especially with Syria, may be closed or restricted. Check current travel advice before booking.",
+    "Research limits: the web search quota was exhausted during this research, so the findings rest on the pages that could be opened directly. The Smartraveller (Australia) and US State Department pages could not be loaded."
+  ],
+  "confidence": "low"
+}

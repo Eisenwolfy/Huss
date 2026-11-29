@@ -1,0 +1,105 @@
+{
+  "id": "JP",
+  "name": "Japan temporary visitor (short-term stay) rules",
+  "destinations": [
+    "JP"
+  ],
+  "pages": [
+    {
+      "id": "mofa-novisa",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+      "title": "Exemption of Visa (Short-Term Stay)",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mofa-evisa",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+      "title": "The JAPAN eVISA system (electronic visa)",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mofa-fees",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/procedure/pagewe_000001_00391.html",
+      "title": "Visa Fees",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mofa-visa-index",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+      "title": "VISA",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mofa-processing",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/procedure/day.html",
+      "title": "Visa Processing Time",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mofa-single-checklist",
+      "url": "https://www.mofa.go.jp/files/000121327.pdf",
+      "title": "Checklist for Single-Entry Short-Term Stay Visa (April 2025)",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "emb-id-javes",
+      "url": "https://www.id.emb-japan.go.jp/info23_03_updated.html",
+      "title": "Bebas Visa dengan Registrasi E-Paspor bagi Warga Negara Indonesia (JAVES)",
+      "publisher": "Embassy of Japan in Indonesia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mofa-qatar-press",
+      "url": "https://www.mofa.go.jp/press/release/press3e_000572.html",
+      "title": "Visa waiver for nationals of Qatar (press release)",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "emb-fi-qatar",
+      "url": "https://www.fi.emb-japan.go.jp/itpr_fi/11_000001_00478.html",
+      "title": "Visa Waiver Arrangement for Qatari Nationals",
+      "publisher": "Embassy of Japan in Finland",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "emb-passport-faq",
+      "url": "https://www.sydney.au.emb-japan.go.jp/itpr_en/visa_FAQ.html",
+      "title": "Frequently Asked Questions (visa)",
+      "publisher": "Consulate-General of Japan in Sydney",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "JP",
+      "url": "https://www.{iso2}.emb-japan.go.jp/",
+      "publisher": "Ministry of Foreign Affairs of Japan",
+      "template": {
+        "names": {
+          "GB": "uk",
+          "AE": "uae",
+          "SA": "ksa"
+        },
+        "gives": "site"
+      },
+      "note": "Each embassy's site is www.<code>.emb-japan.go.jp; the code is the ISO-2 code except uk, uae and ksa. The sites refuse plain requests (HTTP 403), so the stage reads them through the browser."
+    }
+  ]
+}

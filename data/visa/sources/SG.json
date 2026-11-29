@@ -1,0 +1,121 @@
+{
+  "id": "SG",
+  "name": "Singapore short-term visit pass rules",
+  "destinations": [
+    "SG"
+  ],
+  "pages": [
+    {
+      "id": "ica-visa-requirements",
+      "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+      "title": "Check if You Need an Entry Visa",
+      "publisher": "Immigration & Checkpoints Authority (ICA), Singapore",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ica-visa-guidelines",
+      "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/visa-guidelines",
+      "title": "Visa Guidelines (last updated 28 Oct 2026)",
+      "publisher": "Immigration & Checkpoints Authority (ICA), Singapore",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ica-visa-russia",
+      "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements/visa-detail-page/russia",
+      "title": "Visa guideline detail: Russia",
+      "publisher": "Immigration & Checkpoints Authority (ICA), Singapore",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ica-vftf",
+      "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa-free-transit-facility",
+      "title": "Visa Free Transit Facility",
+      "publisher": "Immigration & Checkpoints Authority (ICA), Singapore",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-beijing-prc-exemption",
+      "url": "https://beijing.mfa.gov.sg/mission-updates/con-20240125-25-jan-2024/",
+      "title": "Mutual 30-Day Visa-Exemption Arrangement Between Singapore and the PRC",
+      "publisher": "Ministry of Foreign Affairs Singapore, Embassy in Beijing",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "govuk-singapore",
+      "url": "https://www.gov.uk/foreign-travel-advice/singapore/entry-requirements",
+      "title": "Singapore travel advice: Entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "SG",
+      "url": "https://{name}.mfa.gov.sg/",
+      "publisher": "Ministry of Foreign Affairs, Singapore",
+      "template": {
+        "names": {
+          "AE": "abudhabi",
+          "AT": "vienna",
+          "AU": "canberra",
+          "BD": "dhaka",
+          "BE": "brussels",
+          "BN": "brunei",
+          "BR": "brasilia",
+          "CL": "santiago",
+          "CN": "beijing",
+          "CZ": "prague",
+          "DE": "berlin",
+          "DK": "copenhagen",
+          "EG": "cairo",
+          "ES": "madrid",
+          "FI": "helsinki",
+          "FR": "paris",
+          "GB": "london",
+          "GR": "athens",
+          "HU": "budapest",
+          "ID": "jakarta",
+          "IE": "dublin",
+          "IL": "tel-aviv",
+          "IN": "new-delhi",
+          "IT": "rome",
+          "JO": "amman",
+          "JP": "tokyo",
+          "KH": "phnompenh",
+          "KR": "seoul",
+          "KZ": "astana",
+          "LA": "vientiane",
+          "LK": "colombo",
+          "MM": "yangon",
+          "MX": "mexico-city",
+          "MY": "kl",
+          "NO": "oslo",
+          "NZ": "wellington",
+          "OM": "muscat",
+          "PE": "lima",
+          "PH": "manila",
+          "PL": "warsaw",
+          "PT": "lisbon",
+          "QA": "doha",
+          "RU": "moscow",
+          "SA": "riyadh",
+          "TH": "bangkok",
+          "TL": "dili",
+          "TR": "ankara",
+          "TW": "taipei",
+          "US": "washington",
+          "VN": "hanoi",
+          "ZA": "pretoria"
+        },
+        "gives": "site"
+      },
+      "note": "Each resident embassy or high commission has its own <city>.mfa.gov.sg site; names lists the capital post of every country that has one (checked by DNS on 2026-11-28). Other countries have no such host, and the stage reports 'nothing at'."
+    }
+  ]
+}

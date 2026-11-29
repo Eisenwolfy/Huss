@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:18-alpine
+    container_name: hus-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: hus
+      POSTGRES_PASSWORD: hus
+      POSTGRES_DB: hus
+    ports:
+      - "0.0.0.0:5433:5432"
+    volumes:
+      - hus-postgres-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hus -d hus"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  hus-postgres-data:

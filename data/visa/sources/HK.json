@@ -1,0 +1,93 @@
+{
+  "id": "HK",
+  "name": "Hong Kong SAR visitor entry rules",
+  "destinations": [
+    "HK"
+  ],
+  "pages": [
+    {
+      "id": "immd-visa-table",
+      "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+      "title": "Visit Visa / Entry Permit Requirements for the HKSAR",
+      "publisher": "Immigration Department, HKSAR Government",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "immd-visit-transit",
+      "url": "https://www.immd.gov.hk/eng/services/visas/visit_transit.html",
+      "title": "Visit / Transit Visa or Entry Permit",
+      "publisher": "Immigration Department, HKSAR Government",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "immd-fees",
+      "url": "https://www.immd.gov.hk/eng/services/fee-tables/index.html",
+      "title": "Fee tables - Immigration Regulations",
+      "publisher": "Immigration Department, HKSAR Government",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "immd-india-par",
+      "url": "https://www.immd.gov.hk/eng/services/visas/pre-arrival_registration_for_indian_nationals.html",
+      "title": "Pre-arrival Registration for Indian Nationals",
+      "publisher": "Immigration Department, HKSAR Government",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "immd-taiwan-par",
+      "url": "https://www.immd.gov.hk/eng/services/visas/pre-arrival_registration_for_taiwan_residents.html",
+      "title": "Pre-arrival Registration for Taiwan Residents",
+      "publisher": "Immigration Department, HKSAR Government",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "immd-chinese-arrangements",
+      "url": "https://www.immd.gov.hk/eng/services/visas/overseas-chinese-entry-arrangement.html",
+      "title": "Arrangements for Entry to the HKSAR for Mainland, Macao, Taiwan and Overseas Chinese Residents",
+      "publisher": "Immigration Department, HKSAR Government",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "immd-press-nicaragua-solomon",
+      "url": "https://www.info.gov.hk/gia/general/202607/27/P2026072700708.htm",
+      "title": "Visa-free access to Hong Kong for holders of passports of Nicaragua and Solomon Islands",
+      "publisher": "HKSAR Government press release",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "immd-press-abtc",
+      "url": "https://www.immd.gov.hk/eng/press/press-releases/20261030a.html",
+      "title": "Extension of period of stay for holders of APEC Business Travel Card",
+      "publisher": "Immigration Department, HKSAR Government",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ukgov-hk-entry",
+      "url": "https://www.gov.uk/foreign-travel-advice/hong-kong/entry-requirements",
+      "title": "Hong Kong entry requirements - Foreign travel advice",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "HK",
+      "url": "https://{iso2}.china-embassy.gov.cn/eng/",
+      "publisher": "Ministry of Foreign Affairs of the People's Republic of China",
+      "template": {
+        "names": {},
+        "gives": "site"
+      },
+      "note": "The same directory as CN: Chinese embassies take Hong Kong visa applications; their visa section links the Hong Kong page one level down (e.g. 'Go to Hong Kong and Macao', 'Hong Kong SAR' / 'Macao SAR')."
+    }
+  ]
+}

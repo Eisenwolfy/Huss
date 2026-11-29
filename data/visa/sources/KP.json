@@ -1,0 +1,25 @@
+{
+  "id": "KP",
+  "name": "North Korea (DPRK) entry rules for visitors",
+  "destinations": [
+    "KP"
+  ],
+  "pages": [
+    {
+      "id": "ru-mfa-dprk",
+      "url": "https://www.kdmid.ru/docs/dprk/information-about-the-country/",
+      "title": "Information about the country (DPRK) - consular information",
+      "publisher": "Ministry of Foreign Affairs of the Russian Federation (kdmid.ru)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "us-fr-2026",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14601.htm",
+      "title": "Extension of U.S. Passport Use Restriction for travel to the DPRK (Federal Register Vol. 91 No. 137, 20 July 2026)",
+      "publisher": "US Department of State / Federal Register",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

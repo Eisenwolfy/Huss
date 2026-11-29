@@ -1,0 +1,344 @@
+{
+  "id": "XK",
+  "destinations": [
+    "XK"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "Kosovo short-stay entry rules (Government Decision No. 15/158, as amended)",
+  "summary": "Citizens of the EU and Schengen states, the UK, the US, Canada, Australia, Japan, most of Latin America and the Caribbean, the Western Balkans, Türkiye, the Gulf states and a number of other countries can visit Kosovo without a visa for up to 90 days in any 180-day period. Kosovo has no e-visa, no visa on arrival and no electronic travel authorisation. Everyone else needs a Type C short-stay visa from a Kosovo embassy or consulate (EUR 40), unless they hold a valid multiple-entry Schengen visa or a Schengen biometric residence permit, which allows a visa-free stay of up to 15 days.",
+  "visa": {
+    "name": "Short-stay visa (Type C)",
+    "feeAmount": 40,
+    "feeCurrency": "EUR",
+    "feeUsd": 46,
+    "processingDays": 15,
+    "processingNote": "The official pages do not state a processing time, so the 15 days given here is an estimate. Applications are lodged in person at the relevant Kosovo diplomatic or consular mission no more than three months before the trip starts, and holders of a multiple-entry visa may apply six months before their current visa expires. A refused applicant may complain to the same mission within 8 calendar days.",
+    "maxStayDays": 90,
+    "stayRule": "Up to 90 days in any 180-day period (a Type C visa is for stays under 3 months)",
+    "applyUrl": "https://ambasadat.net/visas",
+    "applyAt": "In person at a Kosovo embassy or consulate (list of missions at ambasadat.net). There is no online or e-visa route.",
+    "documents": [
+      "Completed and signed visa application form (one per person on the travel document; a parent or guardian signs for a minor)",
+      "Copy of the passport or travel document",
+      "Photo taken within the last month that meets ICAO Doc 9303 standards",
+      "Proof of the purpose of the trip",
+      "Proof of accommodation, or of enough means to pay for it",
+      "Proof of enough funds for the stay and for return or onward travel",
+      "Evidence of intent to leave Kosovo before the visa expires",
+      "Travel medical insurance valid for the whole stay",
+      "Documents translated into an official language of Kosovo (Albanian or Serbian) or English, with two copies of everything",
+      "Proof that the EUR 40 fee has been paid to the mission's bank account (children under 6 are exempt, as are pupils, students and accompanying teachers on study or training trips)"
+    ],
+    "passportValidity": "Valid for at least 3 months after the planned departure from Kosovo, with at least two blank pages",
+    "feeKnown": true
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption",
+      "nationalities": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "IS",
+        "LI",
+        "NO",
+        "CH",
+        "GB",
+        "AD",
+        "MC",
+        "SM",
+        "VA",
+        "AL",
+        "ME",
+        "MK",
+        "BA",
+        "US",
+        "CA",
+        "MX",
+        "AU",
+        "NZ",
+        "JP",
+        "KR",
+        "SG",
+        "MY",
+        "BN",
+        "TL",
+        "IL",
+        "TR",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "BH",
+        "OM",
+        "JO",
+        "MV",
+        "MU",
+        "SC",
+        "ST",
+        "SZ",
+        "LS",
+        "MW",
+        "AG",
+        "BS",
+        "BB",
+        "DM",
+        "GD",
+        "KN",
+        "LC",
+        "VC",
+        "TT",
+        "GY",
+        "AR",
+        "BR",
+        "CL",
+        "CO",
+        "CR",
+        "SV",
+        "GT",
+        "HN",
+        "NI",
+        "PA",
+        "PY",
+        "UY",
+        "VE",
+        "FM",
+        "MH",
+        "PW",
+        "KI",
+        "NR",
+        "TV",
+        "TO",
+        "WS",
+        "SB",
+        "PG",
+        "VU"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days in any 180-day period (the official text says 90 days within six months)",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "A valid passport is needed. Citizens of EU and Schengen states, the Holy See, Andorra, Monaco, San Marino, Albania, Montenegro, North Macedonia and Bosnia and Herzegovina may also enter with a valid biometric national ID card. Belize was removed from this list by a decision of 16 November 2026, so Belizeans should get a visa (see caveats).",
+      "sourceIds": [
+        "mfa-visas",
+        "mfa-special-categories",
+        "gov-decision-02-237",
+        "sg-mfa-kosovo",
+        "eu-wk-2204-2025",
+        "gov-decision-21-216",
+        "gov-decision-14-280",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (ID card entry)",
+      "nationalities": [
+        "RS"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days in any 180-day period",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Serbian citizens are listed as visa-exempt and enter on a valid biometric Serbian identity card. Secondary sources say Serbian passports are not accepted for entry, so travellers should carry the ID card.",
+      "sourceIds": [
+        "mfa-visas",
+        "mfa-special-categories",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa exemption (SAR and Taiwan travel documents)",
+      "nationalities": [
+        "HK",
+        "MO",
+        "TW"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Visa-exempt; the official page gives no separate stay limit, so the general 90 days in any 180-day period is assumed",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Applies to valid travel documents issued by Hong Kong SAR, Macao SAR or Taiwan. Since Decision No. 21/216 (14 August 2024), holders of Taiwanese documents no longer have to notify a Kosovo mission in advance.",
+      "sourceIds": [
+        "mfa-special-categories",
+        "gov-decision-21-216",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "",
+      "needsOtherVisa": true,
+      "label": "Visa-free for up to 15 days with a Schengen residence permit or multiple-entry Schengen visa",
+      "nationalities": [],
+      "everyone": true,
+      "maxStayDays": 15,
+      "stayRule": "Up to 15 days",
+      "conditions": "Only for citizens of countries that need a visa for Kosovo who hold a valid biometric residence permit issued by a Schengen state, or a valid multiple-entry Schengen visa. It covers entry, transit and stay. Without one of these, a visa is needed.",
+      "sourceIds": [
+        "mfa-special-categories",
+        "mfa-visas"
+      ],
+      "requires": [
+        {
+          "issuers": [
+            "schengen"
+          ],
+          "kinds": [
+            "residence_permit"
+          ]
+        },
+        {
+          "issuers": [
+            "schengen"
+          ],
+          "kinds": [
+            "visa"
+          ],
+          "multipleEntry": true
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mfa-visas",
+      "title": "Vizat / Visas (visa-free country list, Type C/D visa procedure, fees, documents)",
+      "publisher": "Ministry of Foreign Affairs and Diaspora of the Republic of Kosovo (ambasadat.net)",
+      "url": "https://ambasadat.net/visas",
+      "excerpt": "Lists the countries whose citizens need no visa for Kosovo, from Andora to Zvicra, including Kingdom of Eswatini, Mauritius and Serbia. Type C visa fee is EUR 40. The passport must be valid at least 3 months after departure from Kosovo, with two blank pages. Apply in person at a mission no earlier than 3 months before travel. The page is dated 2022 and its list is out of date: it still includes Belize, Botswana, Fiji and Namibia and leaves out Singapore and Bosnia and Herzegovina.",
+      "official": true
+    },
+    {
+      "id": "mfa-special-categories",
+      "title": "Special categories exempted from visa requirements",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Kosovo (archive site)",
+      "url": "https://arkivi.mfa-ks.net/en/sherbimet_konsullore/505/kategorit-e-veanta-t-liruara-nga-viza/505.html",
+      "excerpt": "Citizens of visa-required countries who hold a valid Schengen biometric residence permit or a valid multiple-entry Schengen visa may stay up to 15 days. EU, Schengen and UK citizens, the Holy See, Andorra, Monaco, San Marino, Albania, Montenegro and Serbia may stay up to 90 days in six months with a biometric ID card. Holders of Hong Kong and Macao SAR documents are exempt. Holders of Taiwanese documents are exempt.",
+      "official": true
+    },
+    {
+      "id": "mfa-visa-application",
+      "title": "Visa application procedure",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Kosovo (archive site)",
+      "url": "https://arkivi.mfa-ks.net/en/sherbimet_konsullore/506/paraqitja-e-krkess-pr-viz/sherbime7.html",
+      "excerpt": "Apply in person at a Kosovo diplomatic or consular mission no more than 3 months before the visit. Fee EUR 40. Required: application form, ICAO photo, travel document valid 3 months beyond departure with two blank pages, proof of purpose, accommodation, funds and travel medical insurance.",
+      "official": true
+    },
+    {
+      "id": "gov-decision-02-237",
+      "title": "Government Decision No. 02/237 of 12.12.2024 (Bosnia and Herzegovina)",
+      "publisher": "Office of the Prime Minister of Kosovo",
+      "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/12/Decision-237.pdf",
+      "excerpt": "From 1 January 2025, citizens of Bosnia and Herzegovina are exempt from the visa regime for no more than 90 days in any 180-day period with a valid biometric identity card. Annex I of Decision 15/158 is amended to add Bosnia and Herzegovina.",
+      "official": true
+    },
+    {
+      "id": "gov-decision-21-216",
+      "title": "Government Decision No. 21/216 of 14.08.2024",
+      "publisher": "Office of the Prime Minister of Kosovo",
+      "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/08/Decision-216.pdf",
+      "excerpt": "Annex 1 of Decision 15/158 is amended for Botswana, Namibia and South Africa, which become subject to the visa regime. Holders of Taiwanese travel documents no longer have to notify Kosovo missions in advance.",
+      "official": true
+    },
+    {
+      "id": "gov-decision-14-280",
+      "title": "Government decisions of the 280th meeting, Decision No. 14/280 of 19.12.2025 (Fiji)",
+      "publisher": "Office of the Prime Minister of Kosovo",
+      "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2025/12/Vendimet-e-mbledhjes-se-280-te-te-Qeverise_.pdf",
+      "excerpt": "Annex 1 of Decision 15/158 is amended to introduce a visa regime for citizens of the Republic of Fiji. The decision enters into force on the day it is published in the Official Gazette.",
+      "official": true
+    },
+    {
+      "id": "eu-wk-2204-2025",
+      "title": "Visa policy alignment: progress by Western Balkans and Eastern Partnership partners (2022-2025), WK 2204/2025",
+      "publisher": "European Commission DG HOME, via the Council of the EU",
+      "url": "https://data.consilium.europa.eu/doc/document/WK-2204-2025-INIT/en/pdf",
+      "excerpt": "As of February 2025, Kosovo has 17 visa-free agreements with countries that are visa-required for the EU: Bahrain, Belize, Eswatini, Fiji, Guyana, Jordan, Kuwait, Lesotho, Malawi, Maldives, Oman, Papua New Guinea, Qatar, Sao Tome and Principe, Saudi Arabia, Türkiye and Vanuatu.",
+      "official": true
+    },
+    {
+      "id": "eu-visa-suspension-report-2025",
+      "title": "Eighth report under the visa suspension mechanism (ST 17100/2025)",
+      "publisher": "Council of the European Union / European Commission",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-17100-2025-INIT/en/pdf",
+      "excerpt": "Kosovo had visa-free agreements with 19 countries that are visa-required for the EU, now reduced to 17. Kosovo must align its list of visa-required third countries with the EU list.",
+      "official": true
+    },
+    {
+      "id": "sg-mfa-kosovo",
+      "title": "Kosovo - travel and visa information",
+      "publisher": "Ministry of Foreign Affairs of Singapore",
+      "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/kosovo-/",
+      "excerpt": "Singapore passport holders may visit or transit Kosovo without a visa for up to 90 days within 6 months (exemption decided by Kosovo on 29 June 2023).",
+      "official": true
+    },
+    {
+      "id": "news-belize-2026",
+      "title": "Government approves extradition agreement with France and imposes visas for Belize",
+      "publisher": "Albeu.com (news)",
+      "url": "https://albeu.com/kosove/qeveria-e-kosoves-miraton-marreveshjen-e-ekstradimit-me-francen-vendos-viza-per-belizene-dhe-vazhdon-bursat-per-studentet/1102398/",
+      "excerpt": "On 16 November 2026 the government introduced a visa regime for citizens of Belize and removed Belize from the visa-exempt list, as part of gradually aligning Kosovo's visa policy with the EU's.",
+      "official": false
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Kosovo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Kosovo",
+      "excerpt": "Gives a visa-free list of up to 90 days in any 6-month period and a 15-day exemption for holders of Schengen multiple-entry visas or residence permits. The list is partly outdated: it still includes Belize, Botswana, Fiji, Namibia and South Africa.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Belize: the government decided on 16 November 2026 (amending Annex 1 of Decision 15/158) to impose visas on Belizean citizens. Like Kosovo's other visa decisions, it probably takes effect on the day it is published in the Official Gazette. I could not confirm the publication date, so Belize is treated here as visa-required. Belizeans should get a visa or check with a Kosovo mission.",
+    "Fiji: a visa requirement was imposed by Decision No. 14/280 of 19 December 2025, effective on publication in the Official Gazette. Botswana, Namibia and South Africa have needed visas since Decision No. 21/216 of 14 August 2024. Wikipedia and the MFA's ambasadat.net list, dated 2022, still show these countries as visa-free.",
+    "Ukraine: Kosovo's parliament suspended the visa requirement for Ukrainian citizens on 8 March 2022 as a temporary measure. Secondary sources (Wikipedia, visitukraine.today 2026) say it still applies, but I found no current official Kosovo source confirming it. Ukraine is therefore left out of the visa-free groups. Ukrainian travellers should check with a Kosovo mission before travelling.",
+    "Refugees and stateless people with 1951/1954 Convention travel documents issued by EU/Schengen states, the UK, the US, Canada, Australia or Japan may stay up to 15 days without a visa (per the MFA special-categories page). Laissez-passer holders of the UN, NATO, OSCE, Council of Europe and the EU are exempt.",
+    "The official visa-free list (ambasadat.net, dated 2022) is outdated. The current list was rebuilt from it using the later government decisions: Singapore added (29 June 2023), Botswana, Namibia and South Africa removed (August 2024), Bosnia and Herzegovina added (1 January 2025), Fiji removed (December 2025), Belize removed (November 2026). That page also leaves Slovenia off its list, but Slovenia is included here because the MFA exempts all EU citizens. Changes made in 2026 that were not picked up in news searches may be missing.",
+    "Policy direction: under its Reform Agenda with the EU, Kosovo has committed to aligning its visa list with the EU's. More of the EU-visa-required countries still visa-free for Kosovo may lose visa-free access: Bahrain, Eswatini, Guyana, Jordan, Kuwait, Lesotho, Malawi, Maldives, Oman, Papua New Guinea, Qatar, Sao Tome and Principe, Saudi Arabia, Türkiye and Vanuatu.",
+    "Hong Kong, Macao and Taiwan: the MFA states these documents are visa-exempt but gives no stay limit. The general 90-day rule is assumed.",
+    "Serbia: the exemption applies to entry with a biometric Serbian ID card. Whether Serbian passports are accepted could not be confirmed from an official source.",
+    "Processing time for the Type C visa is not published. The 15 days given is an estimate, and applications may be lodged up to 3 months before travel. Kosovo has no official e-visa portal; sites offering a 'Kosovo e-visa' are unofficial.",
+    "USD conversion of the EUR 40 fee is approximate (about 1.15 USD per EUR)."
+  ],
+  "confidence": "medium"
+}

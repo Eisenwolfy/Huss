@@ -1,0 +1,65 @@
+{
+  "id": "AM",
+  "name": "Armenia entry rules for visitors (Republic of Armenia visa regime)",
+  "destinations": [
+    "AM"
+  ],
+  "pages": [
+    {
+      "id": "mfa-visa",
+      "url": "https://www.mfa.am/en/visa/",
+      "title": "Visa (visa requirements for foreigners)",
+      "publisher": "Ministry of Foreign Affairs and International Trade of the Republic of Armenia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-unilateral",
+      "url": "https://www.mfa.am/en/visafreelist",
+      "title": "List of countries whose citizens are unilaterally exempt from the visa requirement",
+      "publisher": "Ministry of Foreign Affairs and International Trade of the Republic of Armenia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-bilateral",
+      "url": "https://www.mfa.am/en/whoneedvisa",
+      "title": "List of countries with which Armenia has a visa-free regime under bilateral and multilateral agreements",
+      "publisher": "Ministry of Foreign Affairs and International Trade of the Republic of Armenia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-invitation",
+      "url": "https://www.mfa.am/en/invitation_only",
+      "title": "List of countries whose citizens can apply for a visitor visa only at Armenian diplomatic/consular posts and with invitation only",
+      "publisher": "Ministry of Foreign Affairs and International Trade of the Republic of Armenia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-temp-list",
+      "url": "https://www.mfa.am/filemanager/consular/visa/2025/2026-06-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf",
+      "title": "Temporary visa exemption: list of 111 countries (30.06.2026)",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of the Republic of Armenia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-fees",
+      "url": "https://www.mfa.am/en/fees/",
+      "title": "Consular fees (valid from January 1, 2026)",
+      "publisher": "Ministry of Foreign Affairs and International Trade of the Republic of Armenia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-portal",
+      "url": "https://evisa.mfa.am",
+      "title": "E-VISA Issuance System of the Republic of Armenia",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Armenia",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

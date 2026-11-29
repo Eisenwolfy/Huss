@@ -1,0 +1,73 @@
+{
+  "id": "TL",
+  "name": "Timor-Leste visitor entry rules",
+  "destinations": [
+    "TL"
+  ],
+  "pages": [
+    {
+      "id": "migracao-exemptions",
+      "url": "https://migracao.gov.tl/wp/visa-exemptions/",
+      "title": "Visa Exemptions",
+      "publisher": "Timor-Leste Migration Service",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "migracao-tourist-visa",
+      "url": "https://migracao.gov.tl/wp/tourist-visa/",
+      "title": "Tourist Visa",
+      "publisher": "Timor-Leste Migration Service",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "migracao-border",
+      "url": "https://migracao.gov.tl/wp/at-the-border/",
+      "title": "At the Border – Entry Conditions",
+      "publisher": "Timor-Leste Migration Service",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "tourism-plan",
+      "url": "https://timorleste.tl/plan-your-trip",
+      "title": "Plan your trip",
+      "publisher": "Timor-Leste Ministry of Tourism and Environment (timorleste.tl)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "eu-dec-2015-1030",
+      "url": "https://eur-lex.europa.eu/eli/dec/2015/1030/oj",
+      "title": "Council Decision (EU) 2015/1030 – EU–Timor-Leste short-stay visa waiver agreement",
+      "publisher": "EUR-Lex",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "thai-embassy-dili",
+      "url": "https://dili.thaiembassy.org/en/content/the-entry-into-force-of-the-agreement-on-visa-exem",
+      "title": "The Entry into Force of the Agreement on Visa Exemption for Tourism Purposes for Holders of Ordinary Passports",
+      "publisher": "Royal Thai Embassy, Dili",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "kpl-laos",
+      "url": "https://kpl.gov.la/EN/detail.aspx?id=94709",
+      "title": "Laos and Timor-Leste Implement Visa Exemption for Ordinary Passport Holders",
+      "publisher": "Lao News Agency (KPL), Government of Lao PDR",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "jornal-asean",
+      "url": "https://mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_9_D.pdf",
+      "title": "Jornal da República Série I N.º 9 D – Resolução do Parlamento Nacional N.º 5/2026",
+      "publisher": "Jornal da República (Timor-Leste)",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

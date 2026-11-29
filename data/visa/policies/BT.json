@@ -1,0 +1,134 @@
+{
+  "id": "BT",
+  "destinations": [
+    "BT"
+  ],
+  "checkedAt": "2026-11-28",
+  "name": "Bhutan visa, permit and Sustainable Development Fee rules",
+  "summary": "Indian citizens need no visa. They get a free entry permit, online or at the border or Paro airport, using an Indian passport or voter ID card. Citizens of Bangladesh and the Maldives need a visa but can get it on arrival or arrange it in advance. Everyone else needs a tourist visa issued online before travel through the Department of Immigration portal or a Bhutanese tour operator, costing USD 40, and every visitor also pays the Sustainable Development Fee for each night.",
+  "visa": {
+    "name": "Tourist visa (online visa clearance, stamped on arrival)",
+    "feeAmount": 40,
+    "feeCurrency": "USD",
+    "feeUsd": 40,
+    "feeKnown": true,
+    "processingDays": 7,
+    "processingNote": "Official tourism site: 'Once submitted, it will be reviewed within five working days.' The FAQ says a correctly completed application 'can take up to five days to process'. Apply before booking flights. The Sustainable Development Fee (SDF) for the whole stay is paid together with the application.",
+    "maxStayDays": 90,
+    "stayRule": "Up to 90 days from the date of entry (bhutan.travel FAQ). The visa is issued for the dates on the application, and SDF is paid for each night.",
+    "applyUrl": "https://immi.gov.bt/services/",
+    "applyAt": "Online on the Department of Immigration portal (immi.gov.bt), done by the traveller or by a licensed Bhutanese tour operator or hotel. The clearance letter is presented on arrival at Paro International Airport or at a designated land border (Phuentsholing, Gelephu, Samdrup Jongkhar).",
+    "documents": [
+      "Digital copy of a valid passport",
+      "Recent digital passport-style photo",
+      "Arrival and departure dates (itinerary)",
+      "Payment of the USD 40 visa fee and the Sustainable Development Fee for every night of the stay",
+      "Travel insurance is commonly requested; check on the portal"
+    ],
+    "passportValidity": "At least 6 months of validity is generally required. The Indian Embassy in Thimphu states this for Indian passports. For other nationalities it comes from secondary sources only, because the Department of Immigration pages could not be loaded."
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Entry permit (no visa) for Indian citizens",
+      "nationalities": [
+        "IN"
+      ],
+      "maxStayDays": 0,
+      "stayRule": "No visa needed. A free entry permit is issued for the dates of stay. Travel beyond the border towns of Phuentsholing, Gelephu and Samdrup Jongkhar needs the permit (rule in force since 23 September 2022).",
+      "feeUsd": 0,
+      "feeKnown": true,
+      "processingDays": 0,
+      "applyUrl": "https://immi.gov.bt/services/",
+      "needsOtherVisa": false,
+      "conditions": "Requires an Indian passport valid for at least 6 months or an original Election Commission voter ID card, plus a passport photo. Children under 18 without a passport need an original birth certificate. The permit is obtained online or at a regional immigration office (Phuentsholing, Gelephu, Samdrup Jongkhar, Samtse) or at Paro airport. Sustainable Development Fee: INR/Nu. 1,200 per adult per night, INR 600 for children aged 6 to 11, none under 6. It is paid when the permit is issued and is not part of any visa fee.",
+      "sourceIds": [
+        "bhutan-travel-visa",
+        "bhutan-travel-faq",
+        "indian-embassy-thimphu"
+      ]
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Visa on arrival for Bangladesh and Maldives",
+      "nationalities": [
+        "BD",
+        "MV"
+      ],
+      "maxStayDays": 14,
+      "stayRule": "Visa on arrival, or arranged in advance online. The 14-day figure comes from Wikipedia (citing Timatic) and is not stated on any official page that could be loaded.",
+      "feeUsd": 0,
+      "feeKnown": false,
+      "processingDays": 0,
+      "applyUrl": "https://immi.gov.bt/services/",
+      "needsOtherVisa": false,
+      "conditions": "Passport required (voter ID is not accepted). The official tourism site recommends arranging the visa in advance online. Sustainable Development Fee of USD 100 per adult per night (USD 50 for children aged 6 to 11, none under 6) is charged on top. The tourism site says Bangladesh and Maldives follow the same process as Indians and that 'no fees are payable in advance', but no source states whether the USD 40 visa fee is charged.",
+      "sourceIds": [
+        "bhutan-travel-visa",
+        "bhutan-travel-faq",
+        "mfa-visa",
+        "wikipedia"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bhutan-travel-visa",
+      "title": "Visa",
+      "publisher": "Department of Tourism, Royal Government of Bhutan (bhutan.travel)",
+      "url": "https://bhutan.travel/visa",
+      "excerpt": "All visitors require a visa before travelling to Bhutan, except India, Bangladesh and the Maldives ... Visitors from India require a permit ... Visitors from Bangladesh and the Maldives require a visa, but the process is the same as ... for Indian nationals. A non-refundable, one-off visa application fee of US$40 is also payable ... Once submitted, it will be reviewed within five working days. SDF US$100 per day per adult.",
+      "official": true
+    },
+    {
+      "id": "bhutan-travel-faq",
+      "title": "FAQs",
+      "publisher": "Department of Tourism, Royal Government of Bhutan (bhutan.travel)",
+      "url": "https://bhutan.travel/faqs",
+      "excerpt": "The visa allows you to remain in Bhutan for a maximum of 90 days from the date of entry. Visitors from Bangladesh and the Maldives also require a visa ... can be applied for and approved either in advance of travel or upon arrival. SDF is USD 100 per night for adults from all countries except India; children 6 to under 12 USD 50; Indian nationals Nu. 1,200 (children Nu. 600).",
+      "official": true
+    },
+    {
+      "id": "dot-sdf-2026",
+      "title": "Royal Government extends 50% SDF Waiver until December 2029",
+      "publisher": "Department of Tourism, Ministry of Industry, Commerce and Employment",
+      "url": "https://a.storyblok.com/f/171618/x/2be308eb0d/press-release_-department-of-tourism.pdf",
+      "excerpt": "(Thimphu, 1 November 2026) ... extension of the existing 50% waiver on the SDF of USD 200 for visitors from Countries Other Than India (COTI) until 31 December 2029 ... SDF for COTI visitors will remain at USD 100 per person per night ... also extension of the SDF waiver for visits of up to 24 hours to designated border towns.",
+      "official": true
+    },
+    {
+      "id": "indian-embassy-thimphu",
+      "title": "Travel to Bhutan for Indian nationals",
+      "publisher": "Embassy of India, Thimphu",
+      "url": "https://indembthimphu.gov.in/pages/NDA5",
+      "excerpt": "Valid Indian Passport having validity of minimum 6 months, or Original Voter Identity Card ... Entry Permit from Regional Immigration Office ... or at Paro International Airport ... INR 1200/- Sustainable Development Fee per day for the period of stay.",
+      "official": true
+    },
+    {
+      "id": "mfa-visa",
+      "title": "Visa to enter Bhutan",
+      "publisher": "Ministry of Foreign Affairs and External Trade, Bhutan",
+      "url": "https://mfa.gov.bt/?p=9196",
+      "excerpt": "Nationals of Bangladesh and Maldives do not require visa in order to enter Bhutan and can get Visa on Arrival stamped on their passports upon arrival. Other tourists' visas are processed through an online system.",
+      "official": true
+    },
+    {
+      "id": "wikipedia",
+      "title": "Visa policy of Bhutan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Bhutan",
+      "excerpt": "Citizens of Bangladesh and Maldives may enter Bhutan without a visa for up to 14 days; Indian citizens use a permit beyond border towns since 23 September 2022; e-Visa USD 40, up to 5 business days; passport valid 6 months.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "Sustainable Development Fee (SDF), charged per night and separate from the visa fee: USD 100 per adult per night for all non-Indian visitors, USD 50 for children aged 6 to 11, free under 6. Indian nationals pay INR/Nu. 1,200 per adult per night (INR 600 for children aged 6 to 11). On 1 November 2026 the Department of Tourism extended the USD 100 rate (a 50% waiver on the base USD 200) to 31 December 2029; from 1 January 2030 it reverts to USD 200 unless extended again. Non-Indian visitors staying under 24 hours in designated border towns are exempt.",
+    "A Bangladesh-only SDF concession (USD 15 per day for the first 15,000 Bangladeshi tourists each year, from June 2024, 'valid until 2027') was reported by Daily Bhutan. It was not confirmed on an official page and may or may not still apply.",
+    "Bangladesh and Maldives: the official pages differ. The MFA says no visa is required and a visa on arrival is stamped; the tourism site says they 'require a visa' that can be approved in advance or on arrival. The 14-day stay and whether the USD 40 fee applies could not be confirmed from an official source.",
+    "Indian citizens: the official sources loaded do not state how long the permit lasts. Permits are issued for the declared stay and have historically been limited to Thimphu and Paro, with extra route permits for other districts.",
+    "The Department of Immigration sites (immi.gov.bt is a JavaScript app; doi.gov.bt and visit.doi.gov.bt refused or failed to connect) could not be read. Fee, processing time and documents come from the Department of Tourism site, and the 6-month passport rule for non-Indians comes from secondary sources.",
+    "Bhutan has no visa-free or reduced route for holders of other countries' visas or residence permits, so no needsOtherVisa group applies.",
+    "Visitors travelling beyond Thimphu and Paro may need a licensed guide and route permits. These are not part of the visa decision."
+  ],
+  "confidence": "medium"
+}

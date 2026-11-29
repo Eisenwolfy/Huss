@@ -1,0 +1,89 @@
+{
+  "id": "MN",
+  "name": "Mongolia entry rules for tourists",
+  "destinations": [
+    "MN"
+  ],
+  "pages": [
+    {
+      "id": "immigration-537",
+      "url": "https://immigration.gov.mn/articles/537",
+      "title": "34 countries exempted from visa for tourist visits up to 30 days in 2026",
+      "publisher": "Immigration Agency of Mongolia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "immigration-249",
+      "url": "https://immigration.gov.mn/articles/249",
+      "title": "Temporary visa exemption for 34 countries (2023-2025)",
+      "publisher": "Immigration Agency of Mongolia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "consul-list",
+      "url": "https://en.consul.mn/visa/c/83",
+      "title": "Nationals of the following countries/regions are exempted from visa to enter Mongolia",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of Mongolia (copy hosted by ITU, 2025; live page en.consul.mn/visa/c/83 was unreachable)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "cancilleria-co",
+      "url": "https://cancilleria.gov.co/sala-de-prensa/noticias/colombia-y-mongolia-ponen-en-marcha-exencion-de-visado-para-estancias-cortas-desde-el-26-de-enero-de-2026",
+      "title": "Colombia y Mongolia ponen en marcha exencion de visado para estancias cortas desde el 26 de enero de 2026",
+      "publisher": "Ministry of Foreign Affairs of Colombia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-portal",
+      "url": "https://evisa.mn/",
+      "title": "Mongolia e-visa portal",
+      "publisher": "Immigration Agency of Mongolia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ankara-evisa",
+      "url": "https://www.mongolianembassy.com.tr/pg_153_countries-eligible-for-the-mongolia-e-visa",
+      "title": "Countries eligible for the Mongolia e-visa",
+      "publisher": "Embassy of Mongolia in Ankara",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ankara-visa",
+      "url": "https://tr.mongolianembassy.com.tr/pg_87_visa",
+      "title": "Visa",
+      "publisher": "Embassy of Mongolia in Ankara",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "immigration-fee",
+      "url": "https://immigration.gov.mn/mn/fee/",
+      "title": "State fee",
+      "publisher": "Immigration Agency of Mongolia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "us-embassy",
+      "url": "https://mongolianembassy.us/consular-section/visa-information/",
+      "title": "Visa information",
+      "publisher": "Embassy of Mongolia in Washington DC",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "govuk",
+      "url": "https://www.gov.uk/foreign-travel-advice/mongolia/entry-requirements",
+      "title": "Mongolia entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

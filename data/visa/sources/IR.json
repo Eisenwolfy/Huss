@@ -1,0 +1,121 @@
+{
+  "id": "IR",
+  "name": "Iran entry rules for visitors",
+  "destinations": [
+    "IR"
+  ],
+  "pages": [
+    {
+      "id": "hk-consulate-waiver",
+      "url": "https://hongkong.mfa.gov.ir/en/NewsView/739159",
+      "title": "Iran Waives Visa Requirement for 28 Countries",
+      "publisher": "Consulate General of the Islamic Republic of Iran, Hong Kong (MFA)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-portal",
+      "url": "https://evisa.mfa.ir/en/",
+      "title": "Iran eVisa - Ministry of Foreign Affairs",
+      "publisher": "Ministry of Foreign Affairs of the Islamic Republic of Iran",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-voa",
+      "url": "https://evisa.mfa.ir/en/visa-arrival/",
+      "title": "Visa on Arrival - Apply for all Iranian International Airports",
+      "publisher": "Ministry of Foreign Affairs of the Islamic Republic of Iran",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-how-to-apply",
+      "url": "https://evisatraveller.mfa.ir/en/request/how_to_apply/",
+      "title": "How to complete the application",
+      "publisher": "Ministry of Foreign Affairs of the Islamic Republic of Iran",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-visa-types",
+      "url": "https://evisatraveller.mfa.ir/en/request/visa_types/",
+      "title": "Directory of Visa Categories",
+      "publisher": "Ministry of Foreign Affairs of the Islamic Republic of Iran",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "bern-embassy",
+      "url": "https://switzerland.mfa.gov.ir/en/viewpage/9664",
+      "title": "Visa Section",
+      "publisher": "Embassy of the Islamic Republic of Iran in Bern",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "russia-mfa",
+      "url": "https://www.kdmid.ru/info-for-traveling-abroad/reference-information-for-traveling-abroad/list-of-countries-with-simplified-entry/",
+      "title": "List of countries with simplified entry for Russian citizens",
+      "publisher": "Consular Department, Ministry of Foreign Affairs of the Russian Federation",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-portal-2",
+      "url": "https://evisatraveller.mfa.ir/en/request/",
+      "title": "Online Non-immigrant Visa Application / Directory of Visa Categories / How to apply",
+      "publisher": "Ministry of Foreign Affairs of the Islamic Republic of Iran",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-brussels-waiver",
+      "url": "https://belgium.mfa.gov.ir/en/newsview/740375",
+      "title": "Iran's New Unilateral Tourist Visa Waiver Program",
+      "publisher": "Embassy of the I.R. Iran in Brussels",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-karachi-waiver",
+      "url": "https://karachi.mfa.gov.ir/en/newsview/740272",
+      "title": "Iran offers visa-free entry for tourists from 28 countries",
+      "publisher": "Consulate General of the I.R. Iran in Karachi",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mea-india",
+      "url": "https://www.mea.gov.in/press-releases.htm?dtl/40303",
+      "title": "Advisory on suspension of visa waiver facility extended to Indian nationals traveling to Iran",
+      "publisher": "Ministry of External Affairs, Government of India",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "az-mfa-tabriz",
+      "url": "https://tabriz.mfa.gov.az/en/content/18/vizasiz-gedis-gelis-rejimi-tetbiq-olunan-olkeler",
+      "title": "Countries applying the visa-free regime",
+      "publisher": "Consulate General of the Republic of Azerbaijan in Tabriz",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "IR",
+      "url": "https://{name}.mfa.gov.ir/en",
+      "publisher": "Ministry of Foreign Affairs of the Islamic Republic of Iran",
+      "template": {
+        "names": {
+          "GB": "uk",
+          "KR": "southkorea",
+          "ZA": "southafrica"
+        },
+        "gives": "site"
+      },
+      "note": "Each embassy has a site at <country>.mfa.gov.ir; some (russia, kazakhstan, germany, belarus, egypt, brazil) have no /en section and /en bounces to the ministry's Persian front page."
+    }
+  ]
+}

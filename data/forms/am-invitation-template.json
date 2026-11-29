@@ -1,0 +1,378 @@
+{
+  "id": "am-invitation-template",
+  "policyId": "AM",
+  "title": "Invitation template",
+  "issuer": "Ministry of Foreign Affairs of the Republic of Armenia",
+  "sourceUrl": "https://www.mfa.am/filemanager/consular/visa/Invitation-Template-2026.docx",
+  "foundOn": {
+    "title": "Visa (visa requirements for foreigners)",
+    "url": "https://www.mfa.am/en/visa/"
+  },
+  "fileSha256": "a1991820199c3c2ce398e1f8085538f1ec90a467a83187be8a1b76bd46b3889e",
+  "pages": 2,
+  "fillable": false,
+  "converted": true,
+  "draftedBy": "anthropic/claude-haiku-5-5",
+  "draftedAt": "2026-11-28",
+  "reviewedAt": "2026-11-28",
+  "fields": [
+    {
+      "id": "p1-3",
+      "label": "Organisation name",
+      "page": 1,
+      "box": {
+        "x": 0.4039,
+        "y": 0.1885,
+        "width": 0.5461,
+        "height": 0.0183
+      },
+      "instruction": "Write the full name of your organisation.",
+      "example": "Aurora Trade LLC",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-4",
+      "label": "Tax identification number (HVHH)",
+      "page": 1,
+      "box": {
+        "x": 0.1557,
+        "y": 0.2081,
+        "width": 0.7943,
+        "height": 0.0183
+      },
+      "instruction": "Write your organisation's tax identification number.",
+      "example": "02345678",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-5",
+      "label": "Registration date",
+      "page": 1,
+      "box": {
+        "x": 0.3582,
+        "y": 0.2255,
+        "width": 0.5918,
+        "height": 0.0183
+      },
+      "instruction": "Write the date your organisation was founded or registered.",
+      "example": "05.09.2015",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-6",
+      "label": "Field of activity",
+      "page": 1,
+      "box": {
+        "x": 0.3782,
+        "y": 0.2561,
+        "width": 0.5718,
+        "height": 0.0183
+      },
+      "instruction": "Write the main field in which your organisation works.",
+      "example": "Software development and IT consulting",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-7",
+      "label": "Number of registered employees",
+      "page": 1,
+      "box": {
+        "x": 0.367,
+        "y": 0.2717,
+        "width": 0.583,
+        "height": 0.0183
+      },
+      "instruction": "Write how many employees your organisation has registered.",
+      "example": "24",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-8",
+      "label": "Contact phone numbers",
+      "page": 1,
+      "box": {
+        "x": 0.2512,
+        "y": 0.3024,
+        "width": 0.6988,
+        "height": 0.0183
+      },
+      "instruction": "Write the phone number or numbers the organisation can be reached on.",
+      "example": "+374 10 555 123",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-9",
+      "label": "Email",
+      "page": 1,
+      "box": {
+        "x": 0.4612,
+        "y": 0.335,
+        "width": 0.4367,
+        "height": 0.021
+      },
+      "instruction": "Write the organisation's email address.",
+      "example": "info@auroratrade.am",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-10",
+      "label": "Website or social media (if any)",
+      "page": 1,
+      "box": {
+        "x": 0.4518,
+        "y": 0.3565,
+        "width": 0.4812,
+        "height": 0.0256
+      },
+      "instruction": "Write the website or social media address of the organisation, if it has one.",
+      "example": "www.auroratrade.am",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-11",
+      "label": "Full name of invited person as in passport",
+      "page": 1,
+      "box": {
+        "x": 0.4244,
+        "y": 0.4014,
+        "width": 0.5351,
+        "height": 0.0183
+      },
+      "instruction": "Write the invited person's name and surname in Latin letters, exactly as in the passport.",
+      "example": "ANNA SARKISYAN",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-12",
+      "label": "Citizenship and place of birth",
+      "page": 1,
+      "box": {
+        "x": 0.3911,
+        "y": 0.4307,
+        "width": 0.5561,
+        "height": 0.0183
+      },
+      "instruction": "Write the invited person's citizenship and the place where they were born.",
+      "example": "Russian Federation, Moscow",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-13",
+      "label": "Date of birth",
+      "page": 1,
+      "box": {
+        "x": 0.2901,
+        "y": 0.4574,
+        "width": 0.6599,
+        "height": 0.0183
+      },
+      "instruction": "Write the invited person's date of birth.",
+      "example": "17.04.1989",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-14",
+      "label": "Passport series and number",
+      "page": 1,
+      "box": {
+        "x": 0.3708,
+        "y": 0.473,
+        "width": 0.5792,
+        "height": 0.0183
+      },
+      "instruction": "Write the series and number of the invited person's passport.",
+      "example": "AB1234567",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-15",
+      "label": "Nationality (if known)",
+      "page": 1,
+      "box": {
+        "x": 0.3605,
+        "y": 0.4886,
+        "width": 0.5895,
+        "height": 0.0183
+      },
+      "instruction": "Write the invited person's nationality, if you know it.",
+      "example": "Russian",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-16",
+      "label": "Phone number of invited person",
+      "page": 1,
+      "box": {
+        "x": 0.2876,
+        "y": 0.5042,
+        "width": 0.6624,
+        "height": 0.0183
+      },
+      "instruction": "Write the phone number of the invited person.",
+      "example": "+7 495 123 45 67",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-17",
+      "label": "Position (if any)",
+      "page": 1,
+      "box": {
+        "x": 0.4262,
+        "y": 0.5199,
+        "width": 0.5238,
+        "height": 0.0183
+      },
+      "instruction": "Write the invited person's job position, if they have one.",
+      "example": "Marketing manager",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-18",
+      "label": "Profession or occupation",
+      "page": 1,
+      "box": {
+        "x": 0.4135,
+        "y": 0.5355,
+        "width": 0.5365,
+        "height": 0.0183
+      },
+      "instruction": "Write the invited person's profession or occupation.",
+      "example": "Engineer",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-19",
+      "label": "Accompanying family members",
+      "page": 1,
+      "box": {
+        "x": 0.4298,
+        "y": 0.5511,
+        "width": 0.5202,
+        "height": 0.0183
+      },
+      "instruction": "Write the names of any family members travelling with the invited person.",
+      "example": "Ivan Sarkisyan (son)",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-20",
+      "label": "Detailed description of the purpose of visit",
+      "page": 1,
+      "box": {
+        "x": 0.3963,
+        "y": 0.6015,
+        "width": 0.5537,
+        "height": 0.0183
+      },
+      "instruction": "Describe in detail why the invited person is visiting Armenia.",
+      "example": "Business meetings with partners at our Yerevan office.",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-21",
+      "label": "Planned dates of visit and number of days",
+      "page": 1,
+      "box": {
+        "x": 0.3817,
+        "y": 0.6622,
+        "width": 0.5683,
+        "height": 0.0183
+      },
+      "instruction": "Write the planned start and end dates of the visit and the number of days.",
+      "example": "10.06.2025 to 17.06.2025, 8 days",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-22",
+      "label": "Where the visa will be obtained",
+      "page": 1,
+      "box": {
+        "x": 0.384,
+        "y": 0.7079,
+        "width": 0.566,
+        "height": 0.0183
+      },
+      "instruction": "Write where the invited person will get the visa.",
+      "example": "Armenian Embassy in Moscow",
+      "sourceIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "p1-23",
+      "label": "Number of attached pages",
+      "page": 1,
+      "box": {
+        "x": 0.3004,
+        "y": 0.9102,
+        "width": 0.6496,
+        "height": 0.0183
+      },
+      "instruction": "Write how many pages are attached to this letter in the dashes.",
+      "example": "3",
+      "sourceIds": [
+        "form"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "form",
+      "title": "Invitation template",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Armenia",
+      "url": "https://www.mfa.am/filemanager/consular/visa/Invitation-Template-2026.docx",
+      "checkedAt": "2026-11-28"
+    }
+  ],
+  "destinations": [
+    "AM"
+  ],
+  "generic": false,
+  "kind": "invitation",
+  "languages": [
+    "hy"
+  ],
+  "publishedBy": "Ministry of Foreign Affairs and International Trade of the Republic of Armenia",
+  "scopeFrom": "policy",
+  "notes": [],
+  "copies": [],
+  "forWhom": "An organisation or company that invites the visitor: printed on its letterhead and signed by its director. It is not for a private person inviting a friend or relative."
+}

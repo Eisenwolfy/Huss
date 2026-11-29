@@ -1,0 +1,105 @@
+{
+  "id": "BN",
+  "name": "Brunei Darussalam visit visa and visa waiver rules",
+  "destinations": [
+    "BN"
+  ],
+  "pages": [
+    {
+      "id": "mfa-visa-info",
+      "url": "https://www.mfa.gov.bn/Pages/visa-information.aspx",
+      "title": "Visa Information (country-by-country category table)",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-d1",
+      "url": "https://www.mfa.gov.bn/Pages/D1---D90.aspx",
+      "title": "Visa Information - Category D1",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-d2",
+      "url": "https://www.mfa.gov.bn/Pages/D2---D30.aspx",
+      "title": "Visa Information - Category D2",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-d3",
+      "url": "https://www.mfa.gov.bn/Pages/D3---D14.aspx",
+      "title": "Visa Information - Category D3",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-c1",
+      "url": "https://www.mfa.gov.bn/Pages/C1---CS30.aspx",
+      "title": "Visa Information - Category C1",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-c2",
+      "url": "https://www.mfa.gov.bn/Pages/C2---CM30.aspx",
+      "title": "Visa Information - Category C2",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-c3",
+      "url": "https://www.mfa.gov.bn/Pages/C3---CE14.aspx",
+      "title": "Visa Information - Category C3",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-c4",
+      "url": "https://www.mfa.gov.bn/Pages/c4.aspx",
+      "title": "Visa Information - Category C4",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-cat-b",
+      "url": "https://www.mfa.gov.bn/Pages/Category-B.aspx",
+      "title": "Visa Information - Category B",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-cat-a",
+      "url": "https://www.mfa.gov.bn/Pages/Category-A.aspx",
+      "title": "Visa Information - Category A",
+      "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "govuk-brunei",
+      "url": "https://www.gov.uk/foreign-travel-advice/brunei/entry-requirements",
+      "title": "Brunei entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "inrd-home",
+      "url": "https://www.immigration.gov.bn/visa-lawatan-diplomatik/",
+      "title": "Immigration and National Registration Department - visit visa and E-Arrival Card",
+      "publisher": "Immigration and National Registration Department, Brunei Darussalam",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

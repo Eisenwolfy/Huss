@@ -1,0 +1,49 @@
+{
+  "id": "TR",
+  "name": "Türkiye visa regime for foreigners (visa exemption, e-Visa and sticker visa)",
+  "destinations": [
+    "TR"
+  ],
+  "pages": [
+    {
+      "id": "mfa-visa-info",
+      "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+      "title": "Visa Information For Foreigners",
+      "publisher": "Republic of Türkiye Ministry of Foreign Affairs",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-general-info",
+      "url": "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa",
+      "title": "General Information About Turkish Visas",
+      "publisher": "Republic of Türkiye Ministry of Foreign Affairs",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-fee-table-2014",
+      "url": "http://www.mfa.gov.tr/data/KONSOLOSLUK/vize-harc-miktarlari-en.pdf",
+      "title": "Country fees for e-Visa and visa on arrival (vize-harc-miktarlari-en.pdf)",
+      "publisher": "Republic of Türkiye Ministry of Foreign Affairs",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-dushanbe-guide",
+      "url": "https://dusanbe-be.mfa.gov.tr/Content/assets/consulate/images/localCache/1/c3e5e3d3-5544-48ae-ad31-0579f147ef60.pdf",
+      "title": "Visa Application Guide",
+      "publisher": "Embassy of the Republic of Türkiye in Dushanbe",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "evisa-portal",
+      "url": "https://www.evisa.gov.tr",
+      "title": "Republic of Türkiye Electronic Visa Application System",
+      "publisher": "Republic of Türkiye Ministry of Foreign Affairs",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

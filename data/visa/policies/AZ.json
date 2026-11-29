@@ -1,0 +1,409 @@
+{
+  "id": "AZ",
+  "destinations": [
+    "AZ"
+  ],
+  "checkedAt": "2026-11-27",
+  "name": "Azerbaijan entry and visa rules (ASAN Visa / visa-free regime)",
+  "summary": "Citizens of most CIS countries and of Georgia, Türkiye, the UAE, Serbia, Albania, Morocco, the Maldives and Jordan can stay up to 90 days without a visa. Russian citizens get 90 days per calendar year. Citizens of China and Qatar get 30 days without a visa. Until early or mid 2027, a temporary scheme gives up to 3 visa-free entries of up to 30 days each to Hong Kong, Macao, Saudi Arabia, Oman, Bahrain, Kuwait, Japan, South Korea, Bosnia and Herzegovina and Singapore. About 85 other nationalities, including the EU, EFTA, UK, US, Canada, Australia and India, can get a single-entry ASAN e-visa online for a 30-day stay. Indonesia, Malaysia and Israel can also get a 30-day visa at international airports. Everyone else needs an ordinary visa from an Azerbaijani embassy or consulate.",
+  "visa": {
+    "name": "Ordinary entry visa (tourism), single entry",
+    "feeAmount": 20,
+    "feeCurrency": "USD",
+    "feeUsd": 20,
+    "processingDays": 10,
+    "processingNote": "No processing time is published on the official pages checked. The state fee is not refunded whatever the outcome (Migration Code art. 36.3). Apply well before travel, through the embassy or consulate that serves your country of residence.",
+    "maxStayDays": 30,
+    "stayRule": "Tourism visas allow a stay of up to 30 days. A single-entry visa is valid for up to 90 days, and the stay must be used within that validity.",
+    "applyUrl": "https://visaapplication.mfa.gov.az/",
+    "applyAt": "Embassy or consulate of Azerbaijan. Fill in the form online at visaapplication.mfa.gov.az, then hand in a printed copy at the mission.",
+    "documents": [
+      "Completed visa application form (filled online, printed copy submitted)",
+      "Original passport and copies of its main pages",
+      "Two colour photos, 3x4 cm, white background, biometric standard",
+      "Copy of medical insurance certificate (unless the host pays medical costs)",
+      "Proof of payment of the state fee",
+      "Hotel reservation (tourism visa)",
+      "Inbound and outbound itinerary (tourism visa)",
+      "For minors travelling alone: notarised birth certificate copy, parental permission and copies of the parents' ID"
+    ],
+    "passportValidity": "The passport must remain valid at least 3 months beyond the expiry date of the visa (Migration Code art. 36.1.2). No blank-page rule is stated.",
+    "feeKnown": true
+  },
+  "groups": [
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free regime (90 days)",
+      "nationalities": [
+        "BY",
+        "GE",
+        "KZ",
+        "KG",
+        "MD",
+        "UZ",
+        "TJ",
+        "UA",
+        "TR",
+        "AE",
+        "RS",
+        "AL",
+        "MA",
+        "MV",
+        "JO"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passport. Maldivian and Jordanian citizens need a visa in advance to stay more than 90 days or to work, study or do business. Register with the State Migration Service when staying more than 15 days.",
+      "sourceIds": [
+        "mfa-visa-free"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free regime (Russia)",
+      "nationalities": [
+        "RU"
+      ],
+      "maxStayDays": 90,
+      "stayRule": "Up to 90 days in each calendar year",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Register with the State Migration Service when staying more than 15 days.",
+      "sourceIds": [
+        "mfa-visa-free"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free regime (China)",
+      "nationalities": [
+        "CN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days per entry, no more than 90 days in total in any 180 days",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports of the People's Republic of China. Does not cover Hong Kong or Macao SAR passports, which have their own temporary scheme.",
+      "sourceIds": [
+        "mfa-visa-free"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Visa-free regime (Qatar)",
+      "nationalities": [
+        "QA"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 30 days",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Qatari citizens entering to study or work need a visa in advance.",
+      "sourceIds": [
+        "mfa-visa-free"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Temporary unilateral visa-free regime (Hong Kong, Macao)",
+      "nationalities": [
+        "HK",
+        "MO"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 3 entries, up to 30 days per entry",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "HKSAR and Macao SAR ordinary passports only. Valid 2 February 2026 to 2 February 2027.",
+      "sourceIds": [
+        "mfa-visa-free"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Temporary unilateral visa-free regime (Gulf states)",
+      "nationalities": [
+        "SA",
+        "OM",
+        "BH",
+        "KW"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 3 entries within one year, up to 30 days per entry. A 4th entry needs a visa.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports. Valid 15 February 2026 to 15 February 2027.",
+      "sourceIds": [
+        "mfa-visa-free",
+        "evisa-countries"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Temporary unilateral visa-free regime (Japan, South Korea)",
+      "nationalities": [
+        "JP",
+        "KR"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 3 entries within one year, up to 30 days per entry. A 4th entry needs a visa.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports. Valid 1 July 2026 to 1 July 2027.",
+      "sourceIds": [
+        "mfa-visa-free",
+        "evisa-countries"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_free",
+      "label": "Temporary unilateral visa-free regime (Bosnia and Herzegovina, Singapore)",
+      "nationalities": [
+        "BA",
+        "SG"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Up to 3 entries within one year, up to 30 days per entry. A 4th entry needs a visa.",
+      "feeUsd": 0,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "Ordinary passports. Valid 1 August 2026 to 1 August 2027.",
+      "sourceIds": [
+        "mfa-visa-free",
+        "evisa-countries"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "e_visa",
+      "label": "ASAN Visa (e-visa), standard",
+      "nationalities": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "IS",
+        "LI",
+        "NO",
+        "CH",
+        "DZ",
+        "AD",
+        "AR",
+        "AU",
+        "BS",
+        "BH",
+        "BB",
+        "BO",
+        "BA",
+        "BR",
+        "BN",
+        "CA",
+        "CL",
+        "CO",
+        "CR",
+        "CU",
+        "DJ",
+        "EC",
+        "GT",
+        "VA",
+        "HN",
+        "IN",
+        "ID",
+        "IR",
+        "IL",
+        "JM",
+        "JP",
+        "KW",
+        "MY",
+        "MU",
+        "MX",
+        "MC",
+        "MN",
+        "ME",
+        "NP",
+        "NZ",
+        "MK",
+        "OM",
+        "PK",
+        "PA",
+        "PY",
+        "PE",
+        "KR",
+        "SM",
+        "SA",
+        "SC",
+        "SG",
+        "ZA",
+        "LK",
+        "TH",
+        "TT",
+        "TM",
+        "GB",
+        "US",
+        "VN"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry, stay up to 30 days within the e-visa's 90-day validity",
+      "feeUsd": 29,
+      "processingDays": 3,
+      "applyUrl": "https://evisa.gov.az/en/",
+      "conditions": "Apply at least 3 working days before arrival. The standard fee is USD 20 state fee plus USD 9 service fee. An urgent e-visa is issued within 3 hours for a higher fee. The passport must be valid 3 months beyond the e-visa's expiry, and the passport used to apply must be the one used to travel. Print the e-visa and show it at the border. A new e-visa can be requested only after leaving Azerbaijan. BH, BA, JP, KW, KR, OM, SA and SG nationals are also visa-free for up to 3 entries until 2027, so they need this e-visa only from a 4th entry.",
+      "sourceIds": [
+        "evisa-countries",
+        "evisa-conditions",
+        "evisa-information"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true
+    },
+    {
+      "requirement": "visa_on_arrival",
+      "label": "Electronic visa at international airports (ASAN Visa kiosk)",
+      "nationalities": [
+        "ID",
+        "MY",
+        "IL"
+      ],
+      "maxStayDays": 30,
+      "stayRule": "Single entry, up to 30 days",
+      "feeUsd": 30,
+      "processingDays": 0,
+      "applyUrl": "",
+      "conditions": "International airports only. The fee could not be confirmed from a current official page. Secondary sources give USD 20 or USD 30, so check before travel. These nationals can also apply online for the ASAN e-visa in advance.",
+      "sourceIds": [
+        "mfa-asan-visa",
+        "wiki-visa-policy"
+      ],
+      "needsOtherVisa": false,
+      "feeKnown": true,
+      "entryBy": [
+        "air"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mfa-visa-free",
+      "title": "Visa free countries",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Azerbaijan",
+      "url": "https://mfa.gov.az/en/category/visa/visa-free-countries",
+      "excerpt": "Group II (reciprocal, all passports): Belarus, Georgia, Kazakhstan, Kyrgyz Republic, Moldova, Uzbekistan, Tajikistan, Ukraine, Türkiye, UAE, Serbia, Albania 90 days; Russian Federation 90 days (for each calendar year); Qatar 30 days; Morocco 90 days (ordinary); China 30 days each entry (90 in any 180); Maldives 90 days; Jordan 90 days. Group IV unilateral: HK/Macao SAR 2 Feb 2026-2 Feb 2027; Saudi Arabia, Oman, Bahrain, Kuwait 15 Feb 2026-15 Feb 2027; Japan, Republic of Korea 1 Jul 2026-1 Jul 2027; Bosnia and Herzegovina, Singapore 1 Aug 2026-1 Aug 2027; 3 times and up to 30 days per entry.",
+      "official": true
+    },
+    {
+      "id": "evisa-countries",
+      "title": "Countries eligible for e-visa (archived 24 Oct 2026)",
+      "publisher": "ASAN Visa - Republic of Azerbaijan Official Electronic Visa Portal",
+      "url": "https://evisa.gov.az/en/countries",
+      "excerpt": "Algeria; Andorra; Argentina; Australia; Austria; Bahamas; *Bahrain; Barbados; ... Jordan; *Kuwait; ... United Kingdom; United States of America; Viet Nam. Footnotes give the temporary visa-free periods for SA/OM/KW/BH (to 15 Feb 2027), JP/KR (to 1 Jul 2027) and BA/SG (to 1 Aug 2027), with a visa required from the 4th entry.",
+      "official": true
+    },
+    {
+      "id": "evisa-conditions",
+      "title": "Conditions for issuing electronic visas (archived 24 Oct 2026)",
+      "publisher": "ASAN Visa portal",
+      "url": "https://evisa.gov.az/en/conditions",
+      "excerpt": "The period of validity of the travel document should be 3 months longer than the expire date of the e-visa... standard e-visa is issued within 3 working days and the urgent e-visa within 3 hours... valid for the period of 90 days with 30 days permission to stay... single entry status.",
+      "official": true
+    },
+    {
+      "id": "evisa-information",
+      "title": "About e-Visa / Payment (archived 30 Jul 2026)",
+      "publisher": "ASAN Visa portal",
+      "url": "https://evisa.gov.az/en/information",
+      "excerpt": "The fee for e-Visa is 20 US Dollars... An amount of 9 (nine) US dollars is charged as a service fee... payable in addition to 20 USD state fee.",
+      "official": true
+    },
+    {
+      "id": "mfa-asan-visa",
+      "title": "ASAN Visa",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Azerbaijan",
+      "url": "https://mfa.gov.az/en/category/visa/asan-visa",
+      "excerpt": "List of the countries whose citizens are issued single-entry electronic visas at the international airports: Oman, Saudi Arabia, Bahrain, Kuwait, Japan, Indonesia, China, Republic of Korea, Malaysia, Singapore, Israel - 30 days. Also holders of residence permits valid more than 6 months in SA, OM, BH, QA, KW and UAE resident visas; US citizens on a New York-Baku direct flight.",
+      "official": true
+    },
+    {
+      "id": "mfa-docs",
+      "title": "Documents required for visa issuance",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Azerbaijan",
+      "url": "https://mfa.gov.az/en/category/visa/documents-required-for-visa-issuance",
+      "excerpt": "Migration Code art. 36: application form (via Visa application portal); passport valid at least 3 months beyond the visa; two colour 3x4 photos; medical insurance copy; proof of state fee; invitation documents not required for tourism visas.",
+      "official": true
+    },
+    {
+      "id": "nairobi-embassy",
+      "title": "Documents required for visa issuance",
+      "publisher": "Embassy of the Republic of Azerbaijan to Kenya",
+      "url": "https://nairobi.mfa.gov.az/en/category/documents-required-for-visa-issuance",
+      "excerpt": "Tourism - duration of stay up to 30 days... Single Entry Visa: 20 USD; Multiple Entry Visa: 350 USD; Hotel reservation and inbound/outbound itinerary required for tourism visas; form at https://visaapplication.mfa.gov.az/.",
+      "official": true
+    },
+    {
+      "id": "wiki-visa-policy",
+      "title": "Visa policy of Azerbaijan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Azerbaijan",
+      "excerpt": "The cost of an electronic visa on arrival is 30 USD, except for nationals of Japan, who are exempt from visa fees. Lists visa exemption agreements signed in September 2026 but not yet ratified.",
+      "official": false
+    }
+  ],
+  "caveats": [
+    "The temporary visa-free schemes end on fixed dates: Hong Kong and Macao on 2 Feb 2027; Saudi Arabia, Oman, Bahrain and Kuwait on 15 Feb 2027; Japan and South Korea on 1 Jul 2027; Bosnia and Herzegovina and Singapore on 1 Aug 2027. Each allows at most 3 entries of 30 days. A 4th entry needs an e-visa or a visa on arrival.",
+    "The official e-visa portal (evisa.gov.az) blocks automated access through Cloudflare. The e-visa country list and conditions come from Wayback Machine copies of the official portal dated 24 Oct 2026, and the fee (USD 20 state fee plus USD 9 service fee) from a copy dated 30 Jul 2026. The urgent (3-hour) e-visa fee could not be confirmed.",
+    "Jordan is still on the e-visa list but is now visa-free for 90 days on the MFA list, so it appears only in the visa-free group.",
+    "Visa-on-arrival fee: no current official page could be opened. Wikipedia, citing the MFA, gives USD 30 (Japanese nationals exempt), while some embassy and secondary pages give USD 20. The airport list also includes OM, SA, BH, KW, JP, KR, SG and CN, all of which are currently visa-free.",
+    "Conditional visa on arrival (any nationality, 30 days): holders of residence permits valid more than 6 months in Saudi Arabia, Oman, Bahrain, Qatar or Kuwait, and holders of UAE resident visas valid more than 6 months. US citizens qualify only on a direct New York-Baku flight; secondary sources say no such flight currently operates.",
+    "Visitors staying more than 15 days must register their place of stay with the State Migration Service.",
+    "Processing time for an embassy (consular) visa is not published on the official pages checked; the 10 days given is an estimate. Fees can differ by mission and nationality. The Nairobi embassy lists USD 20 for a single-entry visa.",
+    "Wikipedia (secondary) reports visa-exemption agreements signed on 23-24 Sep 2026 and not yet ratified: Colombia, Dominican Republic and Saint Kitts and Nevis (ordinary passports), and Antigua and Barbuda (all passports). They are not in force and not on the MFA list as of 2026-11-27.",
+    "Turkish citizens arriving directly from Türkiye may also enter with a national ID card (per secondary sources; not checked on an official page)."
+  ],
+  "confidence": "medium"
+}

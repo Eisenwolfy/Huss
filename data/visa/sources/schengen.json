@@ -1,0 +1,2965 @@
+{
+  "id": "schengen",
+  "name": "Schengen short-stay rules (common visa policy, Regulation (EU) 2018/1806 and the Visa Code)",
+  "destinations": [
+    "AT",
+    "BE",
+    "BG",
+    "HR",
+    "CZ",
+    "DK",
+    "EE",
+    "FI",
+    "FR",
+    "DE",
+    "GR",
+    "HU",
+    "IS",
+    "IT",
+    "LV",
+    "LI",
+    "LT",
+    "LU",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SK",
+    "SI",
+    "ES",
+    "SE",
+    "CH",
+    "AD",
+    "MC",
+    "SM",
+    "VA"
+  ],
+  "pages": [
+    {
+      "id": "eurlex-2018-1806-consolidated",
+      "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+      "title": "Regulation (EU) 2018/1806, consolidated text of 30.12.2025 (Annex I and Annex II)",
+      "publisher": "EUR-Lex, Publications Office of the European Union",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ec-apply-visa",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+      "title": "Applying for a Schengen visa",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ec-etias",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en",
+      "title": "European Travel Information and Authorisation System (ETIAS)",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ec-ees",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en",
+      "title": "Entry/Exit System (EES)",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ec-schengen-area",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en",
+      "title": "Schengen Area",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "eeas-georgia-suspension",
+      "url": "https://www.eeas.europa.eu/delegations/georgia/commission-suspends-visa-free-travel-georgian-holders-diplomatic-service-or-official-passports-under_en",
+      "title": "Commission suspends visa-free travel for Georgian holders of diplomatic, service or official passports under the revised Visa Suspension Mechanism",
+      "publisher": "European External Action Service, EU Delegation to Georgia",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "monaco-embassy-visiting",
+      "url": "https://embassy-to-uk.gouv.mc/en/Information-and-Services/Visiting-Monaco",
+      "title": "Visiting Monaco",
+      "publisher": "Embassy of Monaco in the United Kingdom (gouv.mc)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "uk-fcdo-san-marino",
+      "url": "https://www.gov.uk/foreign-travel-advice/san-marino/entry-requirements",
+      "title": "San Marino entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "uk-fcdo-andorra",
+      "url": "https://www.gov.uk/foreign-travel-advice/andorra/entry-requirements",
+      "title": "Andorra entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "eurlex-2016-399-borders-code",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/399/oj/eng",
+      "title": "Regulation (EU) 2016/399 (Schengen Borders Code), Article 6: entry conditions for third-country nationals",
+      "publisher": "EUR-Lex, Publications Office of the European Union",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "youreurope-non-eu-nationals",
+      "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+      "title": "Travel documents for non-EU nationals",
+      "publisher": "European Union, Your Europe",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "at-bmeia-visa",
+      "url": "https://www.bmeia.gv.at/en/travel-stay/entrance-and-residence-in-austria/visa",
+      "title": "Visa – BMEIA - Außenministerium Österreich",
+      "publisher": "Federal Ministry for European and International Affairs of Austria (BMEIA)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "AT"
+      ]
+    },
+    {
+      "id": "at-oesterreich-gv-applying-for-a-visa",
+      "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/visum_fuer_oesterreich/Seite.3550010.html",
+      "title": "Applying for a visa",
+      "publisher": "oesterreich.gv.at, the Austrian federal government's citizen portal",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "AT"
+      ]
+    },
+    {
+      "id": "at-bmeia-form-c1",
+      "url": "https://www.bmeia.gv.at/fileadmin/user_upload/Zentrale/Reise_Aufenthalt/Einreise_und_Aufenthalt/Form_C1_-_Antragsformular_Schengenvisum_de-eng.docx",
+      "title": "Application for Schengenvisa - Form C1",
+      "publisher": "Federal Ministry for European and International Affairs of Austria (BMEIA)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "AT"
+      ],
+      "form": true
+    },
+    {
+      "id": "at-ru-moscow-how-to-apply",
+      "url": "https://www.bmeia.gv.at/oeb-moskau/reisen-nach-oesterreich/einreise-und-aufenthalt/wie-stelle-ich-einen-antrag",
+      "title": "Wie stelle ich einen Antrag? – Österreichische Botschaft Moskau",
+      "publisher": "Austrian Embassy Moscow (Österreichische Botschaft Moskau), BMEIA",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "AT"
+      ],
+      "servesResidents": [
+        "RU"
+      ]
+    },
+    {
+      "id": "at-ru-moscow-visa",
+      "url": "https://www.bmeia.gv.at/oeb-moskau/reisen-nach-oesterreich/einreise-und-aufenthalt/visum",
+      "title": "Visum – Österreichische Botschaft Moskau",
+      "publisher": "Austrian Embassy Moscow (Österreichische Botschaft Moskau), BMEIA",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "AT"
+      ],
+      "servesResidents": [
+        "RU"
+      ]
+    },
+    {
+      "id": "at-ru-moscow-form-c",
+      "url": "https://www.bmeia.gv.at/fileadmin/user_upload/Vertretungen/Moskau/Dokumente/C_Visaantrag_DE_RUS.pdf",
+      "title": "Visaantrag Schengenvisum C (Deutsch/Russisch)",
+      "publisher": "Austrian Embassy Moscow (Österreichische Botschaft Moskau), BMEIA",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "AT"
+      ],
+      "servesResidents": [
+        "RU"
+      ],
+      "form": true
+    },
+    {
+      "id": "de-aa-visas-for-germany",
+      "url": "https://www.auswaertiges-amt.de/en/visa-service/215870-215870",
+      "title": "Visas for Germany - Federal Foreign Office",
+      "publisher": "Federal Foreign Office of Germany (Auswärtiges Amt)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "DE"
+      ]
+    },
+    {
+      "id": "de-aa-faq-visa",
+      "url": "https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/606848",
+      "title": "Visa for Germany - Federal Foreign Office",
+      "publisher": "Federal Foreign Office of Germany (Auswärtiges Amt)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "DE"
+      ]
+    },
+    {
+      "id": "de-aa-schengen-form-de-en",
+      "url": "https://www.auswaertiges-amt.de/resource/blob/231186/9a9d55318d45c3f1be701084c266be99/visumantragengl-data.pdf",
+      "title": "Application for Schengen Visa (German/English)",
+      "publisher": "Federal Foreign Office of Germany (Auswärtiges Amt)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "DE"
+      ],
+      "form": true
+    },
+    {
+      "id": "de-videx-short-stay",
+      "url": "https://videx.diplo.de/videx/visum-erfassung/en/videx-kurzfristiger-aufenthalt",
+      "title": "VIDEX",
+      "publisher": "Federal Foreign Office of Germany (Auswärtiges Amt)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "DE"
+      ]
+    },
+    {
+      "id": "de-aa-consular-services-portal",
+      "url": "https://www.auswaertiges-amt.de/en/visa-service/consular-services-portal",
+      "title": "Consular Services Portal: Apply for visas quickly, easily and securely online - Federal Foreign Office",
+      "publisher": "Federal Foreign Office of Germany (Auswärtiges Amt)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "DE"
+      ]
+    },
+    {
+      "id": "ch-sem-entry-with-visa",
+      "url": "https://www.sem.admin.ch/en/entry-with-visa",
+      "title": "Entry with visa",
+      "publisher": "State Secretariat for Migration (SEM), Switzerland",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "CH",
+        "LI"
+      ]
+    },
+    {
+      "id": "ch-sem-faq-entry",
+      "url": "https://www.sem.admin.ch/en/faq-entry",
+      "title": "FAQ – Entry",
+      "publisher": "State Secretariat for Migration (SEM), Switzerland",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "CH",
+        "LI"
+      ]
+    },
+    {
+      "id": "ch-sem-visa-application-form",
+      "url": "https://www.sem.admin.ch/en/visa-application-form",
+      "title": "Visa Application Form",
+      "publisher": "State Secretariat for Migration (SEM), Switzerland",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "CH",
+        "LI"
+      ]
+    },
+    {
+      "id": "ch-sem-schengen-form-en-de",
+      "url": "https://www.sem.admin.ch/dam/en/sd-web/SZ1-4Hlhe4-m/visumantrag-schen-en-de.pdf",
+      "title": "Application for Schengen Visa / Antrag auf Erteilung eines Schengen-Visums",
+      "publisher": "State Secretariat for Migration (SEM), Switzerland",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "CH",
+        "LI"
+      ],
+      "form": true
+    },
+    {
+      "id": "ch-swiss-visa-online-system",
+      "url": "https://www.swiss-visa.ch/ivis2/",
+      "title": "Online visa system",
+      "publisher": "Swiss Confederation (online visa system, linked by SEM as 'www.swiss-visa.ch – The online visa portal')",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "CH",
+        "LI"
+      ]
+    },
+    {
+      "id": "li-apa-visa",
+      "url": "https://www.llv.li/en/national-administration/migration-and-passport-office/visa",
+      "title": "Visa - Migration and Passport Office - National Administration - Liechtenstein National Administration",
+      "publisher": "Migration and Passport Office (Ausländer- und Passamt), Liechtenstein National Administration",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "LI"
+      ]
+    },
+    {
+      "id": "li-embassy-brussels-entry-visa",
+      "url": "https://www.llv.li/en/national-administration/diplomatic-representations/brussels-b-/einreise-visa-und-aufenthalt-in-liechtenstein",
+      "title": "Einreise (Visa) und Aufenthalt in Liechtenstein - Liechtenstein National Administration",
+      "publisher": "Embassy of Liechtenstein in Brussels, Liechtenstein National Administration",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "LI"
+      ]
+    },
+    {
+      "id": "nl-netherlandsworldwide-schengen-visa",
+      "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa",
+      "title": "How to apply for a Schengen visa for the Netherlands in your country | NetherlandsWorldwide",
+      "publisher": "Ministry of Foreign Affairs of the Netherlands (NetherlandsWorldwide)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "NL"
+      ]
+    },
+    {
+      "id": "nl-netherlandsworldwide-checklist-tourism",
+      "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/checklist-schengen-visa-tourism",
+      "title": "Checklist: Applying for a Schengen visa for tourism | NetherlandsWorldwide",
+      "publisher": "Ministry of Foreign Affairs of the Netherlands (NetherlandsWorldwide)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "NL"
+      ]
+    },
+    {
+      "id": "nl-mfa-online-schengen-form",
+      "url": "https://consular.mfaservices.nl/schengen-visa/short-stay?lang=en",
+      "title": "Ministry of Foreign Affairs",
+      "publisher": "Ministry of Foreign Affairs of the Netherlands (consular online services)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "NL"
+      ]
+    },
+    {
+      "id": "be-diplomatie-visa-for-belgium",
+      "url": "https://diplomatie.belgium.be/en/travel-belgium/visa-belgium",
+      "title": "Visa for Belgium | FPS Foreign Affairs - Foreign Trade and Development Cooperation",
+      "publisher": "Federal Public Service Foreign Affairs of Belgium",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "BE"
+      ]
+    },
+    {
+      "id": "be-visa-on-web",
+      "url": "https://visaonweb.diplomatie.be/",
+      "title": "Login",
+      "publisher": "Federal Public Service Foreign Affairs of Belgium",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "BE"
+      ]
+    },
+    {
+      "id": "be-embassy-egypt-visa-forms",
+      "url": "https://egypt.diplomatie.belgium.be/en/travel-belgium/visa-belgium/general-information/visa-forms",
+      "title": "Visa forms | FPS Foreign Affairs - Foreign Trade and Development Cooperation",
+      "publisher": "Embassy of Belgium in Egypt (Federal Public Service Foreign Affairs of Belgium)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "BE"
+      ]
+    },
+    {
+      "id": "be-embassy-egypt-schengen-form-en",
+      "url": "https://egypt.diplomatie.belgium.be/sites/default/files/2023-05/Application%20for%20Schengen%20visa.doc",
+      "title": "Application for Schengen visa",
+      "publisher": "Embassy of Belgium in Egypt (Federal Public Service Foreign Affairs of Belgium)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "BE"
+      ],
+      "form": true
+    },
+    {
+      "id": "lu-mae-visa",
+      "url": "https://mae.gouvernement.lu/en/services-aux-citoyens/visa-immigration.html",
+      "title": "Visa - Ministry of Foreign and European Affairs, Defence, Development Cooperation and Foreign Trade - The Luxembourg Government",
+      "publisher": "Ministry of Foreign and European Affairs of Luxembourg",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "LU"
+      ]
+    },
+    {
+      "id": "lu-guichet-entry-visa",
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/autres/entree-visa.html",
+      "title": "Luxembourg entry visa for third-country nationals - Guichet.lu - Luxembourg",
+      "publisher": "Guichet.lu, the Luxembourg government's administrative portal",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "LU"
+      ]
+    },
+    {
+      "id": "lu-guichet-schengen-form-en",
+      "url": "https://guichet.public.lu/dam-assets/catalogue-formulaires/immigration/document/visa-schengen/demande-visa-schengen/visa-en.pdf",
+      "title": "Application form for a Schengen Visa",
+      "publisher": "Guichet.lu, the Luxembourg government's administrative portal",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "LU"
+      ],
+      "form": true
+    },
+    {
+      "id": "pl-mfa-visas",
+      "url": "https://www.gov.pl/web/diplomacy/visas",
+      "title": "VISAS - Ministry of Foreign Affairs Republic of Poland - Gov.pl website",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Poland",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "PL"
+      ]
+    },
+    {
+      "id": "cz-mzv-schengen-visas",
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/short_stay_visa/index.html",
+      "title": "Schengen Visas | Ministry of Foreign Affairs of the Czech Republic",
+      "publisher": "Ministry of Foreign Affairs of the Czech Republic",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "CZ"
+      ]
+    },
+    {
+      "id": "cz-mzv-schengen-tourism",
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/short_stay_visa/visa_for_a_stay_up_to_90_days_for_the.html",
+      "title": "Tourism | Ministry of Foreign Affairs of the Czech Republic",
+      "publisher": "Ministry of Foreign Affairs of the Czech Republic",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "CZ"
+      ]
+    },
+    {
+      "id": "cz-mzv-supporting-documents",
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/supporting_documents_overview/index.html",
+      "title": "Supporting Documents Overview | Ministry of Foreign Affairs of the Czech Republic",
+      "publisher": "Ministry of Foreign Affairs of the Czech Republic",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "CZ"
+      ]
+    },
+    {
+      "id": "cz-mzv-visa-forms",
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/visa_form/index.html",
+      "title": "Visa Forms | Ministry of Foreign Affairs of the Czech Republic",
+      "publisher": "Ministry of Foreign Affairs of the Czech Republic",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "CZ"
+      ]
+    },
+    {
+      "id": "cz-mzv-schengen-form-en",
+      "url": "https://mzv.gov.cz/public/fe/ee/98/6103975_3488176_ENGLISH.pdf",
+      "title": "Harmonised application form - Application for Schengen Visa",
+      "publisher": "Ministry of Foreign Affairs of the Czech Republic",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "CZ"
+      ],
+      "form": true
+    },
+    {
+      "id": "sk-mzv-visa-for-foreigners",
+      "url": "https://www.mzv.sk/en/services/information-for-foreigners/visas-for-foreigners-to-enter-sr",
+      "title": "Visa for foreigners to enter the Slovak Republic | Ministry of Foreign and European Affairs of the Slovak Republic",
+      "publisher": "Ministry of Foreign and European Affairs of the Slovak Republic",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "SK"
+      ]
+    },
+    {
+      "id": "sk-mzv-visa-forms",
+      "url": "https://www.mzv.sk/en/services/information-for-foreigners/visa-forms",
+      "title": "Visa forms | Ministry of Foreign and European Affairs of the Slovak Republic",
+      "publisher": "Ministry of Foreign and European Affairs of the Slovak Republic",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "SK"
+      ]
+    },
+    {
+      "id": "sk-mzv-schengen-form-en",
+      "url": "https://www.mzv.sk/documents/10182/16274933/003-ziadost-o-schengenske-vizum-EN.pdf/9ce08182-c15c-fb4b-25f7-7afdac386b6c",
+      "title": "Harmonised application form - APPLICATION FOR SCHENGEN VISA",
+      "publisher": "Ministry of Foreign and European Affairs of the Slovak Republic",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "SK"
+      ],
+      "form": true
+    },
+    {
+      "id": "hu-konzinfo-short-term-stay",
+      "url": "https://konzinfo.mfa.gov.hu/en/short-term-stay",
+      "title": "Short Term Stay | Konzuli tájékoztatás",
+      "publisher": "Ministry of Foreign Affairs and Trade of Hungary (Consular Service)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "HU"
+      ]
+    },
+    {
+      "id": "hu-konzinfo-visa-application-forms",
+      "url": "https://konzinfo.mfa.gov.hu/en/visa-application-forms",
+      "title": "Visa Application Forms | Konzuli tájékoztatás",
+      "publisher": "Ministry of Foreign Affairs and Trade of Hungary (Consular Service)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "HU"
+      ]
+    },
+    {
+      "id": "hu-konzinfo-schengen-form-en",
+      "url": "https://konzinfo.mfa.gov.hu/sites/default/files/inline-files/ENvizumkerdoiv20240628_0.pdf",
+      "title": "Harmonised application form - Application for Schengen Visa",
+      "publisher": "Ministry of Foreign Affairs and Trade of Hungary (Consular Service)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "HU"
+      ],
+      "form": true
+    },
+    {
+      "id": "ro-eviza-portal",
+      "url": "https://eviza.mae.ro/",
+      "title": "eViza | Ministerul Afacerilor Externe",
+      "publisher": "Ministry of Foreign Affairs of Romania",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "RO"
+      ]
+    },
+    {
+      "id": "ro-eviza-how-to-apply",
+      "url": "https://eviza.mae.ro/HowTo",
+      "title": "eViza | Ministerul Afacerilor Externe",
+      "publisher": "Ministry of Foreign Affairs of Romania",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "RO"
+      ]
+    },
+    {
+      "id": "ro-eviza-supporting-documents",
+      "url": "https://eviza.mae.ro/SupportingDocuments",
+      "title": "eViza | Ministerul Afacerilor Externe",
+      "publisher": "Ministry of Foreign Affairs of Romania",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "RO"
+      ]
+    },
+    {
+      "id": "ro-mae-visa-application-forms",
+      "url": "https://www.mae.ro/en/node/2060",
+      "title": "XIV. Visa application forms | Ministry of Foreign Affairs",
+      "publisher": "Ministry of Foreign Affairs of Romania",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "RO"
+      ]
+    },
+    {
+      "id": "ro-mae-schengen-form-ro-en",
+      "url": "https://www.mae.ro/sites/default/files/file/2025_files/pdf/3._formular_de_cerere_armonizat_ro_en_02.07.2024.pdf",
+      "title": "Formular de cerere armonizat / Harmonised application form - Application for Schengen Visa",
+      "publisher": "Ministry of Foreign Affairs of Romania",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "RO"
+      ],
+      "form": true
+    },
+    {
+      "id": "bg-mfa-visa-for-bulgaria",
+      "url": "https://mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
+      "title": "Visa for Bulgaria :: MFA",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Bulgaria",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "BG"
+      ]
+    },
+    {
+      "id": "bg-mfa-visa-c-requirements",
+      "url": "https://www.mfa.bg/upload/165530/Visa%20C%20ENG%2009102026.docx",
+      "title": "TYPE \"C\" VISA - FOR SHORT-STAY",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Bulgaria",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "BG"
+      ]
+    },
+    {
+      "id": "bg-mfa-visa-application-forms",
+      "url": "https://mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-application-forms",
+      "title": "Visa Application Forms :: MFA",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Bulgaria",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "BG"
+      ]
+    },
+    {
+      "id": "bg-mfa-schengen-form-en",
+      "url": "https://mfa.bg/upload/147985/Harmonised%20application%20form.pdf",
+      "title": "ANNEX I - Harmonised application form - APPLICATION FOR SCHENGEN VISA",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Bulgaria",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "BG"
+      ],
+      "form": true
+    },
+    {
+      "id": "ee-vm-application-schengen-visa",
+      "url": "https://www.vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa",
+      "title": "Application for a Schengen visa | Välisministeerium",
+      "publisher": "Ministry of Foreign Affairs of Estonia",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "EE"
+      ]
+    },
+    {
+      "id": "ee-vm-online-visa-application",
+      "url": "https://eelviisataotlus.vm.ee/",
+      "title": "Viisa eeltaotlemise vormi avaleht",
+      "publisher": "Ministry of Foreign Affairs of Estonia",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "EE"
+      ]
+    },
+    {
+      "id": "lv-mfa-applying-visa",
+      "url": "https://www.mfa.gov.lv/en/applying-visa",
+      "title": "Applying for a visa | Ārlietu ministrija",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Latvia",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "LV"
+      ]
+    },
+    {
+      "id": "lv-mfa-documents-required",
+      "url": "https://www.mfa.gov.lv/en/documents-required-apply-visa",
+      "title": "Documents required to apply for a visa | Ārlietu ministrija",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Latvia",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "LV"
+      ]
+    },
+    {
+      "id": "lv-mfa-processing",
+      "url": "https://www.mfa.gov.lv/en/processing-visa-applications-and-prior-consultation",
+      "title": "Processing of visa applications and prior consultation | Ārlietu ministrija",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Latvia",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "LV"
+      ]
+    },
+    {
+      "id": "lv-pmlp-visa-eservice",
+      "url": "https://epak.pmlp.gov.lv/NVIS.EService001.WebSite/ApplicationMain.aspx",
+      "title": "Electronic visa application form - Visa application",
+      "publisher": "Office of Citizenship and Migration Affairs of Latvia (PMLP)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "LV"
+      ]
+    },
+    {
+      "id": "lt-migris-schengen-visa",
+      "url": "https://www.migracija.lt/service/uzsienieciams?lang=en#v-sv-isduoti-sengeno-viza",
+      "title": "Migris – To issue a Schengen visa",
+      "publisher": "Migration Department under the Ministry of the Interior of the Republic of Lithuania (MIGRIS)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "LT"
+      ]
+    },
+    {
+      "id": "fi-um-visa-to-visit-finland",
+      "url": "https://um.fi/visa-to-visit-finland",
+      "title": "A visa to visit Finland - Ministry for Foreign Affairs",
+      "publisher": "Ministry for Foreign Affairs of Finland",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "FI"
+      ]
+    },
+    {
+      "id": "fi-finlandvisa-portal",
+      "url": "https://finlandvisa.fi/",
+      "title": "Finland Visa Application",
+      "publisher": "Ministry for Foreign Affairs of Finland (finlandvisa.fi)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "FI"
+      ]
+    },
+    {
+      "id": "fi-finlandvisa-checklist",
+      "url": "https://finlandvisa.fi/checklist",
+      "title": "Visa Application - Application documents",
+      "publisher": "Ministry for Foreign Affairs of Finland (finlandvisa.fi)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "FI"
+      ]
+    },
+    {
+      "id": "fi-um-schengen-form-en",
+      "url": "https://um.fi/documents/35732/0/32495490_UM_Viisumilomake_Schengen_taytettava_EN_2024.pdf/f5bfd53a-f629-527e-67ab-23b113100e11",
+      "title": "Application for Schengen Visa",
+      "publisher": "Ministry for Foreign Affairs of Finland",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "FI"
+      ],
+      "form": true
+    },
+    {
+      "id": "se-migrationsverket-schengen-visa",
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html",
+      "title": "Apply for a Schengen visa (visiting Sweden for up to 90 days) – Swedish Migration Agency",
+      "publisher": "Swedish Migration Agency (Migrationsverket)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "SE"
+      ]
+    },
+    {
+      "id": "se-migrationsverket-form-119031-en",
+      "url": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a2f9dc/1738227829389/119031_blvisa_en.pdf",
+      "title": "Application for Schengen Visa (119031)",
+      "publisher": "Swedish Migration Agency (Migrationsverket)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "SE"
+      ],
+      "form": true
+    },
+    {
+      "id": "no-udi-visitor-visa",
+      "url": "https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/",
+      "title": "Want to apply: Visitor visas for Norway - UDI",
+      "publisher": "Norwegian Directorate of Immigration (UDI)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "NO"
+      ]
+    },
+    {
+      "id": "no-udi-how-to-apply",
+      "url": "https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/tourism-or-visit-norway-for-other-reasons1/how-to-apply-for-a-visitors-visa/",
+      "title": "How to apply for a visitor visa - UDI",
+      "publisher": "Norwegian Directorate of Immigration (UDI)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "NO"
+      ]
+    },
+    {
+      "id": "no-udi-visitor-visa-checklists",
+      "url": "https://www.udi.no/en/checklists-container/how-to-apply-for-a-visitors-visa/",
+      "title": "Checklists for visitor visas - UDI",
+      "publisher": "Norwegian Directorate of Immigration (UDI)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "NO"
+      ]
+    },
+    {
+      "id": "no-udi-online-application-form",
+      "url": "https://forms.udi.no/en/formNext/03127e0c-b5a5-48c7-938a-aa9c2e0ab6fa/",
+      "title": "UDI - Sign in",
+      "publisher": "Norwegian Directorate of Immigration (UDI)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "NO"
+      ]
+    },
+    {
+      "id": "no-udi-schengen-form-en",
+      "url": "https://www.udi.no/globalassets/global/skjemaer/application-for-schengen-visa.pdf",
+      "title": "Application for Schengen visa (engelsk)",
+      "publisher": "Norwegian Directorate of Immigration (UDI)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "NO"
+      ],
+      "form": true
+    },
+    {
+      "id": "dk-um-how-to-apply-for-a-visa",
+      "url": "https://um.dk/en/travel-and-residence/how-to-apply-for-a-visa/",
+      "title": "How to apply for a visa",
+      "publisher": "Ministry of Foreign Affairs of Denmark",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "DK"
+      ]
+    },
+    {
+      "id": "dk-nyidanmark-private-and-tourist-visits",
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa",
+      "title": "Apply for a short term visa to private visits and tourist visits",
+      "publisher": "Danish Immigration Service (newtodenmark.dk)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "DK"
+      ]
+    },
+    {
+      "id": "dk-um-where-to-apply",
+      "url": "https://um.dk/en/travel-and-residence/where-to-apply/",
+      "title": "Where to apply for a visa or residence permit",
+      "publisher": "Ministry of Foreign Affairs of Denmark",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "DK"
+      ]
+    },
+    {
+      "id": "dk-applyvisa",
+      "url": "https://applyvisa.um.dk/NVP.App/frontpage",
+      "title": "ApplyVisa",
+      "publisher": "Ministry of Foreign Affairs of Denmark",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "DK"
+      ]
+    },
+    {
+      "id": "is-island-get-a-visa",
+      "url": "https://island.is/en/get-a-visa",
+      "title": "Apply for a visa to Iceland (Schengen-visa) | Ísland.is",
+      "publisher": "Ministry for Foreign Affairs of Iceland, on Ísland.is",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "IS"
+      ]
+    },
+    {
+      "id": "is-island-supporting-documents",
+      "url": "https://island.is/en/get-a-visa/supporting-documents",
+      "title": "Apply for a visa to Iceland (Schengen-visa) | Ísland.is",
+      "publisher": "Ministry for Foreign Affairs of Iceland, on Ísland.is",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "IS"
+      ]
+    },
+    {
+      "id": "is-island-where-to-apply",
+      "url": "https://island.is/en/get-a-visa/where-to-apply-schengen",
+      "title": "Apply for a visa to Iceland (Schengen-visa) | Ísland.is",
+      "publisher": "Ministry for Foreign Affairs of Iceland, on Ísland.is",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "IS"
+      ]
+    },
+    {
+      "id": "is-visa-government-online-application",
+      "url": "https://visa.government.is/",
+      "title": "Application",
+      "publisher": "Ministry for Foreign Affairs of Iceland",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "IS"
+      ]
+    },
+    {
+      "id": "is-government-schengen-form-en",
+      "url": "https://www.government.is/library/09-Embassies/Schengen_Visa_Form__IS__EN%20(Final).pdf",
+      "title": "Application for Schengen Visa",
+      "publisher": "Government of Iceland (Ministry for Foreign Affairs)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "IS"
+      ],
+      "form": true
+    },
+    {
+      "id": "fr-france-visas-short-stay",
+      "url": "https://france-visas.gouv.fr/en/visa-de-court-sejour",
+      "title": "Short-stay visa - France-Visas",
+      "publisher": "France-Visas, the French government's official visa website (Ministry for Europe and Foreign Affairs / Ministry of the Interior)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "FR"
+      ]
+    },
+    {
+      "id": "fr-france-visas-process",
+      "url": "https://france-visas.gouv.fr/en/la-demarche",
+      "title": "The process - France-Visas",
+      "publisher": "France-Visas, the French government's official visa website (Ministry for Europe and Foreign Affairs / Ministry of the Interior)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "FR"
+      ]
+    },
+    {
+      "id": "fr-france-visas-application",
+      "url": "https://france-visas.gouv.fr/en/demande-de-visa",
+      "title": "Visa application - France-Visas",
+      "publisher": "France-Visas, the French government's official visa website (Ministry for Europe and Foreign Affairs / Ministry of the Interior)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "FR"
+      ]
+    },
+    {
+      "id": "fr-france-visas-forms",
+      "url": "https://france-visas.gouv.fr/en/formulaires",
+      "title": "Forms - France-Visas",
+      "publisher": "France-Visas, the French government's official visa website (Ministry for Europe and Foreign Affairs / Ministry of the Interior)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "FR"
+      ]
+    },
+    {
+      "id": "fr-cerfa-14076-05-en",
+      "url": "https://france-visas.gouv.fr/documents/d/france-visas/cs_14076-05_en_05",
+      "title": "Application for Schengen Visa (Cerfa 14076-05, English version)",
+      "publisher": "France-Visas, the French government's official visa website (Ministry for Europe and Foreign Affairs / Ministry of the Interior)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "FR"
+      ],
+      "form": true
+    },
+    {
+      "id": "es-exteriores-consular-services",
+      "url": "https://www.exteriores.gob.es/en/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx",
+      "title": "Consular services",
+      "publisher": "Ministry of Foreign Affairs, European Union and Cooperation of Spain",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "ES"
+      ]
+    },
+    {
+      "id": "es-exteriores-manila-schengen-visas",
+      "url": "https://www.exteriores.gob.es/Embajadas/manila/en/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx",
+      "title": "Schengen visas",
+      "publisher": "Ministry of Foreign Affairs, European Union and Cooperation of Spain (Embassy of Spain in Manila)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "ES"
+      ]
+    },
+    {
+      "id": "es-schengen-form-es-en",
+      "url": "https://www.exteriores.gob.es/en/EmbajadasConsulados/Documents/Consular/01.1.3%20bis%20Solicitud%20de%20visado%20Schengen%20biling%C3%BCe%20esp-ingl.pdf",
+      "title": "Solicitud de visado Schengen / Application for Schengen Visa",
+      "publisher": "Ministry of Foreign Affairs, European Union and Cooperation of Spain",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "ES"
+      ],
+      "form": true
+    },
+    {
+      "id": "pt-vistos-where-to-lodge",
+      "url": "https://vistos.mne.gov.pt/en/short-stay-visas-schengen/general-information/where-should-you-lodge-a-visa-application",
+      "title": "Where should you lodge a visa application",
+      "publisher": "Ministry of Foreign Affairs of Portugal (Visa portal)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "PT"
+      ]
+    },
+    {
+      "id": "pt-vistos-short-stay-documents",
+      "url": "https://vistos.mne.gov.pt/en/short-stay-visas-schengen/required-documentation/short-stay-visa",
+      "title": "Short Stay Visa - Required Documentation",
+      "publisher": "Ministry of Foreign Affairs of Portugal (Visa portal)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "PT"
+      ]
+    },
+    {
+      "id": "pt-vistos-application-forms",
+      "url": "https://vistos.mne.gov.pt/en/short-stay-visas-schengen/general-information/application-forms",
+      "title": "Application forms",
+      "publisher": "Ministry of Foreign Affairs of Portugal (Visa portal)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "PT"
+      ]
+    },
+    {
+      "id": "pt-schengen-form-en",
+      "url": "https://vistos.mne.gov.pt/files/formulario_de_pedido_harmonizado_en.pdf",
+      "title": "Harmonised application form - Application for Schengen Visa",
+      "publisher": "Ministry of Foreign Affairs of Portugal (Visa portal)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "PT"
+      ],
+      "form": true
+    },
+    {
+      "id": "it-visto-per-italia",
+      "url": "https://vistoperitalia.esteri.it/?lang=en",
+      "title": "Visa for Italy",
+      "publisher": "Ministry of Foreign Affairs and International Cooperation of Italy",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "IT"
+      ]
+    },
+    {
+      "id": "it-esteri-visa-procedure",
+      "url": "https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/procedura_rilascio_visti/",
+      "title": "Procedure for issuing a visa",
+      "publisher": "Ministry of Foreign Affairs and International Cooperation of Italy",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "IT"
+      ]
+    },
+    {
+      "id": "it-esteri-entry-visa",
+      "url": "https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/",
+      "title": "The entry visa",
+      "publisher": "Ministry of Foreign Affairs and International Cooperation of Italy",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "IT"
+      ]
+    },
+    {
+      "id": "it-e-application-visa",
+      "url": "https://e-applicationvisa.esteri.it/",
+      "title": "E-Application Visa",
+      "publisher": "Ministry of Foreign Affairs and International Cooperation of Italy",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "IT"
+      ]
+    },
+    {
+      "id": "mt-missions-visa-faqs",
+      "url": "https://missions.foreign.gov.mt/visa-faqs/",
+      "title": "General Visa Questions",
+      "publisher": "Ministry for Foreign Affairs and Tourism of Malta",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "MT"
+      ]
+    },
+    {
+      "id": "mt-identita-schengen-visa",
+      "url": "https://identita.gov.mt/central-visa-unit-sec-page-schengen-visa/",
+      "title": "Central Visa Unit - Schengen Visa",
+      "publisher": "Identità (Malta's identity and immigration agency), Central Visa Unit",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "MT"
+      ]
+    },
+    {
+      "id": "mt-foreign-schengen-visa-applications",
+      "url": "https://foreign.gov.mt/schengen-visa-applications/",
+      "title": "Schengen Visa Applications",
+      "publisher": "Ministry for Foreign Affairs and Tourism of Malta",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "MT"
+      ]
+    },
+    {
+      "id": "mt-schengen-form-en",
+      "url": "https://foreign.gov.mt/wp-content/uploads/2023/05/Schengen-Visa-Application-Form-ENG-2024.pdf",
+      "title": "Harmonised application form - Application for Schengen Visa",
+      "publisher": "Ministry for Foreign Affairs and Tourism of Malta",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "MT"
+      ],
+      "form": true
+    },
+    {
+      "id": "gr-mfa-schengen-visas",
+      "url": "https://www.mfa.gr/en/services/schengen-visas/",
+      "title": "Schengen Visas",
+      "publisher": "Ministry of Foreign Affairs of the Hellenic Republic",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "GR"
+      ]
+    },
+    {
+      "id": "gr-mfa-application-form",
+      "url": "https://www.mfa.gr/en/services/schengen-visas/application-form/",
+      "title": "Application Form",
+      "publisher": "Ministry of Foreign Affairs of the Hellenic Republic",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "GR"
+      ]
+    },
+    {
+      "id": "gr-schengen-form-en",
+      "url": "https://www.mfa.gr/archive/1/docs/thewriseis_schengen/2024_application_form_%20en.docx",
+      "title": "Harmonised application form - Application for Schengen Visa",
+      "publisher": "Ministry of Foreign Affairs of the Hellenic Republic",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "GR"
+      ],
+      "form": true
+    },
+    {
+      "id": "hr-mvep-applying-schengen-visa",
+      "url": "https://mvep.gov.hr/consular-information-22850/consular-information-22802/visas-22807/issuance-procedure/applying-for-a-schengen-visa-for-croatia/262010",
+      "title": "Applying for a Schengen visa for Croatia",
+      "publisher": "Ministry of Foreign and European Affairs of the Republic of Croatia",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "HR"
+      ]
+    },
+    {
+      "id": "hr-mvep-supporting-documents",
+      "url": "https://mvep.gov.hr/consular-information-22850/consular-information-22802/visas-22807/issuance-procedure/supporting-documents-for-schengen-visa/22821",
+      "title": "Supporting documents for Schengen visa",
+      "publisher": "Ministry of Foreign and European Affairs of the Republic of Croatia",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "HR"
+      ]
+    },
+    {
+      "id": "hr-mvep-visa-application-forms",
+      "url": "https://mvep.gov.hr/?id=245210&pregled=1",
+      "title": "Visa Application",
+      "publisher": "Ministry of Foreign and European Affairs of the Republic of Croatia",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "HR"
+      ]
+    },
+    {
+      "id": "hr-schengen-form-en",
+      "url": "https://mvep.gov.hr/UserDocsImages/dokumenti/obrasci/HR%20Schengen%20visa%20application%20form_English.pdf",
+      "title": "Harmonised application form - Application for Schengen Visa",
+      "publisher": "Ministry of Foreign and European Affairs of the Republic of Croatia",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "HR"
+      ],
+      "form": true
+    },
+    {
+      "id": "hr-crovisa-online-form",
+      "url": "https://crovisa.mvep.hr/?lang=en",
+      "title": "Ministry of Foreign and European Affairs: Visas - Visa request",
+      "publisher": "Ministry of Foreign and European Affairs of the Republic of Croatia",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "HR"
+      ]
+    },
+    {
+      "id": "si-gov-entry-and-residence",
+      "url": "https://www.gov.si/en/topics/entry-and-residence/",
+      "title": "Entry and residence",
+      "publisher": "Government of the Republic of Slovenia (Ministry of Foreign and European Affairs)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "SI"
+      ]
+    },
+    {
+      "id": "si-short-stay-supporting-documents",
+      "url": "https://www.gov.si/assets/ministrstva/MZEZ/Dokumenti/konzularne-zadeve/oddelek-za-vize/Information-about-supporting-documents-for-short-stay-visas.docx",
+      "title": "Information on the supporting documentation for short-stay visas",
+      "publisher": "Government of the Republic of Slovenia (Ministry of Foreign and European Affairs)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "SI"
+      ]
+    },
+    {
+      "id": "si-schengen-form-c-en",
+      "url": "https://www.gov.si/assets/ministrstva/MZEZ/Dokumenti/konzularne-zadeve/oddelek-za-vize/vloge-za-vize-januar-2020/Application-form-C-SI.pdf",
+      "title": "Harmonised application form - Application for Schengen Visa",
+      "publisher": "Government of the Republic of Slovenia (Ministry of Foreign and European Affairs)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "SI"
+      ],
+      "form": true
+    },
+    {
+      "id": "si-gov-electronic-visa-form",
+      "url": "https://www.gov.si/en/registries/services/electronic-visa-application-form/",
+      "title": "Electronic visa application form",
+      "publisher": "Government of the Republic of Slovenia (Ministry of Foreign and European Affairs)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "SI"
+      ]
+    },
+    {
+      "id": "si-konz-e-visa",
+      "url": "https://konz.gov.si/VizumskeVloge/",
+      "title": "Spletne vizumske vloge (E-visa Slovenia)",
+      "publisher": "Government of the Republic of Slovenia (Ministry of Foreign and European Affairs)",
+      "official": true,
+      "follow": 0,
+      "destinations": [
+        "SI"
+      ]
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "AT",
+      "url": "https://www.bmeia.gv.at/en/embassies-consulates/search-for-austrian-representations",
+      "publisher": "Federal Ministry for European and International Affairs of Austria (BMEIA)",
+      "search": {
+        "field": "tx_bmeiadb_piresults[query]",
+        "with": {
+          "tx_bmeiadb_piresults[which]": "austrianEmbassy"
+        }
+      }
+    },
+    {
+      "destination": "BE",
+      "url": "https://{name}.diplomatie.belgium.be/en",
+      "publisher": "FPS Foreign Affairs, Foreign Trade and Development Cooperation (Belgium)",
+      "template": {
+        "names": {
+          "AE": "unitedarabemirates",
+          "CD": "drcongo",
+          "CI": "cotedivoire",
+          "CZ": "czechrepublic",
+          "GB": "unitedkingdom",
+          "KR": "republicofkorea",
+          "SA": "saudiarabia",
+          "US": "unitedstates",
+          "ZA": "southafrica"
+        },
+        "gives": "site"
+      },
+      "note": "One site per country where Belgium has an embassy; the host is the English country name with no spaces or hyphens (turkey redirects to turkiye). A country with no host is served from another one: its residents are named on that embassy's visa page."
+    },
+    {
+      "destination": "CH",
+      "url": "https://www.eda.admin.ch/countries/{name}/en/home/visa.html",
+      "publisher": "Federal Department of Foreign Affairs, Switzerland",
+      "template": {
+        "names": {
+          "TR": "turkey",
+          "US": "usa",
+          "KR": "korea-republic",
+          "CZ": "czech-republic"
+        },
+        "gives": "site"
+      },
+      "note": "Each address redirects to the representation's own new site (www.schweiz-<country in German>.eda.admin.ch/en/visa-and-entry-to-switzerland); a wrong spelling redirects to https://www.eda.admin.ch/error.html instead of answering 404."
+    },
+    {
+      "destination": "CZ",
+      "url": "https://mzv.gov.cz/{name}/index.html",
+      "publisher": "Ministry of Foreign Affairs of the Czech Republic",
+      "template": {
+        "names": {
+          "AE": "abudhabi/en",
+          "AL": "tirana/en",
+          "AM": "yerevan/en",
+          "AR": "buenosaires/es",
+          "AT": "vienna/de",
+          "AU": "canberra/en",
+          "AZ": "baku/en",
+          "BA": "sarajevo/en",
+          "BE": "brussels/en",
+          "BG": "sofia/en",
+          "BR": "brasilia/pt",
+          "BY": "minsk/ru",
+          "CA": "ottawa/en",
+          "CH": "bern/en",
+          "CL": "santiago/es",
+          "CN": "beijing/en",
+          "CO": "bogota/es",
+          "CU": "havana/en",
+          "CY": "nicosia/en",
+          "DE": "berlin/de",
+          "DK": "copenhagen/en",
+          "DZ": "algiers/en",
+          "EE": "tallinn/en",
+          "EG": "cairo/en",
+          "ES": "madrid/es",
+          "ET": "addisababa/en",
+          "FI": "helsinki/en",
+          "FR": "paris/fr",
+          "GB": "london/en",
+          "GE": "tbilisi/en",
+          "GH": "accra/en",
+          "GR": "athens/en",
+          "HR": "zagreb/en",
+          "HU": "budapest/en",
+          "ID": "jakarta/en",
+          "IE": "dublin/en",
+          "IL": "telaviv/en",
+          "IN": "newdelhi/en",
+          "IQ": "baghdad/en",
+          "IR": "teheran/en",
+          "IT": "rome/en",
+          "JO": "amman/en",
+          "JP": "tokyo/en",
+          "KE": "nairobi/en",
+          "KH": "phnompenh/en",
+          "KP": "pyongyang/en",
+          "KR": "seoul/en",
+          "KW": "kuwait/en",
+          "KZ": "astana/en",
+          "LB": "beirut/en",
+          "LT": "vilnius/en",
+          "LU": "luxembourg/fr",
+          "LV": "riga/en",
+          "MA": "rabat/en",
+          "MD": "chisinau/en",
+          "ME": "podgorica/cz",
+          "MK": "skopje/cz",
+          "MM": "yangon/en",
+          "MN": "ulaanbaatar/en",
+          "MX": "mexico/es",
+          "MY": "kualalumpur/en",
+          "NG": "abuja/en",
+          "NL": "hague/en",
+          "NO": "oslo/en",
+          "PE": "lima/es",
+          "PH": "manila/en",
+          "PK": "islamabad/en",
+          "PL": "warsaw/en",
+          "PT": "lisbon/pt",
+          "QA": "doha/en",
+          "RO": "bucharest/ro",
+          "RS": "belgrade/sr",
+          "RU": "moscow/ru",
+          "SA": "riyadh/en",
+          "SE": "stockholm/en",
+          "SG": "singapore/en",
+          "SI": "ljubljana/en",
+          "SK": "bratislava/cz",
+          "SN": "dakar/fr",
+          "SY": "damascus/en",
+          "TH": "bangkok/en",
+          "TN": "tunis/fr",
+          "TR": "ankara/en",
+          "UA": "kiev/uk",
+          "US": "washington/en",
+          "UZ": "tashkent/en",
+          "VN": "hanoi/en",
+          "XK": "pristina/en",
+          "ZA": "pretoria/en",
+          "ZM": "lusaka/en"
+        },
+        "gives": "site"
+      },
+      "note": "Each value is the embassy's folder on mzv.gov.cz and the language to read it in (English where the embassy has it, else the local language). Countries served from another country's embassy are not listed. Source: https://mzv.gov.cz/jnp/en/diplomatic_missions/czech_missions_abroad/index.html?zn=A-Z"
+    },
+    {
+      "destination": "DE",
+      "url": "https://{name}.diplo.de/",
+      "publisher": "Federal Foreign Office of Germany (websites of the German missions abroad)",
+      "template": {
+        "names": {
+          "AE": "uae",
+          "AL": "tirana",
+          "AM": "eriwan",
+          "AO": "luanda",
+          "AR": "buenos-aires",
+          "AT": "wien",
+          "AU": "australien",
+          "AZ": "baku",
+          "BA": "sarajewo",
+          "BD": "dhaka",
+          "BE": "bruessel",
+          "BF": "ouagadougou",
+          "BG": "sofia",
+          "BH": "manama",
+          "BI": "bujumbura",
+          "BJ": "cotonou",
+          "BN": "bandar-seri-begawan",
+          "BO": "la-paz",
+          "BR": "brasil",
+          "BW": "gaborone",
+          "BY": "minsk",
+          "CD": "kinshasa",
+          "CG": "brazzaville",
+          "CH": "bern",
+          "CI": "abidjan",
+          "CL": "santiago",
+          "CM": "jaunde",
+          "CO": "bogota",
+          "CR": "san-jose",
+          "CU": "havanna",
+          "CY": "nikosia",
+          "CZ": "prag",
+          "DK": "kopenhagen",
+          "DO": "santo-domingo",
+          "DZ": "algier",
+          "EC": "quito",
+          "EE": "tallinn",
+          "EG": "kairo",
+          "ER": "asmara",
+          "ES": "spanien",
+          "ET": "addis-abeba",
+          "FI": "helsinki",
+          "FJ": "fidschi",
+          "FR": "allemagneenfrance",
+          "GA": "libreville",
+          "GB": "uk",
+          "GE": "tiflis",
+          "GH": "accra",
+          "GM": "banjul",
+          "GN": "conakry",
+          "GR": "griechenland",
+          "HK": "hongkong",
+          "HN": "tegucigalpa",
+          "HR": "zagreb",
+          "HT": "port-au-prince",
+          "HU": "budapest",
+          "ID": "jakarta",
+          "IE": "dublin",
+          "IL": "tel-aviv",
+          "IQ": "irak",
+          "IR": "teheran",
+          "IS": "reykjavik",
+          "IT": "italien",
+          "JM": "kingston",
+          "JO": "amman",
+          "KE": "nairobi",
+          "KG": "bischkek",
+          "KH": "phnom-penh",
+          "KP": "pjoengjang",
+          "KR": "seoul",
+          "KZ": "kasachstan",
+          "LA": "vientiane",
+          "LB": "beirut",
+          "LK": "colombo",
+          "LR": "monrovia",
+          "LT": "vilnius",
+          "LU": "luxemburg",
+          "LV": "riga",
+          "LY": "tripolis",
+          "MA": "rabat",
+          "MD": "chisinau",
+          "ME": "podgorica",
+          "MG": "antananarivo",
+          "MK": "skopje",
+          "ML": "bamako",
+          "MM": "rangun",
+          "MN": "ulan-bator",
+          "MR": "nouakchott",
+          "MT": "valletta",
+          "MW": "lilongwe",
+          "MX": "mexiko",
+          "MY": "kuala-lumpur",
+          "MZ": "maputo",
+          "NA": "windhuk",
+          "NE": "niamey",
+          "NI": "managua",
+          "NL": "niederlande",
+          "NO": "oslo",
+          "NP": "kathmandu",
+          "NZ": "wellington",
+          "OM": "maskat",
+          "PE": "lima",
+          "PH": "manila",
+          "PL": "polen",
+          "PS": "ramallah",
+          "PT": "lissabon",
+          "PY": "asuncion",
+          "QA": "doha",
+          "RO": "rumaenien",
+          "RS": "belgrad",
+          "RU": "germania",
+          "RW": "kigali",
+          "SA": "saudiarabien",
+          "SD": "khartum",
+          "SE": "stockholm",
+          "SG": "singapur",
+          "SI": "ljubljana",
+          "SK": "pressburg",
+          "SL": "freetown",
+          "SN": "dakar",
+          "SO": "djibouti",
+          "SS": "dschuba",
+          "SV": "san-salvador",
+          "SY": "damaskus",
+          "TD": "ndjamena",
+          "TG": "lome",
+          "TH": "bangkok",
+          "TJ": "duschanbe",
+          "TM": "aschgabat",
+          "TN": "tunis",
+          "TR": "tuerkei",
+          "TT": "port-of-spain",
+          "TW": "taipei",
+          "TZ": "daressalam",
+          "UG": "kampala",
+          "US": "usa",
+          "UY": "montevideo",
+          "UZ": "taschkent",
+          "VA": "heiliger-stuhl",
+          "VE": "caracas",
+          "XK": "pristina",
+          "YE": "sanaa",
+          "ZA": "southafrica",
+          "ZM": "lusaka",
+          "ZW": "harare"
+        },
+        "gives": "site"
+      },
+      "note": "Each mission has its own host under diplo.de, named after the country or the capital in German (kairo, tuerkei, germania for Russia); the names come from the Federal Foreign Office's list https://www.auswaertiges-amt.de/de/reiseundsicherheit/deutsche-auslandsvertretungen/03-webseitenav, where to look when a mission moves. An unknown host redirects to that list instead of answering 404."
+    },
+    {
+      "destination": "DK",
+      "url": "https://um.dk/{name}/en/travel-and-residence/how-to-apply-for-a-visa",
+      "publisher": "Ministry of Foreign Affairs of Denmark",
+      "template": {
+        "names": {
+          "AE": "fae",
+          "AT": "oestrig",
+          "AU": "australien",
+          "BG": "bulgarien",
+          "CN": "kina",
+          "EE": "estland",
+          "EG": "egypten",
+          "ET": "etiopien",
+          "GB": "storbritannien",
+          "GE": "georgien",
+          "GR": "graekenland",
+          "HR": "kroatien",
+          "HU": "ungarn",
+          "ID": "indonesien",
+          "IE": "irland",
+          "IN": "indien",
+          "KR": "sydkorea",
+          "LB": "libanon",
+          "LT": "litauen",
+          "LV": "letland",
+          "PH": "filippinerne",
+          "PK": "pakistan/en/travel-and-residence/visa#",
+          "PS": "ramallah",
+          "RO": "rumaenien",
+          "RS": "serbien",
+          "RU": "rusland",
+          "SA": "saudiarabien",
+          "SE": "sverige",
+          "SY": "syrien",
+          "TR": "tyrkiet",
+          "TW": "taipei",
+          "US": "usa",
+          "VN": "vietnam/en/travel-and-residence/visa#",
+          "ZA": "sydafrika"
+        },
+        "gives": "site"
+      },
+      "note": "Names are Denmark's own Danish spellings, taken from the dropdown on https://um.dk/en/about-us/organisation/find-us-abroad/ . A value ending in '#' (PK, VN) is a mission that keeps its visa page at another address: the rest of the template becomes a fragment and is ignored."
+    },
+    {
+      "destination": "EE",
+      "url": "https://{name}.mfa.ee/",
+      "publisher": "Ministry of Foreign Affairs of Estonia",
+      "template": {
+        "names": {
+          "AE": "abudhabi",
+          "AM": "yerevan",
+          "AT": "vienna",
+          "AU": "canberra",
+          "AZ": "baku",
+          "BE": "brussels",
+          "BY": "minsk",
+          "CA": "ottawa",
+          "CN": "beijing",
+          "CZ": "prague",
+          "DE": "berlin",
+          "DK": "copenhagen",
+          "EG": "cairo",
+          "ES": "madrid",
+          "FI": "helsinki",
+          "FR": "paris",
+          "GB": "london",
+          "GE": "tbilisi",
+          "GR": "athens",
+          "HU": "budapest",
+          "IE": "dublin",
+          "IL": "telaviv",
+          "IN": "newdelhi",
+          "IT": "rome",
+          "JP": "tokyo",
+          "KR": "seoul",
+          "KZ": "astana",
+          "LT": "vilnius",
+          "LV": "riga",
+          "NL": "hague",
+          "NO": "oslo",
+          "PL": "warsaw",
+          "PT": "lisbon",
+          "RO": "bucharest",
+          "RU": "moscow",
+          "SE": "stockholm",
+          "TR": "ankara",
+          "UA": "kyiv",
+          "US": "washington"
+        },
+        "gives": "site"
+      },
+      "note": "One site per embassy, named after the city; names maps each country to its embassy's city, from https://vm.ee/en/consular-visa-and-travel-information/estonian-representations-around-world . A country not in names has no Estonian embassy."
+    },
+    {
+      "destination": "ES",
+      "url": "https://www.exteriores.gob.es/{name}/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx",
+      "publisher": "Ministry of Foreign Affairs, European Union and Cooperation of Spain",
+      "template": {
+        "names": {
+          "RU": "Consulados/moscu/ru",
+          "BY": "Consulados/moscu/ru",
+          "UZ": "Consulados/moscu/ru",
+          "IN": "Embajadas/nuevadelhi/en",
+          "CN": "Consulados/pekin/en",
+          "GB": "Consulados/londres/en",
+          "US": "Consulados/washington/en",
+          "AE": "Embajadas/abudhabi/en",
+          "SA": "Embajadas/riad/en",
+          "EG": "Embajadas/elcairo/en",
+          "NG": "Embajadas/abuja/en",
+          "PK": "Embajadas/islamabad/en",
+          "BD": "Embajadas/dhaka/en",
+          "ID": "Embajadas/yakarta/en",
+          "PH": "Consulados/manila/en",
+          "VN": "Embajadas/hanoi/vi",
+          "KZ": "Embajadas/astana/ru",
+          "KR": "Embajadas/seul/en",
+          "ZA": "Embajadas/pretoria/en",
+          "BR": "Embajadas/brasilia/pt"
+        },
+        "gives": "site"
+      },
+      "note": "Keyed by hand: each entry is <Embajadas|Consulados>/<city in Spanish>/<the site's non-Spanish language>, read off the ministry's list at https://www.exteriores.gob.es/en/EmbajadasConsulados/Paginas/index.aspx. A country not entered here answers 404 until its entry is added."
+    },
+    {
+      "destination": "FI",
+      "url": "https://finlandabroad.fi/web/{iso3}/frontpage",
+      "publisher": "Ministry for Foreign Affairs of Finland",
+      "template": {
+        "names": {},
+        "gives": "site"
+      },
+      "note": "One site per country, keyed by lower-case ISO-3, also for countries without a Finnish embassy. The site answers 429 with a bot check after a few quick requests: go slowly."
+    },
+    {
+      "destination": "FR",
+      "url": "https://france-visas.gouv.fr/en/{name}",
+      "publisher": "France-Visas, the official visa website for France (Ministry for Europe and Foreign Affairs and Ministry of the Interior)",
+      "template": {
+        "names": {
+          "AD": "andorre",
+          "AE": "emirats-arabes-unis",
+          "AL": "albanie",
+          "AM": "armenie",
+          "AR": "argentine",
+          "AT": "autriche",
+          "AU": "australie",
+          "AZ": "azerbaidjan",
+          "BA": "bosnie-herzegovine",
+          "BB": "barbade",
+          "BE": "belgique",
+          "BG": "bulgarie",
+          "BH": "bahrein",
+          "BN": "brunei-darussalam",
+          "BO": "bolivie",
+          "BR": "bresil",
+          "BT": "bhoutan",
+          "BY": "bielorussie",
+          "CD": "congo-republique-democratique",
+          "CF": "centrafricaine-republique",
+          "CG": "congo-republique-du",
+          "CH": "suisse",
+          "CI": "cote-d-ivoire",
+          "CL": "chili",
+          "CM": "cameroun",
+          "CN": "chine",
+          "CO": "colombie",
+          "CV": "cap-vert",
+          "CY": "chypre",
+          "CZ": "republique-tcheque",
+          "DE": "allemagne",
+          "DK": "danemark",
+          "DM": "dominique",
+          "DO": "dominicaine-republique",
+          "DZ": "algerie",
+          "EC": "equateur",
+          "EE": "estonie",
+          "EG": "egypte",
+          "ES": "espagne",
+          "ET": "ethiopie",
+          "FI": "finlande",
+          "FJ": "fidji",
+          "FM": "micronesie",
+          "GB": "royaume-uni",
+          "GE": "georgie",
+          "GM": "gambie",
+          "GN": "guinee",
+          "GQ": "guinee-equatoriale",
+          "GR": "grece",
+          "GW": "guinee-bissau",
+          "HR": "croatie",
+          "HU": "hongrie",
+          "ID": "indonesie",
+          "IE": "irlande",
+          "IN": "inde",
+          "IS": "islande",
+          "IT": "italie",
+          "JM": "jamaique",
+          "JO": "jordanie",
+          "JP": "japon",
+          "KG": "kirghizstan",
+          "KH": "cambodge",
+          "KM": "comores",
+          "KN": "saint-christophe-et-nieves",
+          "KP": "coree-du-nord",
+          "KR": "coree-du-sud",
+          "KW": "koweit",
+          "LB": "liban",
+          "LC": "sainte-lucie",
+          "LT": "lituanie",
+          "LV": "lettonie",
+          "LY": "libye",
+          "MA": "maroc",
+          "MD": "moldavie",
+          "MH": "marshall",
+          "MK": "macedoine-du-nord",
+          "MM": "birmanie",
+          "MN": "mongolie",
+          "MR": "mauritanie",
+          "MT": "malte",
+          "MU": "maurice",
+          "MX": "mexique",
+          "MY": "malaisie",
+          "NA": "namibie",
+          "NL": "pays-bas",
+          "NO": "norvege",
+          "NZ": "nouvelle-zelande",
+          "PE": "perou",
+          "PG": "papouasie-nouvelle-guinee",
+          "PL": "pologne",
+          "PW": "palaos",
+          "RO": "roumanie",
+          "RS": "serbie",
+          "RU": "russie",
+          "SA": "arabie-saoudite",
+          "SB": "salomon",
+          "SD": "soudan",
+          "SE": "suede",
+          "SG": "singapour",
+          "SI": "slovenie",
+          "SK": "slovaquie",
+          "SM": "saint-marin",
+          "SO": "somalie",
+          "SS": "soudan-du-sud",
+          "ST": "sao-tome-et-principe",
+          "SV": "salvador",
+          "SY": "syrie",
+          "TD": "tchad",
+          "TH": "thailande",
+          "TJ": "tadjikistan",
+          "TL": "timor-est",
+          "TN": "tunisie",
+          "TR": "turquie",
+          "TT": "trinite-et-tobago",
+          "TZ": "tanzanie",
+          "UG": "ouganda",
+          "US": "etats-unis-d-amerique",
+          "UZ": "ouzbekistan",
+          "VA": "saint-siege",
+          "VC": "saint-vincent-et-les-grenadines",
+          "ZA": "afrique-du-sud",
+          "ZM": "zambie"
+        },
+        "gives": "site"
+      },
+      "note": "One page per country of residence, at the country's French name: the names are those of the links on https://france-visas.gouv.fr/en/lieu-de-depot, which is where to look when a country is added or renamed."
+    },
+    {
+      "destination": "GR",
+      "url": "https://www.mfa.gr/{name}/",
+      "publisher": "Ministry of Foreign Affairs of the Hellenic Republic (websites of the Greek missions)",
+      "template": {
+        "names": {
+          "TR": "turkey",
+          "GB": "uk",
+          "US": "usa",
+          "ID": "indonesia/en",
+          "IN": "missionsabroad/en/india-en",
+          "AE": "missionsabroad/en/uae-en",
+          "SA": "missionsabroad/en/saudi-arabia-en",
+          "EG": "missionsabroad/en/egypt-en",
+          "NG": "missionsabroad/en/nigeria-en",
+          "PK": "missionsabroad/en/pakistan-en",
+          "PH": "missionsabroad/en/philippines-en",
+          "VN": "missionsabroad/en/vietnam-en",
+          "UA": "missionsabroad/en/ukraine-en",
+          "UZ": "missionsabroad/en/uzbekistan-en",
+          "KR": "missionsabroad/en/republic-of-korea-en",
+          "ZA": "missionsabroad/en/south-africa-en",
+          "KZ": "missionsabroad/ru/kazakhstan-ru",
+          "BR": "missionsabroad/br/brazil-br"
+        },
+        "gives": "site"
+      },
+      "note": "Greek missions have sites in two styles on www.mfa.gr: older ones at /<english-name>/ (russia, china, turkey, usa, uk, indonesia: the default), newer ones at /missionsabroad/<lang>/<name>-<lang>/, which must be hand-listed in names; the index at /missionsabroad/en/ shows which style each country uses."
+    },
+    {
+      "destination": "HU",
+      "url": "https://{name}",
+      "publisher": "Ministry of Foreign Affairs and Trade of Hungary (websites of the Hungarian missions)",
+      "template": {
+        "names": {
+          "RU": "moszkva.mfa.gov.hu/ru",
+          "IN": "delhi.mfa.gov.hu/en",
+          "BD": "delhi.mfa.gov.hu/en",
+          "CN": "peking.mfa.gov.hu/en/schengen-visa-application",
+          "TR": "ankara.mfa.gov.hu/tr",
+          "GB": "london.mfa.gov.hu/en",
+          "US": "washington.mfa.gov.hu/en",
+          "AE": "abudhabi.mfa.gov.hu/en",
+          "SA": "rijad.mfa.gov.hu/en",
+          "EG": "kairo.mfa.gov.hu/en",
+          "NG": "abuja.mfa.gov.hu/en",
+          "PK": "iszlamabad.mfa.gov.hu/en",
+          "ID": "jakarta.mfa.gov.hu/en",
+          "PH": "manila.mfa.gov.hu/en",
+          "VN": "hanoi.mfa.gov.hu/en",
+          "KZ": "asztana.mfa.gov.hu/ru",
+          "UA": "kijev.mfa.gov.hu/uk",
+          "BY": "minszk.mfa.gov.hu/en",
+          "UZ": "taskent.mfa.gov.hu/en",
+          "KR": "szoul.mfa.gov.hu/en",
+          "ZA": "pretoria.mfa.gov.hu/en",
+          "BR": "brazilia.mfa.gov.hu/pt"
+        },
+        "gives": "site"
+      },
+      "note": "Every Hungarian mission has its own <city>.mfa.gov.hu site, so each country of residence is hand-listed; a country not in names has no address. Add more from konzinfo.mfa.gov.hu/en/embassies (country -> mission -> website)."
+    },
+    {
+      "destination": "IS",
+      "url": "https://www.government.is/ministries/diplomatic-missions/{name}/visa-to-iceland/",
+      "publisher": "Government of Iceland, Ministry for Foreign Affairs",
+      "template": {
+        "names": {
+          "IN": "new-delhi-india",
+          "CN": "beijing-china",
+          "GB": "london-united-kingdom",
+          "US": "washington-d-c-united-states-of-america",
+          "JP": "tokyo-japan"
+        },
+        "gives": "site"
+      },
+      "note": "Iceland issues visas at only five embassies (London, New Delhi, Beijing, Tokyo, Washington); elsewhere another Schengen state takes applications for Iceland, and the default address answers 404. The embassies are listed on https://www.government.is/ministries/diplomatic-missions/."
+    },
+    {
+      "destination": "IT",
+      "url": "https://{name}.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/",
+      "publisher": "Ministry of Foreign Affairs and International Cooperation of Italy (websites of the Italian embassies)",
+      "template": {
+        "names": {
+          "AE": "ambabudhabi",
+          "AF": "ambkabul",
+          "AL": "ambtirana",
+          "AM": "ambjerevan",
+          "AO": "ambluanda",
+          "AR": "ambbuenosaires",
+          "AT": "ambvienna",
+          "AU": "ambcanberra",
+          "AZ": "ambbaku",
+          "BA": "ambsarajevo",
+          "BD": "ambdhaka",
+          "BE": "ambbruxelles",
+          "BG": "ambsofia",
+          "BH": "ambmanama",
+          "BO": "amblapaz",
+          "BR": "ambbrasilia",
+          "BY": "ambminsk",
+          "CA": "ambottawa",
+          "CD": "ambkinshasa",
+          "CG": "ambbrazzaville",
+          "CH": "ambberna",
+          "CI": "ambabidjan",
+          "CL": "ambsantiago",
+          "CM": "ambyaounde",
+          "CN": "ambpechino",
+          "CO": "ambbogota",
+          "CR": "ambsanjose",
+          "CU": "amblavana",
+          "CY": "ambnicosia",
+          "CZ": "ambpraga",
+          "DE": "ambberlino",
+          "DK": "ambcopenaghen",
+          "DO": "ambsantodomingo",
+          "DZ": "ambalgeri",
+          "EC": "ambquito",
+          "EE": "ambtallinn",
+          "EG": "ambilcairo",
+          "ER": "ambasmara",
+          "ES": "ambmadrid",
+          "ET": "ambaddisabeba",
+          "FI": "ambhelsinki",
+          "FR": "ambparigi",
+          "GA": "amblibreville",
+          "GB": "amblondra",
+          "GE": "ambtbilisi",
+          "GH": "ambaccra",
+          "GN": "ambconakry",
+          "GR": "ambatene",
+          "GT": "ambguatemala",
+          "HR": "ambzagabria",
+          "HU": "ambbudapest",
+          "ID": "ambjakarta",
+          "IE": "ambdublino",
+          "IL": "ambtelaviv",
+          "IN": "ambnewdelhi",
+          "IQ": "ambbaghdad",
+          "IR": "ambteheran",
+          "JO": "ambamman",
+          "JP": "ambtokyo",
+          "KE": "ambnairobi",
+          "KR": "ambseoul",
+          "KW": "ambalkuwait",
+          "KZ": "ambastana",
+          "LB": "ambbeirut",
+          "LK": "ambcolombo",
+          "LT": "ambvilnius",
+          "LU": "amblussemburgo",
+          "LV": "ambriga",
+          "LY": "ambtripoli",
+          "MA": "ambrabat",
+          "MC": "ambprincipatomonaco",
+          "MD": "ambchisinau",
+          "ME": "ambpodgorica",
+          "MK": "ambskopje",
+          "ML": "ambbamako",
+          "MM": "ambyangon",
+          "MN": "ambulaanbaatar",
+          "MT": "amblavalletta",
+          "MX": "ambcittadelmessico",
+          "MY": "ambkualalumpur",
+          "MZ": "ambmaputo",
+          "NE": "ambniamey",
+          "NG": "ambabuja",
+          "NI": "ambmanagua",
+          "NL": "amblaja",
+          "NO": "amboslo",
+          "NZ": "ambwellington",
+          "OM": "ambmascate",
+          "PA": "ambpanama",
+          "PE": "amblima",
+          "PH": "ambmanila",
+          "PK": "ambislamabad",
+          "PL": "ambvarsavia",
+          "PT": "amblisbona",
+          "PY": "ambassunzione",
+          "QA": "ambdoha",
+          "RO": "ambbucarest",
+          "RS": "ambbelgrado",
+          "RU": "ambmosca",
+          "SA": "ambriad",
+          "SD": "www.ambkhartoum",
+          "SE": "ambstoccolma",
+          "SG": "ambsingapore",
+          "SI": "amblubiana",
+          "SK": "ambbratislava",
+          "SM": "ambsanmarino",
+          "SN": "www.ambdakar",
+          "SO": "ambmogadiscio",
+          "SV": "ambsansalvador",
+          "SY": "ambdamasco",
+          "TH": "ambbangkok",
+          "TM": "ambashgabat",
+          "TN": "ambtunisi",
+          "TR": "ambankara",
+          "TZ": "ambdaressalaam",
+          "UA": "ambkiev",
+          "UG": "ambkampala",
+          "US": "ambwashingtondc",
+          "UY": "ambmontevideo",
+          "UZ": "ambtashkent",
+          "VA": "ambsantasede",
+          "VE": "ambcaracas",
+          "VN": "ambhanoi",
+          "XK": "ambpristina",
+          "YE": "ambsanaa",
+          "ZA": "ambpretoria",
+          "ZM": "amblusaka",
+          "ZW": "ambharare"
+        },
+        "gives": "site"
+      },
+      "note": "Every Italian embassy site (amb<city in Italian>.esteri.it) keeps its visa page at this same path; the hosts come from the ministry's search https://www.esteri.it/it/ministero/struttura/laretediplomatica/?tipoL%5B%5D=0&p=<COUNTRY IN ITALIAN>, which is where to look when an embassy moves. Sites without an English version redirect to /it/."
+    },
+    {
+      "destination": "LI",
+      "url": "https://www.eda.admin.ch/countries/{name}/en/home/visa.html",
+      "publisher": "Federal Department of Foreign Affairs, Switzerland (the Swiss representations take visa applications for Liechtenstein)",
+      "template": {
+        "names": {
+          "TR": "turkey",
+          "US": "usa",
+          "KR": "korea-republic",
+          "CZ": "czech-republic"
+        },
+        "gives": "site"
+      },
+      "note": "Liechtenstein issues no visas through missions of its own: the Swiss representation for the place of residence takes them (in a few places Austria, Hungary or Lithuania instead; see https://www.llv.li). Same addresses as Switzerland's directory; a wrong spelling redirects to https://www.eda.admin.ch/error.html."
+    },
+    {
+      "destination": "LT",
+      "url": "https://{iso2}.mfa.lt/en",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Lithuania",
+      "template": {
+        "names": {
+          "GB": "uk",
+          "US": "usa",
+          "AE": "uae"
+        },
+        "gives": "site"
+      },
+      "note": "Every Lithuanian embassy has <iso2>.mfa.lt (uk, usa, uae are the exceptions); all sit behind a Cloudflare bot check, so the collector reads them from web.archive.org copies."
+    },
+    {
+      "destination": "LU",
+      "url": "https://{name}.mae.lu/",
+      "publisher": "Ministry of Foreign and European Affairs of Luxembourg (websites of the Luxembourg embassies)",
+      "template": {
+        "names": {
+          "AE": "abudhabi",
+          "AT": "vienne",
+          "BE": "bruxelles",
+          "BJ": "cotonou",
+          "BR": "brasilia",
+          "CA": "ottawa",
+          "CH": "berne",
+          "CN": "pekin",
+          "CR": "sanjose",
+          "CV": "praia",
+          "DE": "berlin",
+          "DK": "copenhague",
+          "ES": "madrid",
+          "ET": "addisababa",
+          "FR": "paris",
+          "GB": "londres",
+          "GR": "athenes",
+          "IE": "dublin",
+          "IN": "newdelhi",
+          "IT": "rome",
+          "JP": "tokyo",
+          "KR": "seoul",
+          "LA": "vientiane",
+          "NL": "lahaye",
+          "PL": "varsovie",
+          "PT": "lisbonne",
+          "RU": "moscou",
+          "RW": "kigali",
+          "SG": "singapour",
+          "SN": "dakar",
+          "TH": "bangkok",
+          "TR": "ankara",
+          "US": "washington",
+          "XK": "pristina",
+          "CZ": "prague"
+        },
+        "gives": "site"
+      },
+      "note": "One host per embassy, named after its city in French; the hosts are on https://mae.gouvernement.lu/en/missions-diplomatiques/missions-diplomatiques-et-consulaires-luxembourgeoises.html. Only countries where an embassy is accredited are listed; elsewhere Luxembourg is usually represented by Belgium or the Netherlands, and the default address does not exist."
+    },
+    {
+      "destination": "NL",
+      "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-{name}",
+      "publisher": "NetherlandsWorldwide, Ministry of Foreign Affairs of the Netherlands",
+      "template": {
+        "names": {
+          "BN": "brunei-darussalam",
+          "CD": "republic-congo",
+          "CG": "congo-brazzaville",
+          "CI": "cote-divoire",
+          "CV": "cabo-verde",
+          "CZ": "czech-republic",
+          "HK": "hongkong",
+          "KN": "st-kitts-and-nevis",
+          "LC": "st-lucia",
+          "MO": "macau",
+          "PS": "palestinian-territories",
+          "RU": "russian-federation",
+          "VC": "st-vincent-and-the-grenadines",
+          "VI": "us-virgin-islands"
+        },
+        "gives": "site"
+      },
+      "note": "One page per country of residence on the ministry's central site, listed on https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa (look there when a country is added or renamed)."
+    },
+    {
+      "destination": "NO",
+      "url": "https://www.norway.no/{name}/",
+      "publisher": "Norwegian Ministry of Foreign Affairs (norway.no, the websites of Norway's embassies)",
+      "template": {
+        "names": {
+          "AD": "en/andorra",
+          "AE": "en/united-arab-emirates/services-info/visitors-visa-res-permit",
+          "AF": "en/afghanistan",
+          "AG": "en/antigua-barbuda",
+          "AL": "en/albania",
+          "AM": "en/armenia",
+          "AO": "en/angola",
+          "AR": "es/argentina",
+          "AT": "de/austria",
+          "AU": "en/australia",
+          "AZ": "en/azerbaijan",
+          "BA": "en/bosnia-herzegovina",
+          "BB": "en/barbados",
+          "BD": "en/bangladesh/services-info/visitors-visa-res-permit",
+          "BE": "en/belgium",
+          "BF": "fr/burkina-faso",
+          "BG": "en/bulgaria",
+          "BH": "en/bahrain",
+          "BI": "fr/burundi",
+          "BJ": "fr/benin",
+          "BN": "en/brunei",
+          "BO": "es/bolivia",
+          "BR": "pt/brasil",
+          "BS": "en/bahamas",
+          "BT": "en/bhutan",
+          "BW": "en/botswana",
+          "BY": "ru/belarus",
+          "BZ": "en/belize",
+          "CA": "en/canada",
+          "CD": "fr/democratic-republic-of-congo",
+          "CF": "fr/central-african-republic",
+          "CG": "fr/congo",
+          "CH": "de/switzerland",
+          "CI": "fr/ivory-coast",
+          "CK": "en/cook-islands",
+          "CL": "es/chile",
+          "CM": "fr/cameroon",
+          "CN": "en/china/services-info/visitors-visa-res-permit",
+          "CO": "es/colombia",
+          "CR": "es/costa-rica",
+          "CU": "es/cuba",
+          "CV": "pt/cape-verde",
+          "CY": "en/cyprus",
+          "CZ": "cs/czech-republic",
+          "DE": "de/germany",
+          "DJ": "en/djibouti",
+          "DK": "no/denmark",
+          "DM": "en/dominica",
+          "DO": "es/dominican-republic",
+          "DZ": "fr/algeria",
+          "EC": "es/ecuador",
+          "EE": "et/estonia",
+          "EG": "en/egypt/services-info",
+          "ER": "en/eritrea",
+          "ES": "es/spain",
+          "FI": "fi/finland",
+          "FJ": "en/fiji",
+          "FR": "fr/france",
+          "GA": "en/gabon",
+          "GB": "en/uk/services-info/visitors-visa-res-permit",
+          "GD": "en/grenada",
+          "GE": "en/georgia",
+          "GH": "en/ghana",
+          "GM": "en/gambia",
+          "GN": "fr/guinea",
+          "GQ": "es/equatorial-guinea",
+          "GT": "es/guatemala",
+          "GW": "pt/guinea-bissau",
+          "GY": "en/guyana",
+          "HN": "es/honduras",
+          "HR": "en/croatia",
+          "HT": "fr/haiti",
+          "HU": "en/hungary",
+          "ID": "en/indonesia/services-info",
+          "IE": "en/ireland",
+          "IL": "en/israel",
+          "IN": "en/india/services-info/visitors-visa-res-permit",
+          "IQ": "en/iraq",
+          "IR": "en/iran",
+          "IS": "no/iceland",
+          "IT": "it/italy",
+          "JM": "en/jamaica",
+          "JO": "en/jordan",
+          "JP": "ja/japan/services-info",
+          "KE": "en/kenya",
+          "KG": "en/kyrgyzstan",
+          "KH": "en/cambodia",
+          "KI": "en/kiribati",
+          "KM": "fr/comoros",
+          "KN": "en/saint-kitts-and-nevis",
+          "KP": "en/north-korea",
+          "KR": "en/south-korea/services-info",
+          "KW": "en/kuwait",
+          "KZ": "en/kazakhstan",
+          "LA": "en/laos",
+          "LB": "en/lebanon",
+          "LC": "en/saint-lucia",
+          "LI": "de/liechtenstein",
+          "LK": "en/sri-lanka",
+          "LR": "en/liberia",
+          "LS": "en/lesotho",
+          "LT": "en/lithuania",
+          "LU": "fr/luxembourg",
+          "LV": "en/latvia",
+          "LY": "en/libya",
+          "MA": "fr/morocco/services-info",
+          "MC": "fr/monaco",
+          "MD": "en/moldova",
+          "ME": "en/montenegro",
+          "MG": "fr/madagascar",
+          "MH": "en/marshall-islands",
+          "MK": "en/north-macedonia",
+          "ML": "fr/mali",
+          "MM": "en/myanmar",
+          "MN": "en/mongolia",
+          "MR": "fr/mauritania",
+          "MT": "en/malta",
+          "MU": "en/mauritius",
+          "MV": "en/maldives",
+          "MW": "en/malawi",
+          "MX": "es/mexico",
+          "MY": "en/malaysia",
+          "MZ": "en/mozambique",
+          "NA": "en/namibia",
+          "NE": "fr/niger",
+          "NG": "en/nigeria/services-info",
+          "NI": "es/nicaragua",
+          "NL": "en/netherlands",
+          "NP": "en/nepal",
+          "NZ": "en/new-zealand",
+          "OM": "en/oman",
+          "PA": "es/panama",
+          "PE": "es/peru",
+          "PG": "en/papua-new-guinea",
+          "PH": "en/philippines/services-info/visitors-visa-res-permit",
+          "PK": "en/pakistan/services-info",
+          "PL": "pl/poland",
+          "PS": "en/palestine",
+          "PT": "pt/portugal",
+          "PW": "en/palau",
+          "PY": "es/paraguay",
+          "QA": "en/qatar",
+          "RO": "en/romania",
+          "RS": "en/serbia",
+          "RU": "ru/russia/service-info/visitors-visa-res-permit",
+          "RW": "fr/rwanda",
+          "SA": "en/saudi-arabia/services-info",
+          "SB": "en/solomon-islands",
+          "SC": "en/seychelles",
+          "SD": "en/sudan",
+          "SE": "no/sweden",
+          "SG": "en/singapore",
+          "SI": "en/slovenia",
+          "SK": "en/slovakia",
+          "SL": "en/sierra-leone",
+          "SM": "it/san-marino",
+          "SN": "fr/senegal",
+          "SO": "en/somalia",
+          "SR": "en/surinam",
+          "SS": "en/south-sudan",
+          "ST": "en/sao-tome-and-principe",
+          "SV": "es/el-salvador",
+          "SY": "en/syria",
+          "TD": "fr/chad",
+          "TG": "fr/togo",
+          "TH": "en/thailand",
+          "TJ": "en/tajikistan",
+          "TL": "en/east-timor",
+          "TM": "en/turkmenistan",
+          "TN": "fr/tunisia",
+          "TO": "en/tonga",
+          "TR": "en/turkiye/services-info/visitors-visa-res-permit",
+          "TT": "en/trinidad-tobago",
+          "TV": "en/tuvalu",
+          "TZ": "en/tanzania",
+          "UA": "en/ukraine/services-info",
+          "UG": "en/uganda",
+          "US": "en/usa/services-info/visitors-visa-res-permit",
+          "UY": "es/uruguay",
+          "UZ": "en/uzbekistan",
+          "VC": "en/saint-vincent-and-the-grenadines",
+          "VE": "es/venezuela",
+          "VN": "en/vietnam/services-info",
+          "VU": "en/vanuatu",
+          "WS": "en/samoa",
+          "XK": "en/kosovo",
+          "YE": "en/yemen",
+          "ZA": "en/south-africa/services-info/visitors-visa-res-permit",
+          "ZM": "en/zambia",
+          "ZW": "en/zimbabwe"
+        },
+        "gives": "site"
+      },
+      "note": "Each embassy has a section of norway.no at /<language>/<country>/ (en/india, ru/russia, pt/brasil), listed on https://www.norway.no/en/. Where checked, the name goes on to the embassy's visitor's visa section (…/services-info/visitors-visa-res-permit, service-info for Russia) or its 'services and information' page, because the front pages mix in news, vacancies and visas for Norwegians; elsewhere it stops at the front page. Countries without visa handling of their own link to the regional embassy's pages (Nigeria to Kenya, Pakistan to the UAE)."
+    },
+    {
+      "destination": "PL",
+      "url": "https://www.gov.pl/web/{name}",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Poland (gov.pl)",
+      "template": {
+        "names": {
+          "RU": "rossija",
+          "CN": "zhongguo",
+          "GB": "unitedkingdom",
+          "US": "usa-en",
+          "AE": "uae",
+          "SA": "saudiarabia",
+          "NG": "nigeria-en",
+          "PK": "pakistan-en",
+          "ID": "indonesia-en",
+          "KZ": "kazahstan",
+          "UA": "ukraina-uk",
+          "BY": "bielarus",
+          "UZ": "uzbekistan-ru",
+          "KR": "hanguk",
+          "ZA": "southafrica",
+          "BR": "brasil",
+          "BD": "india"
+        },
+        "gives": "site"
+      },
+      "note": "gov.pl keeps one site per country in several languages (Polish rosja, Russian rossija); names pick the version in the local language or English, which is the one with the visa pages. Bangladesh is under the embassy in New Delhi."
+    },
+    {
+      "destination": "PT",
+      "url": "https://vistos.mne.gov.pt/en/national-visas/general-information/where-should-you-lodge-a-visa-application",
+      "publisher": "Ministry of Foreign Affairs of Portugal (Vistos)",
+      "note": "This is the national-visa version of the page; its table names only Portugal's own embassies and consulates. The short-stay version also names the states representing Portugal, but every row links the same external-service-provider page, which the stage would open and take all of VFS/TLS/BLS's sites from."
+    },
+    {
+      "destination": "RO",
+      "url": "https://{name}.mae.ro/en",
+      "publisher": "Ministry of Foreign Affairs of Romania",
+      "template": {
+        "names": {
+          "RU": "moscova",
+          "IN": "newdelhi",
+          "CN": "beijing",
+          "TR": "ankara",
+          "GB": "londra",
+          "US": "washington",
+          "AE": "abudhabi",
+          "SA": "riyadh",
+          "EG": "cairo",
+          "NG": "abuja",
+          "PK": "islamabad",
+          "ID": "jakarta",
+          "PH": "manila",
+          "VN": "hanoi",
+          "KZ": "astana",
+          "UA": "kiev",
+          "BY": "minsk",
+          "UZ": "taskent",
+          "KR": "seoul",
+          "ZA": "pretoria",
+          "BR": "brasilia"
+        },
+        "gives": "site"
+      },
+      "note": "Each Romanian mission has <city>.mae.ro (Romanian spelling: moscova, londra, taskent), so countries are hand-listed; more cities are on each mission's page at https://www.mae.ro/en/romanian-missions/<id>."
+    },
+    {
+      "destination": "SE",
+      "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/{name}/",
+      "publisher": "Ministry for Foreign Affairs of Sweden (Sweden Abroad)",
+      "template": {
+        "names": {
+          "TR": "turkey",
+          "US": "usa",
+          "CZ": "czech-republic"
+        },
+        "gives": "site"
+      },
+      "note": "The address is Sweden Abroad's section for people living in that country; its visa pages sit under going-to-sweden/visiting-sweden/ (Russia: going-to-sweden/travelling-to-sweden/). The site answered the collector's plain requests; a bare curl gets 403."
+    },
+    {
+      "destination": "SI",
+      "url": "https://www.gov.si/en/representations/embassy-{name}/",
+      "publisher": "Ministry of Foreign and European Affairs of Slovenia (GOV.SI)",
+      "template": {
+        "names": {
+          "RU": "moscow",
+          "IN": "new-delhi",
+          "CN": "beijing",
+          "TR": "ankara",
+          "GB": "london",
+          "US": "washington",
+          "AE": "abu-dhabi",
+          "EG": "cairo",
+          "PH": "manila",
+          "UA": "kyiv",
+          "KR": "seoul",
+          "BR": "brasilia",
+          "SA": "cairo",
+          "ZA": "cairo",
+          "PK": "tehran",
+          "BD": "new-delhi",
+          "ID": "canberra",
+          "VN": "beijing",
+          "BY": "moscow"
+        },
+        "gives": "site"
+      },
+      "note": "Keyed by hand: each entry is the city of the embassy that GOV.SI's country page (https://www.gov.si/en/countries/<country>/ > Representations) names for that country, which for several is an embassy in another country. A country not entered here answers 404."
+    },
+    {
+      "destination": "SK",
+      "url": "https://www.mzv.sk/en/web/{name}-en",
+      "publisher": "Ministry of Foreign and European Affairs of the Slovak Republic",
+      "template": {
+        "names": {
+          "RU": "moskva",
+          "IN": "dilli",
+          "CN": "peking",
+          "TR": "ankara",
+          "GB": "londyn",
+          "US": "washington",
+          "AE": "abudhabi",
+          "SA": "rijad",
+          "EG": "kahira",
+          "NG": "abuja",
+          "ID": "jakarta",
+          "PH": "manila",
+          "VN": "hanoj",
+          "KZ": "astana",
+          "UA": "kyjev",
+          "BY": "minsk",
+          "UZ": "taskent",
+          "KR": "soul",
+          "ZA": "pretoria",
+          "BR": "brazilia"
+        },
+        "gives": "site"
+      },
+      "note": "Keyed by hand: each entry is the mission's site name (the city in Slovak) as listed at https://www.mzv.sk/en/services/long-term-abroad/embassies-list, which only shows the list in a browser. A country not entered here has no page and nothing is proposed for it."
+    }
+  ],
+  "applying": [
+    {
+      "destination": "AT",
+      "onlineOnly": false,
+      "howToApply": "Apply on paper at the Austrian embassy or consulate responsible for where you live, with a completed and personally signed application form (Form C1). The foreign ministry's page says that in some countries the consulates also let applicants hand in the application at an external service provider for a service fee, and that where Austria has no consulate another Schengen embassy may represent it. No online application portal is mentioned for Schengen visas.",
+      "caveats": [
+        "The form is published only as a Word (.docx) file, in one bilingual German/English version; no PDF and no other languages on the ministry page. The page links it with a cache suffix (?1582890846); the address without the suffix returns the identical file.",
+        "The ministry page says specific supporting documents are on the website of the competent consulate, so the document list differs between consulates.",
+        "Which countries use an external service provider is not stated on the central page (search results show VFS Global is used in many countries, not verified on an official page).",
+        "The oesterreich.gv.at address redirects to the same path without '.html'. Its German version was not opened."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "BE",
+      "onlineOnly": false,
+      "howToApply": "The foreign ministry says to apply in person at the Belgian embassy or consulate competent for your country of residence, in many cases through an external service provider, and that in some countries another Schengen state handles short-stay applications for Belgium. All conditions and document rules are on the Immigration Office's website, which the ministry names as the competent authority. The form is filled in online in the ministry's Visa On Web system where the post uses it (the embassy in India requires it and sends applicants to VFS Global with the print-out), while at least one embassy (Egypt) still publishes the form as Word files.",
+      "caveats": [
+        "The Immigration Office site (dofi.ibz.be), which the ministry names as the source for all conditions and documents, could not be opened: it answers automated requests with a JavaScript check and then an image CAPTCHA. A search result shows it has a page titled 'Schengen Area entry visa application (visa C)', but nothing from it is reported here because it was never read. A collector will be blocked the same way.",
+        "No central Belgian page publishes the application form. The only form file confirmed is on the Egypt embassy's site, so it is one post's copy, not a national download page; its page text still mentions signing 'at the point nr 37', which is the old numbering, although the file itself is the current 32-field form. Treat this pair as optional.",
+        "Whether Visa On Web is mandatory differs by post: the India embassy page says forms 'have to be filled out online' there since 2017, the Egypt embassy offers Word forms, and the central page does not say. Do not present Belgium as online-only or as paper-only.",
+        "Visa On Web shows only a login page without an account; its inner pages (including 'Translations of the Schengen application form') redirect to the login and were not seen.",
+        "A blank English form also exists at the UK embassy's site (unitedkingdom.diplomatie.belgium.be/sites/default/files/UK/blanco_schengenapplicationform.en_.pdf, PDF, 4 pages, current numbering), but no current page linking to it was found, so it is not listed.",
+        "No official document checklist for short stays was confirmed. Outsourcing differs by country: the India embassy page names VFS Global, the UK embassy page names TLScontact."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "BG",
+      "onlineOnly": false,
+      "howToApply": "Applicants fill in the harmonised Schengen form in block capitals (names in Latin letters, the rest in English or Bulgarian), sign it and hand it in with the supporting documents at the Bulgarian consulate, in person or through an authorised agent, 6 months to 15 days before the trip. In a list of countries the ministry accepts applications through visa application centres run by VFS Global instead.",
+      "caveats": [
+        "Trap on the forms page: the files labelled 'Application Form for Bulgarian Visa (BG/ENG/FR/RU/TUR)' are the NATIONAL VISA (TYPE D) form (I opened the English one to confirm). Only 'Harmonised application form' is the short-stay form, and it exists in English only.",
+        "The Visa C document's address carries a date in the file name (09102026) and an upload number; it will change when the ministry replaces the file. Take it from the 'Visa for Bulgaria' page.",
+        "mfa.bg runs a bot filter (Radware): my first plain request to the visa page worked, the next one to the forms page was redirected to a validation page, and the forms page then loaded in a headless browser. The two files downloaded with a plain request.",
+        "Outsourcing: the ministry page says applications are accepted at visa application centres run by VFS Global in a list of countries (the page spells it 'VFC Global' in one place).",
+        "Only the English pages were opened; a Bulgarian version exists per the language switch but was not reviewed."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "HR",
+      "onlineOnly": false,
+      "howToApply": "Croatia's foreign ministry says the application is submitted in person at the competent Croatian embassy or consulate or at a VFS Global visa application centre (it lists the countries), with a completed and signed form, documents and fingerprints. The form can be filled in by hand from the PDF or online at crovisa.mvep.hr; in both cases it is printed and handed in with the other documents.",
+      "caveats": [
+        "The page that lists the form files has no clean address: the ministry's own 'Forms' page (https://mvep.gov.hr/consular-information-22850/consular-information-22802/visas-22807/forms-22819/22819) links to it as '?id=245210&pregled=1&datum=...', a preview-style link. Without 'pregled=1' the address falls back to the Croatian home page, so it may not be stable.",
+        "The English form's header says fields 21, 22, 30, 31 and 32 are starred and does not mention UK Withdrawal Agreement beneficiaries, so it may be an older print of the form than other states' copies.",
+        "The ministry page says crovisa is available in English, Russian, Ukrainian, Albanian and Turkish; the portal's own language switch showed Croatian, English, Turkish and Russian.",
+        "Other language versions of the form (Albanian, Arabic, Chinese, Croatian, French, German, Portuguese, Russian, Spanish, Turkish) were seen as links only.",
+        "The ministry says the complete documents list is on the website of each embassy or consulate."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "CZ",
+      "onlineOnly": false,
+      "howToApply": "Applicants fill in the paper Schengen form (downloadable from the ministry, fillable on screen and then printed, or by hand), sign it and file it in person at the Czech consulate or visa centre for their consular district; appointments are made with each consulate, mostly by e-mail. The ministry has one page per purpose of travel (tourism, business, visiting family and so on) with the same steps and required items.",
+      "caveats": [
+        "The form file address contains a generated path (/public/fe/ee/98/...) and has changed between versions; take it from the Visa Forms page rather than treating it as permanent.",
+        "Czechia uses outsourcing visa centres (VFS Global and TLScontact) in many countries; the ministry lists them at https://mzv.gov.cz/jnp/en/information_for_aliens/short_stay_visa/outsourcing/index.html (opened, updated 05.06.2026).",
+        "Appointment rules and local document lists are set by each consulate on its own mzv.gov.cz page; those were not reviewed.",
+        "No online application portal for Schengen visas is mentioned on the pages opened."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "DK",
+      "onlineOnly": true,
+      "howToApply": "The Ministry of Foreign Affairs says the applicant registers on its online system ApplyVisa, fills in the application and pays the fee there, then prints and signs the cover letter and hands it in with passport, documents and biometrics at a visa application centre run by VFS Global, or in a few places at a Danish mission. ApplyVisa states that applying online is mandatory and that the paper Schengen form (VS1) is not to be used. Where another Schengen state represents Denmark, ApplyVisa cannot be used and that state's procedure applies.",
+      "caveats": [
+        "No form file is listed on purpose. ApplyVisa's own note (https://applyvisa.um.dk/NVP.App/frontpage/1476) points to a VS1 form on newtodenmark.dk and says it must not be used to apply; I did not open that form.",
+        "ApplyVisa is a JavaScript application: a plain HTTP fetch shows only 'Loading…'. Its text was read in a browser.",
+        "The page title on newtodenmark.dk is the generic 'New to Denmark'; the title above is the page's main heading.",
+        "Document checklists by purpose of visit are published on the visa application centre (VFS Global) sites, not on a government page; the ministry page says so. The Immigration Service page covers private and tourist visits only; business and cultural visits have their own pages, which were not opened."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "EE",
+      "onlineOnly": true,
+      "howToApply": "Estonia publishes no downloadable form: the Schengen application 'must be filled in online, printed and signed' in the ministry's online visa application, which e-mails the completed form as a PDF. The signed printout is then submitted in person, by appointment, at an Estonian representation, at a state representing Estonia, or at a VFS Global centre in the 15 countries where the ministry uses one.",
+      "caveats": [
+        "The portal's start links for each language carry a long session token in the address, so only the welcome page address is stable.",
+        "The online form is a pre-application only: nothing is submitted electronically. The portal says the printout must be signed at the end of each page and a photo added.",
+        "Documents are on the same page as the how-to-apply guidance (section 'Documents to be submitted upon application for a visa'); there is no separate checklist page, only PDF lists for a few countries (Belarus, Egypt, Georgia were linked).",
+        "No official PDF or Word copy of the Schengen form was found on vm.ee."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "FI",
+      "onlineOnly": false,
+      "howToApply": "The Ministry for Foreign Affairs says an application is submitted in person at a visa application centre named by a Finnish mission, at a Finnish mission, or at the mission of a Schengen state that represents Finland. The form can be filled in online at finlandvisa.fi, or as a PDF by hand or on a computer; either way the documents required are checked on finlandvisa.fi.",
+      "caveats": [
+        "finlandvisa.fi is a JavaScript application: a plain HTTP fetch returns an empty page, and the content above was read in a browser. The checklist shows nothing until a country is chosen.",
+        "um.fi refused a request for the PDF that carried no browser User-Agent (HTTP 403); with one it returned the file. The page links the file with a '?t=1724834879154' suffix; the address works with and without it.",
+        "Only the English form file was opened. The other five language files are listed on the ministry page but were not checked.",
+        "The ministry page names 'visa application centres' without naming the company; finlandvisa.fi links to visa.finland.eu for them. Which outsourcing company runs them was not checked."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "FR",
+      "onlineOnly": false,
+      "howToApply": "France-Visas describes a five-step route: check the requirements, fill in the application online on France-Visas, book an appointment, then lodge the file in person (the printed CERFA form and receipt, passport, photos, supporting documents) and give fingerprints. The site says that in most cases consular services rely on outside service providers to receive applicants, while the consulate keeps the decision. France-Visas also publishes the blank short-stay form (Cerfa 14076-05) as a PDF.",
+      "caveats": [
+        "The site presents the online application as the way to apply; I found no statement on whether a hand-filled copy of the PDF form is accepted instead of the form generated online.",
+        "France-Visas blocks plain automated requests (HTTP 403 with a bare curl user agent); the pages loaded only with full browser-style request headers.",
+        "There is no single documents list: France-Visas says supporting documents are 'specified in the visa assistant' (https://france-visas.gouv.fr/en/assistant-visa, an interactive wizard) and vary by purpose, nationality and country of residence. The per-purpose page https://france-visas.gouv.fr/en/sejour-touristique-de-moins-de-3-mois loaded but only points to the wizard.",
+        "The form file address has no .pdf extension; it returned application/pdf.",
+        "The name of the outside service provider differs by country and is not given on these pages."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "DE",
+      "onlineOnly": false,
+      "howToApply": "Apply in person at the German mission or the visa application centre for your place of residence. The Federal Foreign Office says the Schengen form can be filled in online in VIDEX and the print-out brought to the appointment, or a paper form used instead (a bilingual German/English PDF is published; missions also give out local-language versions). The Consular Services Portal takes online applications for national (long-stay) visas only: the ministry states that Schengen visa applications cannot yet be accepted online.",
+      "caveats": [
+        "There is no central document checklist for Schengen visas on the Federal Foreign Office site; the ministry sends applicants to the website of the competent mission, so documents differ between missions.",
+        "The ministry says to use the form version used by the mission where you apply; missions hand out local-language versions that were not checked here.",
+        "The same PDF is also served at https://www.auswaertiges-amt.de/resource/blob/207836/9a9d55318d45c3f1be701084c266be99/visumantrag-data.pdf (byte-identical; that is the address behind the in-text link 'German-English version is available here').",
+        "VIDEX is a JavaScript application: a plain fetch returns only a loading shell ('Daten werden geladen ...'). Its content was confirmed in a rendered browser, which opened in German despite '/en/' in the address.",
+        "The portal itself (https://digital.diplo.de/) was not opened; only the ministry's article about it was read.",
+        "External service providers are mentioned by the ministry ('visa application centre') without naming them or the countries."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "GR",
+      "onlineOnly": false,
+      "howToApply": "The Greek foreign ministry publishes the Schengen application form as Word files in English, French and Greek on its 'Application Form' page. Its English visa section is a set of index pages; I found no page there that explains, step by step, how to apply or which documents to bring, so the route (consulate or visa centre) could not be confirmed from an official page.",
+      "caveats": [
+        "No official how-to-apply or required-documents page could be confirmed for Greece. Two candidate pages returned 'Access Denied' (HTTP 403) on every attempt, including from a browser: https://www.mfa.gr/en/services/schengen-visas/visa-code-guidelines/ and https://www.mfa.gr/en/services/visas-for-foreigners-traveling-to-greece/greek-missions-issuing-visas-on-third-countries/.",
+        "mfa.gr throttles automated requests: pages that loaded once returned 403 when requested a few seconds apart. A collector should expect this.",
+        "Whether Greece routes applicants through an outsourcing company, and in which countries, was not confirmed from any official page.",
+        "The form file address contains an encoded space ('_%20en.docx'); it is copied exactly from the page. Only the English file was opened; French and Greek were seen as links.",
+        "The 'New EU visa rules - Questions and Answers' page loaded but showed only its title."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "HU",
+      "onlineOnly": false,
+      "howToApply": "Applicants download and print the Schengen form (or collect it free at a consulate), fill it in legibly in block capitals and submit it signed at the competent Hungarian mission, in person (fingerprints and photo are taken) or through an accredited commercial intermediary. Applications are accepted from 6 months to 15 days before the trip.",
+      "caveats": [
+        "Field numbering in the Hungarian file differs from the other states' copies near the end: it has 33 numbered fields and marks 21, 22, 31, 32 and 33 as not for EU family members, where the Czech, Slovak, Romanian and Bulgarian files mark 21, 22, 30, 31 and 32. Do not assume the same field numbers across countries.",
+        "The konzinfo site showed a notice that consular IT systems were under maintenance from 27 Nov 2026 20:00 to 28 Nov 2026 21:00; the pages and the file still loaded.",
+        "Search results mention a Hungarian consular login and booking portal (konzinfostart / konzinfobooking) used by some missions; I did not open or verify it, and the central pages do not mention an online application for Schengen visas.",
+        "Use of outsourcing centres (VFS Global appears in search results for some countries) is not described on the central pages opened; it varies by mission."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "IS",
+      "onlineOnly": false,
+      "howToApply": "The Ministry for Foreign Affairs says Icelandic embassies issue visas in five cities (London, New Delhi, Beijing, Tokyo and Washington D.C.), and that in about 120 other cities another Schengen state issues visas on Iceland's behalf, each with its own procedure. For the Icelandic posts the applicant fills in the online application at visa.government.is, books an appointment at a VFS Global centre, and brings a signed printout together with a completed Schengen application form (PDF) and the supporting documents.",
+      "caveats": [
+        "The online application lists offices in 13 countries only (Canada, Hong Kong, India, Indonesia, Ireland, Japan, Malaysia, Philippines, Singapore, Thailand, United Arab Emirates, United Kingdom, United States). Applicants elsewhere apply through the representing state with that state's form. China is not in the list although the ministry names an embassy in Beijing; I could not find out why.",
+        "visa.government.is carries leftover text in its markup about VFS offices in Russia and the embassy in Moscow, which looks out of date. Read its instructions with care.",
+        "The three Ísland.is addresses are tabs of one article and share the same page title.",
+        "https://www.government.is/topics/foreign-affairs/visa-to-iceland/ now redirects to https://island.is/en/get-a-visa.",
+        "An older copy of the form (January 2020, 4 pages, not fillable) is still online under the Washington embassy's folder on government.is; it is not listed because the 2022 file is the one the portal links.",
+        "No Icelandic-language form file was found."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "IT",
+      "onlineOnly": false,
+      "howToApply": "The foreign ministry says the application is made in writing on the form, signed, with a photo, and lodged in person by appointment at the Italian embassy or consulate for the place of residence. The 'Visa for Italy' portal asks four questions (nationality, residence, length of stay, reason) and returns the documents list and the competent office; its 'Entry visa application form' link now goes to E-@pplication, an online tool that fills in the Schengen form. E-@pplication states the application cannot be submitted online: the form is printed with a 2D barcode and taken to the Italian office.",
+      "caveats": [
+        "No blank application form file is published on the ministry's central sites that I could confirm: the portal's form link goes to E-@pplication. Individual embassy and consulate sites (subdomains of esteri.it) host their own PDF copies of the Schengen form; these appeared in search results but I did not open them, so none is listed.",
+        "The documents list on 'Visa for Italy' is produced by a form submission (POST) and has no stable address; I confirmed it for one case (Indian national resident in India, up to 90 days, tourism).",
+        "E-@pplication says it works in Italian or English only and only for stays up to 90 days.",
+        "The portal links a ministry PDF of outsourced visa service providers; I did not open it, and the provider differs by country."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "LV",
+      "onlineOnly": true,
+      "howToApply": "The Ministry of Foreign Affairs says applications to Latvia's embassies and consulates are lodged through the external service provider VFS Global, or at the mission of another Schengen state where that state represents Latvia. The application form is filled in on the Office of Citizenship and Migration Affairs' online visa e-service, then printed, signed and handed in with the supporting documents. No PDF or Word copy of the form is offered on the ministry's pages.",
+      "caveats": [
+        "The official pages offer only the online form and do not publish a form file. They do not say in so many words that a hand-filled paper form is refused, so 'onlineOnly' rests on the absence of any other form.",
+        "The e-service page is served in Latvian by default (title 'E-pakalpojums vīzu pieprasīšanai - Vīzas pieteikums'); the English title above is what it shows after the language switch.",
+        "Where another Schengen state represents Latvia, that state's own form and procedure apply. Document lists also differ by embassy; the ministry sends applicants to the website of the mission concerned."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "LI",
+      "onlineOnly": false,
+      "howToApply": "Liechtenstein issues no visas through missions of its own. Its Migration and Passport Office says Switzerland and Liechtenstein generally have the same entry rules, and that a person who needs a visa applies at the Swiss representation for their place of residence; the decision lies partly with the Swiss authorities and partly with the Liechtenstein office. In a few listed places another Schengen state (Austria, Hungary or Lithuania) handles visas for Liechtenstein instead of the Swiss representation. There is no Liechtenstein application form: the Swiss procedure and form apply.",
+      "caveats": [
+        "No application form or document list is published by Liechtenstein. For the form and the online route use the Swiss entries (ch-sem-visa-application-form, ch-sem-schengen-form-en-de, ch-swiss-visa-online-system); they are Swiss government pages, so they are not repeated here as Liechtenstein pages.",
+        "The table of exceptions on the visa page (places where Austria, Hungary or Lithuania act for Liechtenstein, for example Tirana, Canberra, New Delhi, Kuala Lumpur, Chicago, Minsk) did not come out cleanly as text; the row-by-row mapping should be read on the page itself before it is shown to anyone.",
+        "The second page concerns one embassy (Brussels) and is older; it is included because it is the clearest official sentence that Liechtenstein's own missions take no visa applications.",
+        "A sibling page at https://www.llv.li/en/individuals/migration-and-integration/immigration/visa opened but showed no body text in a plain fetch, so it is not listed.",
+        "The legal basis (the ordinance on entry and visa issuance, VEV, on gesetze.li) was found by search but not read."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "LT",
+      "onlineOnly": true,
+      "howToApply": "The Migration Department's MIGRIS site says a Schengen visa is applied for at a Lithuanian visa service abroad, through an external service provider's centre, or at the mission of another Schengen state that represents Lithuania. The request itself is filled in on MIGRIS: the 'fill in a request' button leads to a sign-in page where an applicant without a Lithuanian eID creates an account with an email address. No form file was found.",
+      "caveats": [
+        "The Ministry of Foreign Affairs sites (www.urm.lt, keliauk.urm.lt and the embassy sites under mfa.lt) and migracija.lrv.lt answered every automated request with HTTP 403 and a 'Just a moment...' bot check, both from a plain fetch and from a headless browser. None of their pages could be opened, so none is listed. The ministry's own how-to-apply and documents pages for Lithuania are therefore missing.",
+        "Not confirmed from a page I could open: search results quote Lithuanian embassy pages as saying that since 2 June 2025 the form must be completed on migracija.lt and no other form is accepted. 'onlineOnly' is set on that basis plus the MIGRIS page itself; treat it as likely, not verified.",
+        "The MIGRIS page is a JavaScript application: a plain HTTP fetch returns an empty shell titled 'Migris', and the section is addressed by a URL fragment. A collector without a browser will read nothing from it.",
+        "The older address visa.vrm.lt (the former EPM online form) did not respond at all.",
+        "Search results show Lithuania uses VFS Global in several countries; this could not be confirmed on an official page."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "LU",
+      "onlineOnly": false,
+      "howToApply": "Apply in person, with a completed and signed Schengen visa application form, at the Luxembourg embassy or consulate for your country of residence, or at the Schengen state that represents Luxembourg where it has no mission. The foreign ministry says some missions work with external service providers and that details are on each mission's website. The government portal Guichet.lu publishes the form as a PDF and lists the documents to attach; there is no online application portal for the visa itself.",
+      "caveats": [
+        "The form Luxembourg publishes is the pre-2020 layout: 37 fields, where Austria, Germany, Switzerland and Belgium publish the current 32-field form. It is what the official portal offers today, but field numbers will not match the current form, and a consulate or the representing state may hand out a different version. Anything that walks a traveller through the form field by field should not rely on this file without checking with the mission.",
+        "A French version of the same form is at .../demande-visa-schengen/visa-fr.pdf (opened; same 37-field edition). No German version is offered.",
+        "The form PDF is not fillable.",
+        "Where Luxembourg has no mission, another Schengen state takes and decides the application under its own procedure; the ministry page says which state applies per country on its list of missions, which was not opened. Long-stay and some short-stay applications also go through Belgian posts.",
+        "Guichet.lu was restructured: older addresses found by search (…/immigration/moins-3-mois/… and …/plus-3-mois/…/entree-visa.html) now return 404. Only the address above works.",
+        "The ministry page mentions external service providers without naming them; a search result (not opened) shows the embassy in Abu Dhabi using VFS Global."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "MT",
+      "onlineOnly": false,
+      "howToApply": "Malta's embassies and consulates handle short-stay (type C) visas; Identità's Central Visa Unit in Malta handles long-stay visas. The foreign ministry's visa FAQ says applicants lodge at the Maltese mission in their country of residence, or at another state's mission that represents Malta, between 6 months and 15 days before travel; it mentions VFS for appointments, and the mission pages name VFS Global in some countries. The foreign ministry publishes the Schengen form as PDFs.",
+      "caveats": [
+        "No central documents checklist for short-stay visas was found: the FAQ sends applicants to the list of the mission that processes the visa. Identità's document lists are for national (long-stay) and special visas.",
+        "A copy of the Schengen form also sits on Identità's long-stay visa site (dvisa.identita.gov.mt), but that site's page is headed 'application for a Maltese Long Stay Visa', so I did not list it.",
+        "The foreign ministry forms page shows almost no text besides the language links.",
+        "Which countries use VFS Global was seen only on individual mission pages (for example China and Russia), not on a central list."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "NL",
+      "onlineOnly": true,
+      "howToApply": "The Netherlands publishes no blank form: the applicant fills in the Schengen visa application form online on the foreign ministry's site, which produces a form with a unique code to print, sign and hand in with the other documents. The ministry's NetherlandsWorldwide site gives the steps per country of residence; in most countries the appointment is at an external service provider (the India page, for example, sends applicants to VFS Global), and applications are normally submitted in person. Document checklists are published per purpose of travel.",
+      "caveats": [
+        "The online form is a JavaScript application behind a bot filter: a plain fetch returned only its shell (title 'Ministry of Foreign Affairs', 'you need to enable your javascript') and an automated browser got 'Access Denied'. Its identity rests on that shell and on two NetherlandsWorldwide pages linking to it; the form's content and languages could not be confirmed. A collector will probably not be able to read it either.",
+        "No PDF or Word application form is published. The ministry warns that forms without the unique code from the online process may cause problems, so a blank harmonised form from elsewhere should not be offered for the Netherlands.",
+        "Steps, appointment provider and checklists are per country of residence (pages named .../schengen-visa/apply-<country> and .../checklist-schengen-visa-<purpose>/<country>). Only the India page and the general tourism checklist were opened; other purposes (business, family or friends, study or event, medical, seafarers, family of EU citizens) have their own checklists that were not opened.",
+        "The checklist links to the online form without '?lang=en'; that variant was not fetched separately.",
+        "The Dutch-language site (nederlandwereldwijd.nl) was not checked."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "NO",
+      "onlineOnly": false,
+      "howToApply": "The Directorate of Immigration (UDI) walks the applicant through three steps that depend on citizenship and the country applied from: print the embassy's checklist and gather the documents, fill in UDI's online application form, then hand in the documents and give fingerprints in person, in most countries at a VFS Global visa application centre acting for the Norwegian embassy. Where another country's mission represents Norway, UDI tells the applicant to use the paper form 'Application for Schengen Visa' instead of applying online.",
+      "caveats": [
+        "The UDI pages are wizards: without the query parameters they show only the country pickers. The steps appear with ?c=<citizenship>&r=<country applied from> as three-letter codes, for example ?c=ind&r=ind. I checked r = ind, gbr, usa, chn, tur, phl, rus, zaf, egy, tha, are and nga; all link the same online form.",
+        "For most applicants the online form is the route and the PDF is the exception; the paper form should not be presented as the normal way to apply to Norway.",
+        "The older 'Application Portal Norway' (selfservice.udi.no) did not respond from here. The embassy page for India still names it, while UDI's own pages now link forms.udi.no. Whether the old portal is still in use was not confirmed.",
+        "Document checklists are per embassy on norway.no (for example https://www.norway.no/en/india/services-info/visitors-visa-res-permit/visitors-visa/, which I opened). There is no single list for all applicants.",
+        "Only an English form file was found; a Norwegian-language version was not looked for beyond the pages above."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "PL",
+      "onlineOnly": true,
+      "howToApply": "Poland publishes no downloadable form: the application form is filled in the ministry's e-Konsulat system, then printed, signed and handed in in person at the Polish consulate for the applicant's place of residence, where the appointment is also booked through e-Konsulat. The ministry's central page lists the documents for a C visa and tells applicants to register with e-Konsulat; details (fees, extra documents, whether a visa centre is used) are set by each consulate on its own gov.pl page.",
+      "caveats": [
+        "The e-Konsulat portal (https://secure.e-konsulat.gov.pl/, where https://e-konsulat.gov.pl/ redirects) could NOT be opened: it sits behind a bot filter (Incapsula) that refused every automated request, including a headless browser. The address is the one linked from the gov.pl pages I did open, but its content is unverified, so it is not in the pages list.",
+        "Practical detail lives on per-consulate pages with the pattern https://www.gov.pl/web/<mission>/c-type-schengen-visa. I opened the United States one (https://www.gov.pl/web/usa-en/c-type-schengen-visa): it says the form is 'filled via the e-konsulat system, printed and signed', must be submitted in person, and appointments are booked in e-Konsulat. I opened the India one too: there applications go through VFS Global visa application centres. These pages differ by consulate (fees, documents, outsourcing), so none is listed as a page for Poland as a whole.",
+        "No official PDF or Word copy of the Schengen form was found on gov.pl; none is linked from the pages opened.",
+        "Only the English version of the ministry page was opened; its language switch leads to the Polish ministry home page, not to a Polish copy of this page."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "PT",
+      "onlineOnly": false,
+      "howToApply": "The Portuguese foreign ministry's Visa site says each applicant submits a completed, signed application form with the listed documents at the Portuguese consular post for their country of residence. Portugal has delegated the lodging of Schengen applications to external service providers in 25 countries (the list names VFS, TLS and BLS by country). The forms page offers the form as a PDF and, for some languages, an 'e-Visa' online link.",
+      "caveats": [
+        "The e-Visa portal linked from the forms page (https://pedidodevistos.mne.gov.pt/VistosOnline/?lang=ENG) could NOT be confirmed: direct requests timed out, and in a browser it returned the portal's own 'Request could not be processed' error page. It is left out of the pages list; what it covers and whether it replaces the paper form is unverified.",
+        "Only the English form file was opened; the other language files were seen as links only.",
+        "The site also has a separate page listing external service providers by country (https://vistos.mne.gov.pt/en/short-stay-visas-schengen/external-service-providers), which loaded and names VFS, TLS and BLS."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "RO",
+      "onlineOnly": false,
+      "howToApply": "Romania's foreign ministry runs the eViza portal: the applicant fills in the application online, uploads the supporting documents, sends the file to the chosen Romanian mission for validation, books an appointment through the portal and then appears in person with originals and copies, signs the form in front of consular staff and pays the fee. The ministry also publishes the harmonised Schengen form as a bilingual PDF. Applications can only be lodged at Romanian diplomatic missions and consular posts.",
+      "caveats": [
+        "www.mae.ro answers plain HTTP requests with 503 and a 'Verifying your browser' script; the form page and the PDF only loaded inside a real (headless Chromium) browser session. eviza.mae.ro loaded normally. A collector without a browser will not reach the mae.ro pages.",
+        "All eViza information pages share the same HTML title ('eViza | Ministerul Afacerilor Externe'); the page's own heading tells them apart ('How to Apply', 'Supporting documents required in order to lodge a visa application').",
+        "Whether the online route is compulsory for short-stay visas is not stated on the pages opened: mae.ro says the portal 'offers visa applicants the opportunity' to load documents before the visit. A search result claimed long-stay applications are online-only; I did not confirm that on an official page.",
+        "The only Schengen form found is the bilingual Romanian and English one; no English-only file is published.",
+        "No outsourcing company is mentioned; mae.ro says applications can only be submitted to Romanian diplomatic missions and consular posts."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "SK",
+      "onlineOnly": false,
+      "howToApply": "Applicants submit a completed and signed Schengen form at the territorially competent Slovak diplomatic mission, or at a visa centre where Slovakia works with an external provider. The form can be downloaded as a PDF from the ministry, or filled in through the ministry's 'Electronic visa request', which e-mails the completed form for printing; the ministry says the electronic route may be obligatory at certain missions.",
+      "caveats": [
+        "mzv.sk is behind Cloudflare: plain HTTP requests got 403, and the pages and the PDF only loaded in a real (headless Chromium) browser session. A collector that fetches without a browser will likely be refused.",
+        "The 'Electronic visa request' portal linked from the ministry page (https://ezov.mzv.sk/e-zov/) could NOT be opened: Cloudflare returned 'Sorry, you have been blocked' for every attempt. Its content is unverified, so it is not in the pages list.",
+        "Whether the electronic form is compulsory depends on the mission; the ministry page only says it 'may be obligatory when lodging the application at certain diplomatic missions'.",
+        "Slovakia uses external visa centres; the ministry's list (https://www.mzv.sk/en/services/information-for-foreigners/visa-centers, opened) points to BLS International and VFS Global."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "SI",
+      "onlineOnly": false,
+      "howToApply": "Slovenia's government site says applicants submit the application in person at a Slovenian diplomatic mission or consular post, or through an external service provider. Forms are free at missions and downloadable from the 'Entry and residence' page. An electronic visa application form exists for countries where applications go through visa centres, but 'until further notice, applicants must print out the visa form and lodge it at embassies or visa centres'.",
+      "caveats": [
+        "konz.gov.si failed TLS certificate verification with a plain HTTP client (incomplete certificate chain); it loaded in a browser. A collector may fail on it.",
+        "The same page links bilingual versions of the form (Slovene/English, Slovene/Arabic, Slovene/Turkish, Slovene/Albanian as Word files; Slovenian/English/Chinese and Slovenian/Russian as PDF). I opened the Slovene/English Word file and confirmed it is the Schengen form; the others were seen as links only.",
+        "The English form sits in a folder named 'vloge-za-vize-januar-2020' and the PDF was created in January 2020 (modified August 2024).",
+        "Detailed document lists are published per embassy ('on the websites of diplomatic missions and consular posts'), and the external service provider is not named on the central page."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "ES",
+      "onlineOnly": false,
+      "howToApply": "Spain has no single national page: each embassy or consulate has its own 'Schengen visas' page on exteriores.gob.es, built from one ministry template. The applicant fills in and signs the paper Schengen form and lodges it in person, by appointment, at the consular office or at a visa application centre where one is used (the London and Los Angeles pages send applicants to BLS International). No online application portal is mentioned.",
+      "caveats": [
+        "I found no country-wide short-stay visa page for Spain; the Manila page is one consular office's page and says so in its text. Its general paragraph is stale (it still says the Schengen area has 26 countries), while the Los Angeles and London pages say 29.",
+        "Requirements and the form copy differ between consulates: London, Los Angeles, New York, New Delhi, Dublin and Canberra each link their own PDF copy of the form, and Los Angeles adds local rules (proof of US residence, bank statements, fee in dollars).",
+        "Use of an outsourcing company depends on the consulate: London and Los Angeles name BLS International; the Manila page says 'at the Consular Office or, when available, at the Visa Application Centre'.",
+        "exteriores.gob.es was unstable during the check: several pages returned 503/504 from its edge network and loaded only on a retry. The ministry FAQ page (https://www.exteriores.gob.es/en/ServiciosAlCiudadano/Paginas/FAQs.aspx) returned 503 and was not read.",
+        "A Spanish-French version of the form appeared in search results only; I did not open it."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "SE",
+      "onlineOnly": false,
+      "howToApply": "The Swedish Migration Agency says most applicants fill in the paper Schengen visa form and hand it in with their documents at the external service provider VFS Global, in other countries at a Swedish embassy or consulate-general, and elsewhere at the mission of another Schengen country that represents Sweden. The Agency's e-service for visas is open only to people applying at the embassy in Havana, Cuba (it is named for Tehran too, but applications there are suspended).",
+      "caveats": [
+        "The Swedish-language form (Ansökan om Schengenvisering, 118031) was opened and is the same form: https://www.migrationsverket.se/download/18.2cd2e409193b84c506a2ee57/1762950193578/118031_blvisa_sv.pdf. It is linked from the Swedish version of the page, not the English one.",
+        "The Agency states that the documents required depend on the embassy, and that a country representing Sweden may require other documents or forms.",
+        "The e-service address (https://www.migrationsverket.se/formengineweb/VIS/form) redirects straight to a sign-in page and is limited to Havana, so it is not listed as a portal.",
+        "swedenabroad.se (the embassies' site, where the per-country instructions live) answered with HTTP 403 and a bot check, so no embassy page is listed."
+      ],
+      "checkedAt": "2026-11-28"
+    },
+    {
+      "destination": "CH",
+      "onlineOnly": false,
+      "howToApply": "Switzerland's migration office (SEM) says a category C visa is applied for either online through the Swiss online visa system (swiss-visa.ch) or directly at the Swiss representation responsible for your place of residence, using the Schengen application form. SEM itself issues no visas, and it notes that at most Swiss representations applicants hand the application to an external service provider, which charges a service fee on top of the visa fee. The paper form is published as fillable PDFs in nine bilingual versions.",
+      "caveats": [
+        "swiss-visa.ch is a JavaScript application behind a firewall: a plain fetch returned only its shell (title 'Online visa system' and a description in five languages), and an automated browser was blocked ('The URL you requested has been blocked'). What the portal shows per country, and whether online submission is open for every representation, could not be confirmed. A collector will probably not be able to read it either.",
+        "SEM publishes no central document checklist; FAQ 2.7 says questions about documents go to the Swiss consulate, whose website usually has the list.",
+        "The English/French version of the form was also opened and is the same form: https://www.sem.admin.ch/dam/en/sd-web/GmVdpV47OlWA/visumantrag-schen-en-fr.pdf. The other seven language pairs were not opened.",
+        "German, French and Italian versions of the SEM pages were not checked, so only 'en' is listed for them.",
+        "Old SEM addresses under /sem/en/home/themen/einreise/ now return 404 or redirect; only the new short addresses above work.",
+        "External service providers are mentioned by SEM without naming them."
+      ],
+      "checkedAt": "2026-11-28"
+    }
+  ]
+}

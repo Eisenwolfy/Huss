@@ -1,0 +1,81 @@
+{
+  "id": "YE",
+  "name": "Yemen entry and visa rules",
+  "destinations": [
+    "YE"
+  ],
+  "pages": [
+    {
+      "id": "ipna-evisa-types",
+      "url": "https://yemenevisa.org/Types-of-Visas",
+      "title": "Yemen eVisa Portal - Types of Visas",
+      "publisher": "Republic of Yemen, Ministry of Interior, Immigration, Passports and Nationality Authority",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ipna-evisa-eligibility",
+      "url": "https://yemenevisa.org/Eligibility",
+      "title": "Yemen eVisa Portal - Eligibility",
+      "publisher": "Republic of Yemen, Ministry of Interior, Immigration, Passports and Nationality Authority",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "yemen-embassy-us-visa",
+      "url": "https://www.yemenembassy.org/consular-services/visa/",
+      "title": "Visa - Consular Services",
+      "publisher": "Embassy of the Republic of Yemen, Washington DC",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "yemen-embassy-uk-visa",
+      "url": "https://yemenembassy.co.uk/visa",
+      "title": "Visa",
+      "publisher": "Embassy of the Republic of Yemen, London",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "fcdo-yemen-entry",
+      "url": "https://www.gov.uk/foreign-travel-advice/yemen/entry-requirements",
+      "title": "Yemen travel advice: Entry requirements",
+      "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "hk-immd-visa-free",
+      "url": "https://www.immd.gov.hk/eng/service/travel_document/visa_free_access.html",
+      "title": "Visa-free access or visa-on-arrival for HKSAR Passport",
+      "publisher": "Hong Kong Immigration Department",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ipna-evisa-types-2",
+      "url": "https://yemenevisa.org/Types-Of-Visas",
+      "title": "Types of Visa - Yemen eVisa Portal",
+      "publisher": "Republic of Yemen, Ministry of Interior, Immigration, Passports and Nationality Authority",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "ipna-evisa-faq",
+      "url": "https://yemenevisa.org/FAQ",
+      "title": "FAQ - Yemen eVisa Portal",
+      "publisher": "Republic of Yemen, Ministry of Interior, Immigration, Passports and Nationality Authority",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "yemen-embassy-us",
+      "url": "https://www.yemenembassy.org/visa/",
+      "title": "Visa - Embassy of the Republic of Yemen, Washington DC",
+      "publisher": "Embassy of the Republic of Yemen in the United States",
+      "official": true,
+      "follow": 0
+    }
+  ]
+}

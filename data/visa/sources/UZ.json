@@ -1,0 +1,84 @@
+{
+  "id": "UZ",
+  "name": "Uzbekistan entry and visa rules",
+  "destinations": [
+    "UZ"
+  ],
+  "pages": [
+    {
+      "id": "mfa-visa-en",
+      "url": "https://gov.uz/en/mfa/pages/o-zbekiston-respublikasi-vizasi",
+      "title": "Visa to the Republic of Uzbekistan",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Uzbekistan (gov.uz)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "mfa-visa-ru",
+      "url": "https://gov.uz/ru/mfa/pages/o-zbekiston-respublikasi-vizasi",
+      "title": "Виза Республики Узбекистан",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Uzbekistan (gov.uz)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "lex-662",
+      "url": "https://lex.uz/docs/7782935",
+      "title": "Cabinet of Ministers Resolution No. 662 of 21.10.2025 amending Resolution No. 408 of 1996",
+      "publisher": "National Database of Legislation of Uzbekistan (lex.uz)",
+      "official": true,
+      "follow": 0
+    },
+    {
+      "id": "state-dept-uz",
+      "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Uzbekistan.html",
+      "title": "Uzbekistan International Travel Information",
+      "publisher": "U.S. Department of State",
+      "official": true,
+      "follow": 0
+    }
+  ],
+  "missionDirectories": [
+    {
+      "destination": "UZ",
+      "url": "https://gov.uz/en/mfa/sections/view/{name}",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Uzbekistan",
+      "template": {
+        "names": {
+          "AE": "52399",
+          "AF": "52388",
+          "AT": "52393",
+          "BE": "52395",
+          "BY": "52394",
+          "CN": "52438",
+          "DE": "52406",
+          "ES": "52409",
+          "FR": "52405",
+          "GB": "52401",
+          "HU": "52437",
+          "ID": "52408",
+          "IL": "52412",
+          "IN": "52407",
+          "IR": "52402",
+          "IT": "52413",
+          "JP": "52439",
+          "KR": "52414",
+          "KW": "52416",
+          "LV": "52418",
+          "MY": "52419",
+          "OM": "52440",
+          "PK": "52424",
+          "PL": "52426",
+          "RU": "52430",
+          "SG": "52432",
+          "TJ": "52433",
+          "TR": "52435",
+          "UA": "52436",
+          "US": "52389"
+        },
+        "gives": "list"
+      },
+      "note": "Each embassy is a gov.uz/en/mfa/sections/view/<id> page naming its website (country.mfa.uz or its own domain); ids taken from the paginated, JavaScript-rendered list at gov.uz/en/mfa/sections/o-zbekiston-respublikasining-xorijdagi-diplomatik-vakolatxonalari-va-konsullik-muassasalari (?page=1..7)."
+    }
+  ]
+}

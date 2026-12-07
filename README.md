@@ -1,5 +1,7 @@
 # Hus-hus-hus
 
+HUSS - Helpful Ultrafiltrate Search System​.
+
 Huss helps people sort out the visa for a trip abroad, walks you through application forms field by field.
 Short visits only for now: tourism, family, business and transit.
 
